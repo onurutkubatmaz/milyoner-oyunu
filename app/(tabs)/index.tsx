@@ -35,10 +35,19 @@ const PARA_MERDIVENI = [
   "300.000 TL",
   "500.000 TL",
   "1.000.000 TL",
-  "5.000.000 TL",
+  "2.000.000 TL",
+  "4.000.000 TL",
+  "10.000.000 TL",
 ];
 
-const GUVENLI_BASAMAKLAR = [1, 6];
+const SON_INDEX = PARA_MERDIVENI.length - 1;
+
+// Soru sırasına göre zorluk planı. Baraj soruları (index 4, 6, 9) çevresindeki
+// sorulardan bir üst zorlukta gelir. Toplam: 1:2, 2:2, 3:3, 4:4, 5:4 soru.
+const ZORLUK_PLANI = [1, 1, 2, 2, 3, 3, 4, 3, 4, 5, 4, 4, 5, 5, 5];
+
+// Barajlar: 5. soru (20.000 TL), 7. soru (50.000 TL), 10. soru (300.000 TL)
+const GUVENLI_BASAMAKLAR = [4, 6, 9];
 
 type Kategori = "tarih" | "sanat" | "bilim" | "genel";
 
@@ -79,7 +88,9 @@ function telefonDogruOlasilik(
   kategori: Kategori,
 ) {
   const temel =
-    soruIndex < 7 ? 1 : ([0.9, 0.8, 0.7, 0.6, 0.5][soruIndex - 7] ?? 0.4);
+    soruIndex < 7
+      ? 1
+      : ([0.9, 0.85, 0.8, 0.7, 0.6, 0.5, 0.45][soruIndex - 7] ?? 0.4);
   if (kategori === KISI_BILGI[kisi].uzmanlik) {
     return soruIndex < 7 ? 1 : Math.min(0.98, temel + 0.1);
   }
@@ -118,30 +129,15 @@ export default function OyunEkrani() {
   );
 
   const sorulariKarıstır = (): Soru[] => {
-    const rastgele = (arr: Soru[], n: number) =>
-      [...arr].sort(() => Math.random() - 0.5).slice(0, n);
     const havuz = sorular as Soru[];
-    const s1 = rastgele(
-      havuz.filter((s) => s.zorluk === 1),
-      2,
-    );
-    const s2 = rastgele(
-      havuz.filter((s) => s.zorluk === 2),
-      3,
-    );
-    const s3 = rastgele(
-      havuz.filter((s) => s.zorluk === 3),
-      3,
-    );
-    const s4 = rastgele(
-      havuz.filter((s) => s.zorluk === 4),
-      3,
-    );
-    const s5 = rastgele(
-      havuz.filter((s) => s.zorluk === 5),
-      2,
-    );
-    return [...s1, ...s2, ...s3, ...s4, ...s5];
+    // Her zorluk için havuzu karıştır, plandaki sıraya göre tek tek çek
+    const kalan: Record<number, Soru[]> = {};
+    for (let z = 1; z <= 5; z++) {
+      kalan[z] = havuz
+        .filter((s) => s.zorluk === z)
+        .sort(() => Math.random() - 0.5);
+    }
+    return ZORLUK_PLANI.map((z) => kalan[z].pop() as Soru);
   };
 
   const [oyunSorulari, setOyunSorulari] = useState<Soru[]>(() =>
@@ -273,9 +269,9 @@ export default function OyunEkrani() {
     cal("joker");
 
     const dogruMin =
-      soruIndex < 5 ? 70 : soruIndex < 9 ? 55 : soruIndex < 11 ? 35 : 30;
+      soruIndex < 5 ? 70 : soruIndex < 9 ? 55 : soruIndex < 12 ? 35 : 30;
     const dogruMax =
-      soruIndex < 5 ? 80 : soruIndex < 9 ? 65 : soruIndex < 11 ? 45 : 35;
+      soruIndex < 5 ? 80 : soruIndex < 9 ? 65 : soruIndex < 12 ? 45 : 35;
 
     const dogruYuzde =
       Math.floor(Math.random() * (dogruMax - dogruMin + 1)) + dogruMin;
@@ -355,8 +351,8 @@ export default function OyunEkrani() {
             setCevapAciklandi(true);
             setCiftCevapModu(false);
             setTimeout(() => {
-              if (soruIndex === 12) {
-                setKazanilan(PARA_MERDIVENI[12]);
+              if (soruIndex === SON_INDEX) {
+                setKazanilan(PARA_MERDIVENI[SON_INDEX]);
                 setOyunBitti(true);
               } else {
                 setSoruIndex(soruIndex + 1);
@@ -390,8 +386,8 @@ export default function OyunEkrani() {
           setCevapAciklandi(true);
           setTimeout(() => {
             if (cevap === mevcutSoru.dogruCevap) {
-              if (soruIndex === 12) {
-                setKazanilan(PARA_MERDIVENI[12]);
+              if (soruIndex === SON_INDEX) {
+                setKazanilan(PARA_MERDIVENI[SON_INDEX]);
                 setOyunBitti(true);
               } else {
                 setSoruIndex(soruIndex + 1);
@@ -424,8 +420,8 @@ export default function OyunEkrani() {
       setCevapAciklandi(true);
       setTimeout(() => {
         if (cevap === mevcutSoru.dogruCevap) {
-          if (soruIndex === 12) {
-            setKazanilan(PARA_MERDIVENI[12]);
+          if (soruIndex === SON_INDEX) {
+            setKazanilan(PARA_MERDIVENI[SON_INDEX]);
             setOyunBitti(true);
           } else {
             setSoruIndex(soruIndex + 1);
@@ -503,7 +499,8 @@ export default function OyunEkrani() {
         <View style={styles.basEkran}>
           <Text style={styles.baslik}>Kim Milyoner{"\n"}Olmak İster?</Text>
           <Text style={styles.altBaslik}>
-            13 soruyu doğru cevapla{"\n"}5.000.000 TL kazan!
+            {PARA_MERDIVENI.length} soruyu doğru cevapla{"\n"}
+            {PARA_MERDIVENI[SON_INDEX]} kazan!
           </Text>
           <TouchableOpacity
             style={styles.baslaButonu}
@@ -608,7 +605,9 @@ export default function OyunEkrani() {
             )}
           </View>
           <View>
-            <Text style={styles.soruSayisi}>{soruIndex + 1}. Soru / 13</Text>
+            <Text style={styles.soruSayisi}>
+              {soruIndex + 1}. Soru / {PARA_MERDIVENI.length}
+            </Text>
             <TouchableOpacity style={styles.sesButon} onPress={sesiDegistir}>
               <Text style={styles.sesButonYazi}>
                 {sesAcik ? "Ses: Açık" : "Ses: Kapalı"}

@@ -4,7 +4,7 @@ A full-featured **Who Wants to Be a Millionaire** mobile trivia game built with 
 
 ## 📱 Features
 
-- 💰 **Prize Ladder** — 13-question progression with increasing reward tiers
+- 💰 **Prize Ladder** — 15-question progression with increasing reward tiers
 - 🔒 **Safety Checkpoints** — secure milestones that protect your winnings
 - ⏱️ **Animated Countdown Timer** — real-time pressure with smooth animations
 - 🃏 **4 Joker Mechanics**
