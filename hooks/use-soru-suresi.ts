@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 
-// Bu soru numarasından (0'dan başlayan index) sonra süre yoktur.
-export const SURESIZ_BASLANGIC = 10;
+// 2. barajdan (7. soru) sonra, yani 8. sorudan itibaren süre yoktur.
+// Değer, 0'dan başlayan soru index'idir.
+export const SURESIZ_BASLANGIC = 7;
 
 export function toplamSureHesapla(soruIndex: number) {
-  return soruIndex < 2 ? 20 : soruIndex < 5 ? 30 : soruIndex < 8 ? 45 : 60;
+  return soruIndex < 2 ? 20 : soruIndex < 5 ? 30 : 45;
 }
 
 type Parametreler = {
