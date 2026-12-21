@@ -8,7 +8,7 @@
   },
   {
     "soru": "Hasbihal ne demektir?",
-    "cevaplar": ["Gürültü", "Geçmiş", "Sohbet", "Özlem"],
+    "cevaplar": ["Gürültü", "Geçmiş", "Özlem", "Sohbet"],
     "dogruCevap": "Sohbet",
     "zorluk": 1,
     "kategori": "sanat"
@@ -29,7 +29,7 @@
   },
   {
     "soru": "Hangisi bir meyve değildir?",
-    "cevaplar": ["Kivi", "Papaya", "Havuç", "Mango"],
+    "cevaplar": ["Kivi", "Papaya", "Mango", "Havuç"],
     "dogruCevap": "Havuç",
     "zorluk": 1,
     "kategori": "bilim"
@@ -43,36 +43,29 @@
   },
   {
     "soru": "Hangisi bıkmak anlamına gelen deyimdir?",
-    "cevaplar": ["Hizaya gelmek", "Kıvamına gelmek", "Gına gelmek", "Yola gelmek"],
+    "cevaplar": ["Hizaya gelmek", "Kıvamına gelmek", "Yola gelmek", "Gına gelmek"],
     "dogruCevap": "Gına gelmek",
     "zorluk": 1,
     "kategori": "sanat"
   },
   {
-    "soru": "Dünya'nın en uzun nehri hangisidir?",
-    "cevaplar": ["Amazon", "Nil", "Yangtze", "Mississippi"],
+    "soru": "Geleneksel ölçümlere göre dünyanın en uzun nehri hangisidir?",
+    "cevaplar": ["Amazon", "Mississippi", "Yangtze", "Nil"],
     "dogruCevap": "Nil",
     "zorluk": 1,
     "kategori": "bilim"
   },
   {
     "soru": "İstanbul'un fethinden önce şehrin adı neydi?",
-    "cevaplar": ["Byzantion", "Konstantinopolis", "Nikaia", "Khalkedon"],
+    "cevaplar": ["Byzantion", "Khalkedon", "Nikaia", "Konstantinopolis"],
     "dogruCevap": "Konstantinopolis",
     "zorluk": 1,
     "kategori": "tarih"
   },
   {
     "soru": "Hangi Türk yazarın eseri Tutunamayanlar'dır?",
-    "cevaplar": ["Orhan Pamuk", "Oğuz Atay", "Ahmet Hamdi Tanpınar", "Kemal Tahir"],
+    "cevaplar": ["Orhan Pamuk", "Kemal Tahir", "Ahmet Hamdi Tanpınar", "Oğuz Atay"],
     "dogruCevap": "Oğuz Atay",
-    "zorluk": 1,
-    "kategori": "sanat"
-  },
-  {
-    "soru": "Azı dişi hangisinin eş anlamlısıdır?",
-    "cevaplar": ["Sindirici diş", "Öğütücü diş", "Koparıcı diş", "Kesici diş"],
-    "dogruCevap": "Öğütücü diş",
     "zorluk": 1,
     "kategori": "sanat"
   },
@@ -85,14 +78,14 @@
   },
   {
     "soru": "Dünya'nın en yüksek dağı hangisidir?",
-    "cevaplar": ["K2", "Everest", "Kilimanjaro", "Mont Blanc"],
+    "cevaplar": ["K2", "Mont Blanc", "Kilimanjaro", "Everest"],
     "dogruCevap": "Everest",
     "zorluk": 1,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Fenerbahçe'nin forma renkleri hangileridir?",
-    "cevaplar": ["Kırmızı-Sarı", "Sarı-Lacivert", "Mavi-Beyaz", "Sarı-Siyah"],
+    "cevaplar": ["Kırmızı-Sarı", "Sarı-Siyah", "Mavi-Beyaz", "Sarı-Lacivert"],
     "dogruCevap": "Sarı-Lacivert",
     "zorluk": 1,
     "kategori": "genel"
@@ -113,7 +106,7 @@
   },
   {
     "soru": "Hangi matematiksel sabit yaklaşık 3.14 değerini alır?",
-    "cevaplar": ["Euler sayısı", "Pi sayısı", "Altın oran", "Karekök 2"],
+    "cevaplar": ["Euler sayısı", "Karekök 2", "Altın oran", "Pi sayısı"],
     "dogruCevap": "Pi sayısı",
     "zorluk": 1,
     "kategori": "bilim"
@@ -147,22 +140,15 @@
     "kategori": "sanat"
   },
   {
-    "soru": "Yağı alınmış süt veya yoğurdun kaynatılmasıyla elde edilen çökelek adıyla da bilinen peynirin diğer adı nedir?",
-    "cevaplar": ["Acımık", "Tatlımık", "Ekşimik", "Tuzlumuk"],
-    "dogruCevap": "Ekşimik",
-    "zorluk": 2,
-    "kategori": "bilim"
-  },
-  {
     "soru": "Aşağıdaki elementlerden hangisinin simgesi Au'dur?",
-    "cevaplar": ["Gümüş", "Altın", "Alüminyum", "Argon"],
+    "cevaplar": ["Gümüş", "Argon", "Alüminyum", "Altın"],
     "dogruCevap": "Altın",
     "zorluk": 2,
     "kategori": "bilim"
   },
   {
     "soru": "Türkiye'de ilk demir yolu hattı hangi şehirler arasında açılmıştır?",
-    "cevaplar": ["İstanbul - Edirne", "İzmir - Aydın", "Ankara - Eskişehir", "Konya - Adana"],
+    "cevaplar": ["İstanbul - Edirne", "Konya - Adana", "Ankara - Eskişehir", "İzmir - Aydın"],
     "dogruCevap": "İzmir - Aydın",
     "zorluk": 2,
     "kategori": "tarih"
@@ -176,7 +162,7 @@
   },
   {
     "soru": "Hangi gezegen Güneş sisteminin en büyük fırtınasına ev sahipliği yapar?",
-    "cevaplar": ["Satürn", "Uranüs", "Jüpiter", "Neptün"],
+    "cevaplar": ["Satürn", "Uranüs", "Neptün", "Jüpiter"],
     "dogruCevap": "Jüpiter",
     "zorluk": 2,
     "kategori": "bilim"
@@ -186,11 +172,11 @@
     "cevaplar": ["Atlas", "Hint", "Arktik", "Pasifik"],
     "dogruCevap": "Pasifik",
     "zorluk": 2,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Hangi deyim boş yere uğraşmak anlamına gelir?",
-    "cevaplar": ["Taşı gediğine koymak", "Kuru sıkı atmak", "Havanda su dövmek", "Ateşe körükle gitmek"],
+    "cevaplar": ["Taşı gediğine koymak", "Kuru sıkı atmak", "Ateşe körükle gitmek", "Havanda su dövmek"],
     "dogruCevap": "Havanda su dövmek",
     "zorluk": 2,
     "kategori": "sanat"
@@ -200,11 +186,11 @@
     "cevaplar": ["Kanada", "Çin", "ABD", "Rusya"],
     "dogruCevap": "Rusya",
     "zorluk": 2,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Ana dili olarak en çok konuşulan dil hangisidir?",
-    "cevaplar": ["İngilizce", "İspanyolca", "Mandarin Çincesi", "Hintçe"],
+    "cevaplar": ["İngilizce", "İspanyolca", "Hintçe", "Mandarin Çincesi"],
     "dogruCevap": "Mandarin Çincesi",
     "zorluk": 2,
     "kategori": "genel"
@@ -217,29 +203,29 @@
     "kategori": "bilim"
   },
   {
-    "soru": "Dünyanın en hızlı koşucusu Usain Bolt hangi ülkedendir?",
-    "cevaplar": ["Trinidad", "Jamaika", "Barbados", "Bahamalar"],
+    "soru": "Usain Bolt hangi ülkenin atletidir?",
+    "cevaplar": ["Trinidad", "Bahamalar", "Barbados", "Jamaika"],
     "dogruCevap": "Jamaika",
     "zorluk": 2,
     "kategori": "genel"
   },
   {
     "soru": "Hangi atasözü aceleyle yapılan işin hatalı olacağını anlatır?",
-    "cevaplar": ["Aç ayı oynamaz", "Tez elden iş bitmez", "Acele işe şeytan karışır", "Erken kalkan yol alır"],
+    "cevaplar": ["Aç ayı oynamaz", "Tez elden iş bitmez", "Erken kalkan yol alır", "Acele işe şeytan karışır"],
     "dogruCevap": "Acele işe şeytan karışır",
     "zorluk": 2,
     "kategori": "sanat"
   },
   {
     "soru": "Mavi lacivert mor ve bu renklerin tonları hangisinin sözlük tanımıdır?",
-    "cevaplar": ["Sıcak renkler", "Soğuk renkler", "Ilık renkler", "Serin renkler"],
+    "cevaplar": ["Sıcak renkler", "Serin renkler", "Ilık renkler", "Soğuk renkler"],
     "dogruCevap": "Soğuk renkler",
     "zorluk": 3,
     "kategori": "bilim"
   },
   {
     "soru": "Hangi klasik eserin yazarı Yakup Kadri Karaosmanoğlu'dur?",
-    "cevaplar": ["Dokuzuncu Hariciye Koğuşu", "Vatan yahut Silistre", "Sodom ve Gomore", "Ateşten Gömlek"],
+    "cevaplar": ["Dokuzuncu Hariciye Koğuşu", "Vatan yahut Silistre", "Ateşten Gömlek", "Sodom ve Gomore"],
     "dogruCevap": "Sodom ve Gomore",
     "zorluk": 3,
     "kategori": "sanat"
@@ -267,49 +253,35 @@
   },
   {
     "soru": "Leonardo da Vinci'nin Son Akşam Yemeği hangi teknikle yapılmıştır?",
-    "cevaplar": ["Fresk", "Yağlı boya", "Tempera", "Suluboya"],
+    "cevaplar": ["Fresk", "Yağlı boya", "Suluboya", "Tempera"],
     "dogruCevap": "Tempera",
     "zorluk": 3,
     "kategori": "sanat"
   },
   {
     "soru": "Osmanlı döneminde devlet adamlarına verilen onur kaftanının adı nedir?",
-    "cevaplar": ["Cüppe", "Ferace", "Hil'at", "Şalvar"],
+    "cevaplar": ["Cüppe", "Ferace", "Şalvar", "Hil'at"],
     "dogruCevap": "Hil'at",
     "zorluk": 3,
     "kategori": "tarih"
   },
   {
     "soru": "Hangi ülke en fazla FIFA Dünya Kupası kazanmıştır?",
-    "cevaplar": ["Almanya", "Arjantin", "Brezilya", "İtalya"],
+    "cevaplar": ["Almanya", "Arjantin", "İtalya", "Brezilya"],
     "dogruCevap": "Brezilya",
     "zorluk": 3,
     "kategori": "genel"
   },
   {
-    "soru": "Mona Lisa tablosu hangi müzede sergilenmektedir?",
-    "cevaplar": ["Uffizi", "Louvre", "Prado", "Metropolitan"],
-    "dogruCevap": "Louvre",
-    "zorluk": 3,
-    "kategori": "sanat"
-  },
-  {
     "soru": "Tarkan'ın ilk albümünün adı nedir?",
-    "cevaplar": ["Aacayipsin", "Yıldızların Altında", "Yine Sensiz", "Karma"],
+    "cevaplar": ["Aacayipsin", "Yıldızların Altında", "Karma", "Yine Sensiz"],
     "dogruCevap": "Yine Sensiz",
     "zorluk": 3,
     "kategori": "sanat"
   },
   {
-    "soru": "Türkiye'nin en uzun nehri hangisidir?",
-    "cevaplar": ["Fırat", "Dicle", "Kızılırmak", "Sakarya"],
-    "dogruCevap": "Kızılırmak",
-    "zorluk": 3,
-    "kategori": "bilim"
-  },
-  {
     "soru": "Michael Jackson'ın en çok satan albümü hangisidir?",
-    "cevaplar": ["Bad", "Thriller", "Off the Wall", "Dangerous"],
+    "cevaplar": ["Bad", "Dangerous", "Off the Wall", "Thriller"],
     "dogruCevap": "Thriller",
     "zorluk": 3,
     "kategori": "sanat"
@@ -323,28 +295,21 @@
   },
   {
     "soru": "Hangi sanatçı Guernica tablosunu yapmıştır?",
-    "cevaplar": ["Salvador Dali", "Pablo Picasso", "Henri Matisse", "Georges Braque"],
+    "cevaplar": ["Pablo Picasso", "Salvador Dali", "Henri Matisse", "Georges Braque"],
     "dogruCevap": "Pablo Picasso",
     "zorluk": 4,
     "kategori": "sanat"
   },
   {
     "soru": "Leonardo DiCaprio ilk Oscar'ını hangi filmle kazandı?",
-    "cevaplar": ["Titanik", "Inception", "The Revenant", "Aviator"],
+    "cevaplar": ["Titanik", "Inception", "Aviator", "The Revenant"],
     "dogruCevap": "The Revenant",
     "zorluk": 3,
     "kategori": "sanat"
   },
   {
-    "soru": "Yıldızlı Gece tablosunun ressamı kimdir?",
-    "cevaplar": ["Claude Monet", "Vincent van Gogh", "Paul Cézanne", "Auguste Renoir"],
-    "dogruCevap": "Vincent van Gogh",
-    "zorluk": 3,
-    "kategori": "sanat"
-  },
-  {
-    "soru": "Hangi film serisi en fazla hasılat yapmıştır?",
-    "cevaplar": ["Harry Potter", "Star Wars", "Marvel Sinematik Evreni", "James Bond"],
+    "soru": "Hangi film serisi şimdiye kadar en yüksek toplam hasılata ulaşmıştır?",
+    "cevaplar": ["Marvel Sinematik Evreni", "Star Wars", "Harry Potter", "James Bond"],
     "dogruCevap": "Marvel Sinematik Evreni",
     "zorluk": 3,
     "kategori": "sanat"
@@ -358,17 +323,10 @@
   },
   {
     "soru": "Türkiye'nin en eski üniversitesi hangisidir?",
-    "cevaplar": ["Ankara Üniversitesi", "İstanbul Üniversitesi", "Ege Üniversitesi", "Hacettepe Üniversitesi"],
+    "cevaplar": ["Ankara Üniversitesi", "Hacettepe Üniversitesi", "Ege Üniversitesi", "İstanbul Üniversitesi"],
     "dogruCevap": "İstanbul Üniversitesi",
     "zorluk": 3,
     "kategori": "tarih"
-  },
-  {
-    "soru": "Don Kişot romanının yazarı kimdir?",
-    "cevaplar": ["Cervantes", "Shakespeare", "Dante", "Tolstoy"],
-    "dogruCevap": "Cervantes",
-    "zorluk": 3,
-    "kategori": "sanat"
   },
   {
     "soru": "Fibonacci dizisinde 13'ten sonra gelen sayı hangisidir?",
@@ -407,10 +365,10 @@
   },
   {
     "soru": "Dünyanın en derin gölü hangisidir?",
-    "cevaplar": ["Hazar Gölü", "Süperior Gölü", "Baykal Gölü", "Tanganika Gölü"],
+    "cevaplar": ["Baykal Gölü", "Süperior Gölü", "Hazar Gölü", "Tanganika Gölü"],
     "dogruCevap": "Baykal Gölü",
     "zorluk": 4,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Meryl Streep kaç kez Oscar kazanmıştır?",
@@ -420,36 +378,29 @@
     "kategori": "sanat"
   },
   {
-    "soru": "Hangi müzisyen en fazla Grammy kazanmıştır?",
-    "cevaplar": ["Beyoncé", "Jay-Z", "Georg Solti", "Quincy Jones"],
-    "dogruCevap": "Beyoncé",
-    "zorluk": 4,
-    "kategori": "sanat"
-  },
-  {
     "soru": "Hangi Osmanlı padişahı tahta en genç yaşta çıkmıştır?",
-    "cevaplar": ["II. Mehmed", "IV. Mehmed", "II. Osman", "I. Ahmed"],
+    "cevaplar": ["II. Mehmed", "I. Ahmed", "II. Osman", "IV. Mehmed"],
     "dogruCevap": "IV. Mehmed",
     "zorluk": 4,
     "kategori": "tarih"
   },
   {
     "soru": "Dünyanın en büyük çölü hangisidir?",
-    "cevaplar": ["Gobi", "Arabistan", "Antarktika", "Sahra"],
+    "cevaplar": ["Antarktika", "Arabistan", "Gobi", "Sahra"],
     "dogruCevap": "Antarktika",
     "zorluk": 4,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Hangi sanatçı Sistine Şapeli tavanını boyamıştır?",
-    "cevaplar": ["Raphael", "Leonardo da Vinci", "Michelangelo", "Botticelli"],
+    "cevaplar": ["Raphael", "Leonardo da Vinci", "Botticelli", "Michelangelo"],
     "dogruCevap": "Michelangelo",
     "zorluk": 4,
     "kategori": "sanat"
   },
   {
     "soru": "Hangi element periyodik tabloda 79 atom numarasına sahiptir?",
-    "cevaplar": ["Gümüş", "Altın", "Platin", "Bakır"],
+    "cevaplar": ["Altın", "Gümüş", "Platin", "Bakır"],
     "dogruCevap": "Altın",
     "zorluk": 4,
     "kategori": "bilim"
@@ -480,7 +431,7 @@
     "cevaplar": ["6", "7", "8", "9"],
     "dogruCevap": "8",
     "zorluk": 3,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Boğaziçi Köprüsü hangi yılda açılmıştır?",
@@ -505,7 +456,7 @@
   },
   {
     "soru": "NASA'nın ilk Aya inen astronotu kimdir?",
-    "cevaplar": ["Buzz Aldrin", "Neil Armstrong", "Michael Collins", "John Glenn"],
+    "cevaplar": ["Buzz Aldrin", "John Glenn", "Michael Collins", "Neil Armstrong"],
     "dogruCevap": "Neil Armstrong",
     "zorluk": 2,
     "kategori": "bilim"
@@ -540,31 +491,31 @@
   },
   {
     "soru": "Dünyanın en derin noktası neresidir?",
-    "cevaplar": ["Porto Riko Çukuru", "Mariana Çukuru", "Tonga Çukuru", "Java Çukuru"],
+    "cevaplar": ["Mariana Çukuru", "Porto Riko Çukuru", "Tonga Çukuru", "Java Çukuru"],
     "dogruCevap": "Mariana Çukuru",
     "zorluk": 3,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Dünyanın en küçük ülkesi hangisidir?",
-    "cevaplar": ["Monako", "San Marino", "Vatikan", "Liechtenstein"],
+    "cevaplar": ["Monako", "San Marino", "Liechtenstein", "Vatikan"],
     "dogruCevap": "Vatikan",
     "zorluk": 2,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Avustralya'nın başkenti neresidir?",
     "cevaplar": ["Sidney", "Melbourne", "Perth", "Kanberra"],
     "dogruCevap": "Kanberra",
     "zorluk": 3,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Mavi Nil hangi ülkeden doğar?",
-    "cevaplar": ["Mısır", "Sudan", "Etiyopya", "Uganda"],
+    "cevaplar": ["Etiyopya", "Sudan", "Mısır", "Uganda"],
     "dogruCevap": "Etiyopya",
     "zorluk": 4,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Titanic hangi yılda battı?",
@@ -603,14 +554,14 @@
   },
   {
     "soru": "Nobel Barış Ödülü hangi şehirde verilir?",
-    "cevaplar": ["Stockholm", "Kopenhag", "Oslo", "Helsinki"],
+    "cevaplar": ["Stockholm", "Kopenhag", "Helsinki", "Oslo"],
     "dogruCevap": "Oslo",
     "zorluk": 3,
     "kategori": "genel"
   },
   {
     "soru": "Dünyanın en çok ziyaret edilen müzesi hangisidir?",
-    "cevaplar": ["British Museum", "Louvre", "Metropolitan", "Hermitage"],
+    "cevaplar": ["Louvre", "British Museum", "Metropolitan", "Hermitage"],
     "dogruCevap": "Louvre",
     "zorluk": 3,
     "kategori": "sanat"
@@ -641,11 +592,11 @@
     "cevaplar": ["4.537", "4.937", "5.137", "5.337"],
     "dogruCevap": "5.137",
     "zorluk": 4,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Osmanlı'da padişahtan sonra en yetkili kişiye ne ad verilirdi?",
-    "cevaplar": ["Vezir", "Sadrazam", "Şeyhülislam", "Kaptan-ı Derya"],
+    "cevaplar": ["Vezir", "Kaptan-ı Derya", "Şeyhülislam", "Sadrazam"],
     "dogruCevap": "Sadrazam",
     "zorluk": 3,
     "kategori": "tarih"
@@ -676,7 +627,7 @@
     "cevaplar": ["Beyşehir", "Tuz Gölü", "Eğirdir", "Van Gölü"],
     "dogruCevap": "Van Gölü",
     "zorluk": 2,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Türk Dil Kurumu hangi yılda kurulmuştur?",
@@ -693,13 +644,6 @@
     "kategori": "tarih"
   },
   {
-    "soru": "İstiklal Marşı'nda 'Korkma' kelimesi kaç kez geçer?",
-    "cevaplar": ["1", "2", "3", "4"],
-    "dogruCevap": "2",
-    "zorluk": 5,
-    "kategori": "tarih"
-  },
-  {
     "soru": "İstiklal Marşı TBMM'de hangi yılda kabul edilmiştir?",
     "cevaplar": ["1919", "1920", "1921", "1923"],
     "dogruCevap": "1921",
@@ -708,7 +652,7 @@
   },
   {
     "soru": "Türk Milli Marşının bestecisi kimdir?",
-    "cevaplar": ["Nazım Hikmet", "Osman Zeki Üngör", "Mehmet Akif Ersoy", "Ali Rıfat Çağatay"],
+    "cevaplar": ["Osman Zeki Üngör", "Nazım Hikmet", "Mehmet Akif Ersoy", "Ali Rıfat Çağatay"],
     "dogruCevap": "Osman Zeki Üngör",
     "zorluk": 3,
     "kategori": "tarih"
@@ -736,7 +680,7 @@
   },
   {
     "soru": "NBA'de en fazla şampiyonluk kazanan takım hangisidir?",
-    "cevaplar": ["Los Angeles Lakers", "Boston Celtics", "Chicago Bulls", "Golden State Warriors"],
+    "cevaplar": ["Los Angeles Lakers", "Golden State Warriors", "Chicago Bulls", "Boston Celtics"],
     "dogruCevap": "Boston Celtics",
     "zorluk": 3,
     "kategori": "genel"
@@ -757,14 +701,14 @@
   },
   {
     "soru": "2002 Dünya Kupası'nı hangi ülke kazandı?",
-    "cevaplar": ["Almanya", "Arjantin", "Brezilya", "Fransa"],
+    "cevaplar": ["Brezilya", "Arjantin", "Almanya", "Fransa"],
     "dogruCevap": "Brezilya",
     "zorluk": 2,
     "kategori": "genel"
   },
   {
     "soru": "Avatar filminin yönetmeni kimdir?",
-    "cevaplar": ["Steven Spielberg", "Christopher Nolan", "James Cameron", "Ridley Scott"],
+    "cevaplar": ["Steven Spielberg", "Christopher Nolan", "Ridley Scott", "James Cameron"],
     "dogruCevap": "James Cameron",
     "zorluk": 3,
     "kategori": "sanat"
@@ -785,21 +729,21 @@
   },
   {
     "soru": "Interstellar filminde dünyayı terk etmelerinin ana sebebi nedir?",
-    "cevaplar": ["Savaş", "Salgın", "Bitki hastalığı", "İklim değişikliği"],
+    "cevaplar": ["Bitki hastalığı", "Salgın", "Savaş", "İklim değişikliği"],
     "dogruCevap": "Bitki hastalığı",
     "zorluk": 4,
     "kategori": "sanat"
   },
   {
     "soru": "Hangi Türk dizisi Netflix'te yayınlanan ilk Türk yapımıdır?",
-    "cevaplar": ["Aşk 101", "Çukur", "Hakan: Muhafız", "İçerde"],
+    "cevaplar": ["Aşk 101", "Çukur", "İçerde", "Hakan: Muhafız"],
     "dogruCevap": "Hakan: Muhafız",
     "zorluk": 3,
     "kategori": "sanat"
   },
   {
-    "soru": "Dünyanın en pahalı tablosu hangisidir?",
-    "cevaplar": ["Mona Lisa", "Yıldızlı Gece", "Salvator Mundi", "Su Zambakları"],
+    "soru": "Açık artırmada satılan en pahalı tablo hangisidir?",
+    "cevaplar": ["Salvator Mundi", "Yıldızlı Gece", "Mona Lisa", "Su Zambakları"],
     "dogruCevap": "Salvator Mundi",
     "zorluk": 4,
     "kategori": "sanat"
@@ -813,21 +757,14 @@
   },
   {
     "soru": "Hangi sanatçının gerçek adı Farrokh Bulsara'dır?",
-    "cevaplar": ["David Bowie", "Elton John", "Freddie Mercury", "Rod Stewart"],
+    "cevaplar": ["David Bowie", "Elton John", "Rod Stewart", "Freddie Mercury"],
     "dogruCevap": "Freddie Mercury",
     "zorluk": 4,
     "kategori": "sanat"
   },
   {
-    "soru": "Dünyanın en çok dinlenen Spotify şarkısı hangisidir?",
-    "cevaplar": ["Shape of You", "Blinding Lights", "Dance Monkey", "Bohemian Rhapsody"],
-    "dogruCevap": "Blinding Lights",
-    "zorluk": 4,
-    "kategori": "sanat"
-  },
-  {
     "soru": "Sezen Aksu'nun gerçek adı nedir?",
-    "cevaplar": ["Fatma Sezen", "Aysel Gürsaçer", "Fatma Sezen Yıldırım", "Sezen Aksu"],
+    "cevaplar": ["Fatma Sezen Yıldırım", "Aysel Gürsaçer", "Fatma Sezen", "Sezen Aksu"],
     "dogruCevap": "Fatma Sezen Yıldırım",
     "zorluk": 4,
     "kategori": "sanat"
@@ -841,7 +778,7 @@
   },
   {
     "soru": "İnternetin icadında önemli rol oynayan Tim Berners-Lee hangi ülkelidir?",
-    "cevaplar": ["Amerikalı", "Alman", "İngiliz", "Fransız"],
+    "cevaplar": ["Amerikalı", "Alman", "Fransız", "İngiliz"],
     "dogruCevap": "İngiliz",
     "zorluk": 3,
     "kategori": "bilim"
@@ -855,30 +792,16 @@
   },
   {
     "soru": "WhatsApp'ın kurucularından biri kimdir?",
-    "cevaplar": ["Mark Zuckerberg", "Jan Koum", "Jack Dorsey", "Evan Spiegel"],
+    "cevaplar": ["Jan Koum", "Mark Zuckerberg", "Jack Dorsey", "Evan Spiegel"],
     "dogruCevap": "Jan Koum",
     "zorluk": 3,
     "kategori": "bilim"
   },
   {
     "soru": "Apple'ı Steve Jobs ile birlikte 1976'da kuran kişi kimdir?",
-    "cevaplar": ["Bill Gates", "Steve Wozniak", "Tim Cook", "Larry Ellison"],
+    "cevaplar": ["Bill Gates", "Larry Ellison", "Tim Cook", "Steve Wozniak"],
     "dogruCevap": "Steve Wozniak",
     "zorluk": 3,
-    "kategori": "bilim"
-  },
-  {
-    "soru": "Hangi ülke yapay zeka alanında en fazla patent almaktadır?",
-    "cevaplar": ["ABD", "Japonya", "Almanya", "Çin"],
-    "dogruCevap": "Çin",
-    "zorluk": 3,
-    "kategori": "bilim"
-  },
-  {
-    "soru": "Okyanusların yüzde kaçı hala keşfedilmemiştir?",
-    "cevaplar": ["50", "60", "70", "80"],
-    "dogruCevap": "80",
-    "zorluk": 4,
     "kategori": "bilim"
   },
   {
@@ -890,7 +813,7 @@
   },
   {
     "soru": "Dünyanın en zehirli yılanı hangisidir?",
-    "cevaplar": ["Kral Kobra", "Kara Mamba", "İç Taipan", "Yeşil Mamba"],
+    "cevaplar": ["İç Taipan", "Kara Mamba", "Kral Kobra", "Yeşil Mamba"],
     "dogruCevap": "İç Taipan",
     "zorluk": 3,
     "kategori": "bilim"
@@ -904,7 +827,7 @@
   },
   {
     "soru": "Hangi hayvan dünyada en uzun yaşayan omurgalıdır?",
-    "cevaplar": ["Kaplumbağa", "Balina", "Grönland Köpekbalığı", "İnsan"],
+    "cevaplar": ["Kaplumbağa", "Balina", "İnsan", "Grönland Köpekbalığı"],
     "dogruCevap": "Grönland Köpekbalığı",
     "zorluk": 3,
     "kategori": "bilim"
@@ -917,13 +840,6 @@
     "kategori": "bilim"
   },
   {
-    "soru": "Bir şeyi 'cephe'den gördüğünüzü söylüyorsanız nereden bakıyorsunuzdur?",
-    "cevaplar": ["Karşı", "Yan", "Arka", "Üst"],
-    "dogruCevap": "Karşı",
-    "zorluk": 2,
-    "kategori": "sanat"
-  },
-  {
     "soru": "Türkçedeki kelimeler en çok hangi harfle başlar?",
     "cevaplar": ["K harfi", "M harfi", "R harfi", "S harfi"],
     "dogruCevap": "K harfi",
@@ -931,22 +847,8 @@
     "kategori": "sanat"
   },
   {
-    "soru": "Hangi canlı günde en az 250 kez gerçekleşen ve her biri yaklaşık 1 dakika süren uykuya dalar?",
-    "cevaplar": ["Kirpi", "Arı", "Karınca", "Çekirge"],
-    "dogruCevap": "Karınca",
-    "zorluk": 4,
-    "kategori": "bilim"
-  },
-  {
-    "soru": "Hangi hayvanın bazı türleri popolarından nefes alabilir?",
-    "cevaplar": ["Kaplumbağa", "Bukalemun", "Yarasa", "Kurbağa"],
-    "dogruCevap": "Kaplumbağa",
-    "zorluk": 4,
-    "kategori": "bilim"
-  },
-  {
     "soru": "17. ve 18. yüzyıllarda Fransız kolonisinde hangisi para birimi olarak kullanılmıştır?",
-    "cevaplar": ["Posta Pulu", "Bitki Tohumu", "İskambil Kağıdı", "Cam Boncuk"],
+    "cevaplar": ["İskambil Kağıdı", "Bitki Tohumu", "Posta Pulu", "Cam Boncuk"],
     "dogruCevap": "İskambil Kağıdı",
     "zorluk": 5,
     "kategori": "tarih"
@@ -973,13 +875,6 @@
     "kategori": "sanat"
   },
   {
-    "soru": "İstanbul Sinop ve Hatay sırasıyla hangi yarı küredeki illerdir?",
-    "cevaplar": ["Kuzey-Kuzey-Güney", "Kuzey-Güney-Güney", "Güney-Güney-Kuzey", "Kuzey-Kuzey-Kuzey"],
-    "dogruCevap": "Kuzey-Kuzey-Kuzey",
-    "zorluk": 3,
-    "kategori": "bilim"
-  },
-  {
     "soru": "Ay'a ilk ayak basan astronot Neil Armstrong hangi yılda öldü?",
     "cevaplar": ["2010", "2012", "2014", "2016"],
     "dogruCevap": "2012",
@@ -988,10 +883,10 @@
   },
   {
     "soru": "Türkiye'nin en uzun kara sınırı hangi ülkeyle?",
-    "cevaplar": ["İran", "Irak", "Suriye", "Gürcistan"],
+    "cevaplar": ["İran", "Irak", "Gürcistan", "Suriye"],
     "dogruCevap": "Suriye",
     "zorluk": 3,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Osmanlı'da en uzun süre padişahlık yapan kim?",
@@ -1008,13 +903,6 @@
     "kategori": "genel"
   },
   {
-    "soru": "Bir insan ömrü boyunca ortalama kaç km yürür?",
-    "cevaplar": ["80.000 km", "120.000 km", "160.000 km", "200.000 km"],
-    "dogruCevap": "160.000 km",
-    "zorluk": 4,
-    "kategori": "bilim"
-  },
-  {
     "soru": "Hangi element oda sıcaklığında sıvı haldedir?",
     "cevaplar": ["Brom", "Fosfor", "Kükürt", "İyot"],
     "dogruCevap": "Brom",
@@ -1023,7 +911,7 @@
   },
   {
     "soru": "Güneş sistemimizdeki en büyük volkan hangi gezegende?",
-    "cevaplar": ["Dünya", "Mars", "Venüs", "Jüpiter"],
+    "cevaplar": ["Mars", "Dünya", "Venüs", "Jüpiter"],
     "dogruCevap": "Mars",
     "zorluk": 4,
     "kategori": "bilim"
@@ -1036,22 +924,15 @@
     "kategori": "bilim"
   },
   {
-    "soru": "Türkiye'de en çok üretilen meyve hangisidir?",
-    "cevaplar": ["Üzüm", "Elma", "Portakal", "Kiraz"],
-    "dogruCevap": "Elma",
-    "zorluk": 3,
-    "kategori": "bilim"
-  },
-  {
     "soru": "Roma'nın kurucusu olarak kabul edilen kişi kimdir?",
-    "cevaplar": ["Remus", "Romulus", "Sezar", "Augustus"],
+    "cevaplar": ["Remus", "Augustus", "Sezar", "Romulus"],
     "dogruCevap": "Romulus",
     "zorluk": 3,
     "kategori": "tarih"
   },
   {
     "soru": "Hangi ülke kişi başına düşen çay tüketiminde dünya lideridir?",
-    "cevaplar": ["Çin", "Hindistan", "Türkiye", "İngiltere"],
+    "cevaplar": ["Türkiye", "Hindistan", "Çin", "İngiltere"],
     "dogruCevap": "Türkiye",
     "zorluk": 2,
     "kategori": "genel"
@@ -1065,17 +946,17 @@
   },
   {
     "soru": "Dünyanın en büyük adası hangisidir?",
-    "cevaplar": ["Avustralya", "Grönland", "Borneo", "Madagaskar"],
+    "cevaplar": ["Avustralya", "Madagaskar", "Borneo", "Grönland"],
     "dogruCevap": "Grönland",
     "zorluk": 2,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Kuzey Kutbunun altında ne vardır?",
-    "cevaplar": ["Hazine", "Buz tabakası altında kara", "Sadece okyanus", "Volkanik ada"],
+    "cevaplar": ["Sadece okyanus", "Buz tabakası altında kara", "Hazine", "Volkanik ada"],
     "dogruCevap": "Sadece okyanus",
     "zorluk": 4,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Bir ahtapotun kaç kalbi vardır?",
@@ -1103,7 +984,7 @@
     "cevaplar": ["Vanilya", "Safran", "Karanfil", "Kakule"],
     "dogruCevap": "Safran",
     "zorluk": 2,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Ünlü şairimiz Nazım Hikmet'in soyadı nedir?",
@@ -1127,29 +1008,8 @@
     "kategori": "sanat"
   },
   {
-    "soru": "Kuran-ı Kerim'de hangisi üzerine yemin edilmemiştir?",
-    "cevaplar": ["Deniz", "Güneş", "Arı", "Kalem"],
-    "dogruCevap": "Arı",
-    "zorluk": 5,
-    "kategori": "tarih"
-  },
-  {
-    "soru": "Sinop İnceburun ile Hatay'ın en güneyini birleştiren çizgi ile Iğdırın en doğusuyla Gökçeadanın en batısını birleştiren çizgi nerede kesişir?",
-    "cevaplar": ["Tokat", "Çorum", "Sivas", "Amasya"],
-    "dogruCevap": "Çorum",
-    "zorluk": 5,
-    "kategori": "bilim"
-  },
-  {
-    "soru": "Filmlerde yarısı şimdi diğer yarısı iş bittikten sonra sözü genellikle hangisi için söylenir?",
-    "cevaplar": ["Onur Belgesi", "Dükkan Tapusu", "Elma Şekeri", "Para"],
-    "dogruCevap": "Para",
-    "zorluk": 2,
-    "kategori": "sanat"
-  },
-  {
     "soru": "1980'lere kadar hangi ülkede yetim ve fakir çocuklar açık artırmayla çiftliklerde zorla çalıştırılmıştır?",
-    "cevaplar": ["Danimarka", "Norveç", "İsviçre", "Belçika"],
+    "cevaplar": ["Danimarka", "Norveç", "Belçika", "İsviçre"],
     "dogruCevap": "İsviçre",
     "zorluk": 4,
     "kategori": "tarih"
@@ -1173,7 +1033,7 @@
     "cevaplar": ["Atlas ve Pasifik", "Hint ve Pasifik", "Atlas ve Hint", "Arktik ve Atlas"],
     "dogruCevap": "Atlas ve Pasifik",
     "zorluk": 3,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Türkiye'de hilafet hangi yılda kaldırılmıştır?",
@@ -1184,24 +1044,17 @@
   },
   {
     "soru": "Hangi gezegenin bir günü bir yılından uzundur?",
-    "cevaplar": ["Mars", "Jüpiter", "Venüs", "Uranüs"],
+    "cevaplar": ["Venüs", "Jüpiter", "Mars", "Uranüs"],
     "dogruCevap": "Venüs",
     "zorluk": 4,
     "kategori": "bilim"
   },
   {
-    "soru": "Bir salyangoz kaç dişe sahiptir?",
-    "cevaplar": ["120", "1.400", "14.000", "140.000"],
-    "dogruCevap": "14.000",
-    "zorluk": 5,
-    "kategori": "bilim"
-  },
-  {
     "soru": "Hangi ülke dünyanın en fazla ormanına sahiptir?",
-    "cevaplar": ["Brezilya", "Kanada", "Rusya", "ABD"],
+    "cevaplar": ["Brezilya", "Kanada", "ABD", "Rusya"],
     "dogruCevap": "Rusya",
     "zorluk": 3,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Türkçede kaç tane sesli harf vardır?",
@@ -1226,10 +1079,10 @@
   },
   {
     "soru": "Salda Gölü hangi ilimizdedir?",
-    "cevaplar": ["Van", "Konya", "Burdur", "İzmir"],
+    "cevaplar": ["Burdur", "Konya", "Van", "İzmir"],
     "dogruCevap": "Burdur",
     "zorluk": 4,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Hangi şair aynı zamanda ünlü bir matematikçi ve astronomdur?",
@@ -1237,13 +1090,6 @@
     "dogruCevap": "Ömer Hayyam",
     "zorluk": 3,
     "kategori": "sanat"
-  },
-  {
-    "soru": "Dünyada kaç ülke var?",
-    "cevaplar": ["193", "195", "197", "201"],
-    "dogruCevap": "195",
-    "zorluk": 3,
-    "kategori": "genel"
   },
   {
     "soru": "Hangi memeli hayvan yumurtlar?",
@@ -1260,16 +1106,9 @@
     "kategori": "tarih"
   },
   {
-    "soru": "Dünyada en çok zehirli yılan türü barındıran ülke hangisidir?",
-    "cevaplar": ["Brezilya", "Hindistan", "Avustralya", "Meksika"],
-    "dogruCevap": "Avustralya",
-    "zorluk": 3,
-    "kategori": "bilim"
-  },
-  {
-    "soru": "Atatürk soyadını hangi kanunla aldı?",
-    "cevaplar": ["Soyadı Kanunu", "TBMM Kararı", "Bakanlar Kurulu Kararı", "Anayasa Değişikliği"],
-    "dogruCevap": "TBMM Kararı",
+    "soru": "Mustafa Kemal'e 'Atatürk' soyadını hangi kurum vermiştir?",
+    "cevaplar": ["Türkiye Büyük Millet Meclisi", "Bakanlar Kurulu", "Cumhurbaşkanlığı Divanı", "Anayasa Mahkemesi"],
+    "dogruCevap": "Türkiye Büyük Millet Meclisi",
     "zorluk": 4,
     "kategori": "tarih"
   },
@@ -1285,7 +1124,7 @@
     "cevaplar": ["2", "3", "4", "5"],
     "dogruCevap": "4",
     "zorluk": 1,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Hz. Muhammed hangi şehirde doğmuştur?",
@@ -1295,16 +1134,9 @@
     "kategori": "tarih"
   },
   {
-    "soru": "Dünyanın en büyük çiçeği hangisidir?",
-    "cevaplar": ["Ayçiçeği", "Lotus", "Rafflesia", "Yüksük Otu"],
+    "soru": "Dünyanın en büyük tek çiçeği hangisidir?",
+    "cevaplar": ["Ayçiçeği", "Lotus", "Yüksük Otu", "Rafflesia"],
     "dogruCevap": "Rafflesia",
-    "zorluk": 4,
-    "kategori": "bilim"
-  },
-  {
-    "soru": "Türkiye'de 2025 itibarıyla kaç tane UNESCO Dünya Mirası alanı var?",
-    "cevaplar": ["18", "20", "22", "24"],
-    "dogruCevap": "22",
     "zorluk": 4,
     "kategori": "bilim"
   },
@@ -1324,7 +1156,7 @@
   },
   {
     "soru": "Hangi hayvan 'melemek' sesiyle ses çıkarır?",
-    "cevaplar": ["İnek", "At", "Koyun", "Eşek"],
+    "cevaplar": ["Koyun", "At", "İnek", "Eşek"],
     "dogruCevap": "Koyun",
     "zorluk": 1,
     "kategori": "bilim"
@@ -1338,7 +1170,7 @@
   },
   {
     "soru": "Hangi meyvenin içinde çekirdek yoktur?",
-    "cevaplar": ["Elma", "Kiraz", "Muz", "Şeftali"],
+    "cevaplar": ["Elma", "Kiraz", "Şeftali", "Muz"],
     "dogruCevap": "Muz",
     "zorluk": 1,
     "kategori": "bilim"
@@ -1359,28 +1191,28 @@
   },
   {
     "soru": "Portakal hangi vitaminin en zengin kaynağıdır?",
-    "cevaplar": ["A vitamini", "B vitamini", "C vitamini", "D vitamini"],
+    "cevaplar": ["C vitamini", "B vitamini", "A vitamini", "D vitamini"],
     "dogruCevap": "C vitamini",
     "zorluk": 1,
     "kategori": "bilim"
   },
   {
     "soru": "Hangi hayvan en uzun boyunlu kara hayvanıdır?",
-    "cevaplar": ["Fil", "Deve", "Zürafa", "At"],
+    "cevaplar": ["Fil", "Deve", "At", "Zürafa"],
     "dogruCevap": "Zürafa",
     "zorluk": 1,
     "kategori": "bilim"
   },
   {
     "soru": "Türkiye hangi kıtada yer alır?",
-    "cevaplar": ["Sadece Asya", "Sadece Avrupa", "Hem Asya hem Avrupa", "Afrika"],
+    "cevaplar": ["Hem Asya hem Avrupa", "Sadece Avrupa", "Sadece Asya", "Afrika"],
     "dogruCevap": "Hem Asya hem Avrupa",
     "zorluk": 1,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Hangi spor 11 kişilik iki takım arasında oynanır?",
-    "cevaplar": ["Basketbol", "Voleybol", "Futbol", "Hentbol"],
+    "cevaplar": ["Basketbol", "Voleybol", "Hentbol", "Futbol"],
     "dogruCevap": "Futbol",
     "zorluk": 1,
     "kategori": "genel"
@@ -1394,27 +1226,27 @@
   },
   {
     "soru": "Hangi organ kanı vücuda pompalar?",
-    "cevaplar": ["Beyin", "Böbrek", "Kalp", "Akciğer"],
+    "cevaplar": ["Kalp", "Böbrek", "Beyin", "Akciğer"],
     "dogruCevap": "Kalp",
     "zorluk": 1,
     "kategori": "bilim"
   },
   {
     "soru": "Hangisi bir programlama dili değildir?",
-    "cevaplar": ["Python", "Java", "Photoshop", "C++"],
+    "cevaplar": ["Python", "Java", "C++", "Photoshop"],
     "dogruCevap": "Photoshop",
     "zorluk": 2,
     "kategori": "bilim"
   },
   {
     "soru": "Antalya hangi denize kıyısı vardır?",
-    "cevaplar": ["Karadeniz", "Ege Denizi", "Akdeniz", "Marmara Denizi"],
+    "cevaplar": ["Akdeniz", "Ege Denizi", "Karadeniz", "Marmara Denizi"],
     "dogruCevap": "Akdeniz",
     "zorluk": 1,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
-    "soru": "Hangi hayvan hem karada hem suda yaşar?",
+    "soru": "Aşağıdakilerden hangisi hem suda hem karada yaşayabilir?",
     "cevaplar": ["Kaplumbağa", "Köpek", "At", "Aslan"],
     "dogruCevap": "Kaplumbağa",
     "zorluk": 1,
@@ -1429,7 +1261,7 @@
   },
   {
     "soru": "Hangi organ nefes almamızı sağlar?",
-    "cevaplar": ["Karaciğer", "Böbrek", "Akciğer", "Mide"],
+    "cevaplar": ["Karaciğer", "Böbrek", "Mide", "Akciğer"],
     "dogruCevap": "Akciğer",
     "zorluk": 1,
     "kategori": "bilim"
@@ -1439,7 +1271,7 @@
     "cevaplar": ["Çin", "Hindistan", "ABD", "Endonezya"],
     "dogruCevap": "Hindistan",
     "zorluk": 2,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Türkiye'de asker kökenli olmayan ilk cumhurbaşkanı kimdir?",
@@ -1457,7 +1289,7 @@
   },
   {
     "soru": "Hangisi Osmanlı'nın bastığı ilk gümüş para birimidir?",
-    "cevaplar": ["Lira", "Kuruş", "Akçe", "Dirhem"],
+    "cevaplar": ["Akçe", "Kuruş", "Lira", "Dirhem"],
     "dogruCevap": "Akçe",
     "zorluk": 2,
     "kategori": "tarih"
@@ -1474,7 +1306,7 @@
     "cevaplar": ["Van", "Iğdır", "Ağrı", "Kars"],
     "dogruCevap": "Iğdır",
     "zorluk": 2,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Hangi Türk yazar Nobel Edebiyat ödülü kazanmıştır?",
@@ -1488,7 +1320,7 @@
     "cevaplar": ["100 milyon", "165 milyon", "200 milyon", "250 milyon"],
     "dogruCevap": "165 milyon",
     "zorluk": 3,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Hangi element insan vücudunda en fazla bulunan metaldir?",
@@ -1506,10 +1338,10 @@
   },
   {
     "soru": "Dünyanın en yüksek şelalesi hangisidir?",
-    "cevaplar": ["Niagara", "Victoria", "Angel", "İguazu"],
+    "cevaplar": ["Niagara", "Victoria", "İguazu", "Angel"],
     "dogruCevap": "Angel",
     "zorluk": 4,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Fatih'in İstanbul kuşatmasında kullandığı büyük topları döken usta kimdir?",
@@ -1520,7 +1352,7 @@
   },
   {
     "soru": "Hangi ülke dünyanın en fazla altın rezervine sahiptir?",
-    "cevaplar": ["Çin", "Rusya", "ABD", "Avustralya"],
+    "cevaplar": ["ABD", "Rusya", "Çin", "Avustralya"],
     "dogruCevap": "ABD",
     "zorluk": 4,
     "kategori": "genel"
@@ -1541,10 +1373,10 @@
   },
   {
     "soru": "Hangi şehir hem Asya hem Avrupa kıtasında yer alır?",
-    "cevaplar": ["Moskova", "Kahire", "İstanbul", "Tahran"],
+    "cevaplar": ["Moskova", "Kahire", "Tahran", "İstanbul"],
     "dogruCevap": "İstanbul",
     "zorluk": 1,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Kur'an-ı Kerim kaç sureden oluşur?",
@@ -1565,25 +1397,25 @@
     "cevaplar": ["Himalayalar", "And Dağları", "Kayalık Dağlar", "Alpler"],
     "dogruCevap": "And Dağları",
     "zorluk": 4,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Hangisi Türkiye'nin en eski çini üretim merkezidir?",
     "cevaplar": ["Kütahya", "İznik", "Afyon", "Eskişehir"],
     "dogruCevap": "İznik",
     "zorluk": 4,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Bozcaada hangi ilimize bağlıdır?",
     "cevaplar": ["Balıkesir", "Çanakkale", "İzmir", "Muğla"],
     "dogruCevap": "Çanakkale",
     "zorluk": 4,
-    "kategori": "bilim"
+    "kategori": "genel"
   },
   {
     "soru": "Türkiye'nin ilk devlet havayolu şirketi hangisidir?",
-    "cevaplar": ["Türk Hava Yolları", "Türk Kuşu", "Devlet Hava Yolları", "Anadolu Jet"],
+    "cevaplar": ["Devlet Hava Yolları", "Türk Kuşu", "Türk Hava Yolları", "Anadolu Jet"],
     "dogruCevap": "Devlet Hava Yolları",
     "zorluk": 4,
     "kategori": "tarih"
@@ -1593,20 +1425,6 @@
     "cevaplar": ["Oxford", "Bologna", "Karaviyyin", "El-Ezher"],
     "dogruCevap": "Karaviyyin",
     "zorluk": 4,
-    "kategori": "tarih"
-  },
-  {
-    "soru": "Atatürk'ün kişisel kütüphanesinde kaç kitap bulunmaktaydı?",
-    "cevaplar": ["2.000", "3.000", "4.000", "5.000"],
-    "dogruCevap": "4.000",
-    "zorluk": 3,
-    "kategori": "tarih"
-  },
-  {
-    "soru": "Kadeş Antlaşması hangi iki devlet arasında yapılmıştır?",
-    "cevaplar": ["Mısır - Hitit", "Mısır - Asur", "Hitit - Babil", "Asur - Pers"],
-    "dogruCevap": "Mısır - Hitit",
-    "zorluk": 6,
     "kategori": "tarih"
   },
   {
@@ -1705,6 +1523,3499 @@
     "cevaplar": ["Macaristan", "Avusturya", "Çekoslovakya", "Romanya"],
     "dogruCevap": "Macaristan",
     "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Efes Antik Kenti hangi ilimizdedir?",
+    "cevaplar": ["Muğla", "İzmir", "Aydın", "Manisa"],
+    "dogruCevap": "İzmir",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Pamukkale travertenleri hangi ilimizdedir?",
+    "cevaplar": ["Uşak", "Afyonkarahisar", "Denizli", "Burdur"],
+    "dogruCevap": "Denizli",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Anıtkabir hangi şehirdedir?",
+    "cevaplar": ["İstanbul", "Bursa", "İzmir", "Ankara"],
+    "dogruCevap": "Ankara",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Çanakkale Boğazı hangi iki denizi birbirine bağlar?",
+    "cevaplar": ["Ege Denizi ile Marmara Denizi", "Karadeniz ile Akdeniz", "Akdeniz ile Ege Denizi", "Karadeniz ile Marmara Denizi"],
+    "dogruCevap": "Ege Denizi ile Marmara Denizi",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "İstanbul Boğazı hangi iki denizi birbirine bağlar?",
+    "cevaplar": ["Karadeniz ile Akdeniz", "Karadeniz ile Marmara Denizi", "Akdeniz ile Ege Denizi", "Ege Denizi ile Marmara Denizi"],
+    "dogruCevap": "Karadeniz ile Marmara Denizi",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Türkiye'nin en kalabalık şehri hangisidir?",
+    "cevaplar": ["İstanbul", "Ankara", "İzmir", "Bursa"],
+    "dogruCevap": "İstanbul",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Hangisi Karadeniz kıyısındaki bir ilimizdir?",
+    "cevaplar": ["Konya", "Isparta", "Samsun", "Kayseri"],
+    "dogruCevap": "Samsun",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Hangisi Akdeniz kıyısındaki bir ilimizdir?",
+    "cevaplar": ["Erzurum", "Kütahya", "Sivas", "Mersin"],
+    "dogruCevap": "Mersin",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Gize Piramitleri hangi ülkededir?",
+    "cevaplar": ["Yunanistan", "Hindistan", "Mısır", "Meksika"],
+    "dogruCevap": "Mısır",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Eyfel Kulesi hangi şehirdedir?",
+    "cevaplar": ["Roma", "Paris", "Londra", "Madrid"],
+    "dogruCevap": "Paris",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Kolezyum hangi şehirdedir?",
+    "cevaplar": ["Atina", "Viyana", "Paris", "Roma"],
+    "dogruCevap": "Roma",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Özgürlük Heykeli hangi şehirdedir?",
+    "cevaplar": ["New York", "Washington", "Chicago", "Los Angeles"],
+    "dogruCevap": "New York",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Big Ben saati hangi şehirdedir?",
+    "cevaplar": ["Paris", "Dublin", "Amsterdam", "Londra"],
+    "dogruCevap": "Londra",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Berlin hangi ülkenin başkentidir?",
+    "cevaplar": ["Almanya", "Hollanda", "Polonya", "Avusturya"],
+    "dogruCevap": "Almanya",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Madrid hangi ülkenin başkentidir?",
+    "cevaplar": ["Portekiz", "Fransa", "İspanya", "İtalya"],
+    "dogruCevap": "İspanya",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Atina hangi ülkenin başkentidir?",
+    "cevaplar": ["Bulgaristan", "Yunanistan", "Mısır", "İtalya"],
+    "dogruCevap": "Yunanistan",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Tokyo hangi ülkenin başkentidir?",
+    "cevaplar": ["Japonya", "Çin", "Tayland", "Güney Kore"],
+    "dogruCevap": "Japonya",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Mevlânâ Celâleddîn-i Rûmî hangi şehirde yatmaktadır?",
+    "cevaplar": ["Kayseri", "Manisa", "Konya", "Bursa"],
+    "dogruCevap": "Konya",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Hangisi bir Türk halk dansıdır?",
+    "cevaplar": ["Samba", "Halay", "Vals", "Tango"],
+    "dogruCevap": "Halay",
+    "zorluk": 1,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Türk halk müziğinde en çok kullanılan çalgı hangisidir?",
+    "cevaplar": ["Org", "Piyano", "Arp", "Bağlama"],
+    "dogruCevap": "Bağlama",
+    "zorluk": 1,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Karagöz ve Hacivat hangi sanat dalına aittir?",
+    "cevaplar": ["Opera", "Gölge oyunu", "Bale", "Heykel"],
+    "dogruCevap": "Gölge oyunu",
+    "zorluk": 1,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Türkiye Cumhuriyeti hangi yıl ilan edilmiştir?",
+    "cevaplar": ["1919", "1920", "1923", "1938"],
+    "dogruCevap": "1923",
+    "zorluk": 1,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Cumhuriyet Bayramı hangi tarihte kutlanır?",
+    "cevaplar": ["29 Ekim", "30 Ağustos", "23 Nisan", "19 Mayıs"],
+    "dogruCevap": "29 Ekim",
+    "zorluk": 1,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "23 Nisan hangi bayram olarak kutlanır?",
+    "cevaplar": ["Gençlik ve Spor Bayramı", "Zafer Bayramı", "Ulusal Egemenlik ve Çocuk Bayramı", "Cumhuriyet Bayramı"],
+    "dogruCevap": "Ulusal Egemenlik ve Çocuk Bayramı",
+    "zorluk": 1,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "30 Ağustos hangi bayram olarak kutlanır?",
+    "cevaplar": ["Emek ve Dayanışma Günü", "Cumhuriyet Bayramı", "Çocuk Bayramı", "Zafer Bayramı"],
+    "dogruCevap": "Zafer Bayramı",
+    "zorluk": 1,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "19 Mayıs hangi bayram olarak kutlanır?",
+    "cevaplar": ["Ulusal Egemenlik ve Çocuk Bayramı", "Zafer Bayramı", "Atatürk'ü Anma, Gençlik ve Spor Bayramı", "Cumhuriyet Bayramı"],
+    "dogruCevap": "Atatürk'ü Anma, Gençlik ve Spor Bayramı",
+    "zorluk": 1,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "İstanbul'u fetheden Osmanlı padişahı kimdir?",
+    "cevaplar": ["Kanuni Sultan Süleyman", "Yavuz Sultan Selim", "II. Abdülhamid", "Fatih Sultan Mehmed"],
+    "dogruCevap": "Fatih Sultan Mehmed",
+    "zorluk": 1,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Atatürk hangi şehirde doğmuştur?",
+    "cevaplar": ["İstanbul", "Selanik", "Manastır", "Edirne"],
+    "dogruCevap": "Selanik",
+    "zorluk": 1,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "İstanbul hangi yılda fethedilmiştir?",
+    "cevaplar": ["1071", "1299", "1453", "1517"],
+    "dogruCevap": "1453",
+    "zorluk": 1,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "İstiklal Marşı'nın şairi kimdir?",
+    "cevaplar": ["Mehmet Akif Ersoy", "Yahya Kemal Beyatlı", "Ziya Gökalp", "Nazım Hikmet"],
+    "dogruCevap": "Mehmet Akif Ersoy",
+    "zorluk": 1,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Hangi deyim 'pişman olmak' anlamında kullanılır?",
+    "cevaplar": ["Dizini dövmek", "Göz yummak", "Burun kıvırmak", "Kulak kesilmek"],
+    "dogruCevap": "Dizini dövmek",
+    "zorluk": 1,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Hangi deyim 'çok şaşırmak' anlamında kullanılır?",
+    "cevaplar": ["Kulak kesilmek", "Burnundan solumak", "Ağzı kulaklarına varmak", "Küçük dilini yutmak"],
+    "dogruCevap": "Küçük dilini yutmak",
+    "zorluk": 1,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Ağzı kulaklarına varmak' deyimi hangi duyguyu anlatır?",
+    "cevaplar": ["Çok kızmak", "Çok korkmak", "Çok sevinmek", "Çok üzülmek"],
+    "dogruCevap": "Çok sevinmek",
+    "zorluk": 1,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Burnundan solumak' deyimi hangi anlamda kullanılır?",
+    "cevaplar": ["Hasta olmak", "Çok kızmak", "Çok sevinmek", "Uykusu gelmek"],
+    "dogruCevap": "Çok kızmak",
+    "zorluk": 1,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Kulak kesilmek' deyimi ne anlama gelir?",
+    "cevaplar": ["Dikkatle dinlemek", "Çok bağırmak", "Kulağı ağrımak", "Duymamazlıktan gelmek"],
+    "dogruCevap": "Dikkatle dinlemek",
+    "zorluk": 1,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Hangi atasözü doğru biçimde tamamlanmıştır?",
+    "cevaplar": ["Sütten ağzı yanan yoğurdu soğutmadan yer", "Sütten ağzı yanan yoğurdu üfleyerek yer", "Sütten ağzı yanan yoğurdu hiç yemez", "Sütten ağzı yanan yoğurdu hemen yer"],
+    "dogruCevap": "Sütten ağzı yanan yoğurdu üfleyerek yer",
+    "zorluk": 1,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Damlaya damlaya ...' atasözü nasıl tamamlanır?",
+    "cevaplar": ["deniz olur", "nehir olur", "göl olur", "çay olur"],
+    "dogruCevap": "göl olur",
+    "zorluk": 1,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Bir fincan kahvenin ...' atasözü nasıl tamamlanır?",
+    "cevaplar": ["bin yıl tadı kalır", "bir gün hatırı vardır", "yüz yıl lezzeti vardır", "kırk yıl hatırı vardır"],
+    "dogruCevap": "kırk yıl hatırı vardır",
+    "zorluk": 1,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Komşu komşunun ...' atasözü nasıl tamamlanır?",
+    "cevaplar": ["evine muhtaçtır", "sırrına muhtaçtır", "külüne muhtaçtır", "aşına muhtaçtır"],
+    "dogruCevap": "külüne muhtaçtır",
+    "zorluk": 1,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Gülü seven ...' atasözü nasıl tamamlanır?",
+    "cevaplar": ["kokusuna doyar", "rengini unutur", "bahçesini terk eder", "dikenine katlanır"],
+    "dogruCevap": "dikenine katlanır",
+    "zorluk": 1,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Voleybolda bir takım sahada kaç oyuncuyla yer alır?",
+    "cevaplar": ["6", "7", "5", "11"],
+    "dogruCevap": "6",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Basketbolda bir takım sahada kaç oyuncuyla yer alır?",
+    "cevaplar": ["7", "5", "6", "11"],
+    "dogruCevap": "5",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Olimpiyat bayrağında kaç halka bulunur?",
+    "cevaplar": ["5", "6", "7", "4"],
+    "dogruCevap": "5",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Hangi futbol takımı 'Kanaryalar' lakabıyla anılır?",
+    "cevaplar": ["Beşiktaş", "Trabzonspor", "Fenerbahçe", "Galatasaray"],
+    "dogruCevap": "Fenerbahçe",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Beşiktaş'ın forma renkleri hangileridir?",
+    "cevaplar": ["Sarı-Lacivert", "Siyah-Beyaz", "Bordo-Mavi", "Sarı-Kırmızı"],
+    "dogruCevap": "Siyah-Beyaz",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Galatasaray'ın forma renkleri hangileridir?",
+    "cevaplar": ["Bordo-Mavi", "Siyah-Beyaz", "Sarı-Lacivert", "Sarı-Kırmızı"],
+    "dogruCevap": "Sarı-Kırmızı",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Trabzonspor'un forma renkleri hangileridir?",
+    "cevaplar": ["Bordo-Mavi", "Sarı-Kırmızı", "Siyah-Beyaz", "Yeşil-Beyaz"],
+    "dogruCevap": "Bordo-Mavi",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Dünya Kupası kaç yılda bir düzenlenir?",
+    "cevaplar": ["5", "3", "2", "4"],
+    "dogruCevap": "4",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Wimbledon turnuvası hangi spor dalında düzenlenir?",
+    "cevaplar": ["Kriket", "Tenis", "Golf", "Atletizm"],
+    "dogruCevap": "Tenis",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Tour de France yarışı hangi spor dalına aittir?",
+    "cevaplar": ["Otomobil yarışı", "Yelken", "Bisiklet", "Atletizm"],
+    "dogruCevap": "Bisiklet",
+    "zorluk": 1,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Nasreddin Hoca'nın türbesi hangi ilçemizdedir?",
+    "cevaplar": ["Safranbolu", "Akşehir", "Beypazarı", "Bergama"],
+    "dogruCevap": "Akşehir",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Çalıkuşu romanının yazarı kimdir?",
+    "cevaplar": ["Halide Edib Adıvar", "Refik Halit Karay", "Peyami Safa", "Reşat Nuri Güntekin"],
+    "dogruCevap": "Reşat Nuri Güntekin",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "İnce Memed romanının yazarı kimdir?",
+    "cevaplar": ["Fakir Baykurt", "Orhan Kemal", "Yaşar Kemal", "Kemal Tahir"],
+    "dogruCevap": "Yaşar Kemal",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Kuyucaklı Yusuf romanının yazarı kimdir?",
+    "cevaplar": ["Sabahattin Ali", "Sait Faik Abasıyanık", "Oğuz Atay", "Yusuf Atılgan"],
+    "dogruCevap": "Sabahattin Ali",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Sinekli Bakkal romanının yazarı kimdir?",
+    "cevaplar": ["Yakup Kadri Karaosmanoğlu", "Reşat Nuri Güntekin", "Halide Edib Adıvar", "Peyami Safa"],
+    "dogruCevap": "Halide Edib Adıvar",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Simyacı romanının yazarı kimdir?",
+    "cevaplar": ["Orhan Pamuk", "Dan Brown", "Umberto Eco", "Paulo Coelho"],
+    "dogruCevap": "Paulo Coelho",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Suç ve Ceza romanının yazarı kimdir?",
+    "cevaplar": ["Dostoyevski", "Gogol", "Tolstoy", "Çehov"],
+    "dogruCevap": "Dostoyevski",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Savaş ve Barış romanının yazarı kimdir?",
+    "cevaplar": ["Puşkin", "Tolstoy", "Dostoyevski", "Gorki"],
+    "dogruCevap": "Tolstoy",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Sefiller romanının yazarı kimdir?",
+    "cevaplar": ["Alexandre Dumas", "Flaubert", "Victor Hugo", "Balzac"],
+    "dogruCevap": "Victor Hugo",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Küçük Prens kitabının yazarı kimdir?",
+    "cevaplar": ["Antoine de Saint-Exupéry", "Albert Camus", "Jules Verne", "Victor Hugo"],
+    "dogruCevap": "Antoine de Saint-Exupéry",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "1984 romanının yazarı kimdir?",
+    "cevaplar": ["Franz Kafka", "George Orwell", "Aldous Huxley", "Ray Bradbury"],
+    "dogruCevap": "George Orwell",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Romeo ve Juliet oyununun yazarı kimdir?",
+    "cevaplar": ["Goethe", "Dante", "Molière", "William Shakespeare"],
+    "dogruCevap": "William Shakespeare",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Dört Mevsim adlı eserin bestecisi kimdir?",
+    "cevaplar": ["Vivaldi", "Bach", "Chopin", "Mozart"],
+    "dogruCevap": "Vivaldi",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Für Elise (Elise için) parçasının bestecisi kimdir?",
+    "cevaplar": ["Schubert", "Beethoven", "Brahms", "Mozart"],
+    "dogruCevap": "Beethoven",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Ayçiçekleri tablosunun ressamı kimdir?",
+    "cevaplar": ["Paul Cézanne", "Pablo Picasso", "Vincent van Gogh", "Claude Monet"],
+    "dogruCevap": "Vincent van Gogh",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Son Akşam Yemeği tablosunun ressamı kimdir?",
+    "cevaplar": ["Raphael", "Michelangelo", "Rembrandt", "Leonardo da Vinci"],
+    "dogruCevap": "Leonardo da Vinci",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Titanic filminin yönetmeni kimdir?",
+    "cevaplar": ["Ridley Scott", "Christopher Nolan", "James Cameron", "Steven Spielberg"],
+    "dogruCevap": "James Cameron",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Forrest Gump filminde başrolü kim oynamıştır?",
+    "cevaplar": ["Robert De Niro", "Tom Hanks", "Brad Pitt", "Tom Cruise"],
+    "dogruCevap": "Tom Hanks",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Tosun Paşa filminde başrolü hangi oyuncu üstlenmiştir?",
+    "cevaplar": ["Şener Şen", "Tarık Akan", "Cüneyt Arkın", "Kemal Sunal"],
+    "dogruCevap": "Kemal Sunal",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Gülpembe şarkısı hangi sanatçıya aittir?",
+    "cevaplar": ["Barış Manço", "Erkin Koray", "Cem Karaca", "Tarkan"],
+    "dogruCevap": "Barış Manço",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Şımarık şarkısı hangi sanatçıya aittir?",
+    "cevaplar": ["Ajda Pekkan", "Mustafa Sandal", "Kenan Doğulu", "Tarkan"],
+    "dogruCevap": "Tarkan",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Gülümse şarkısı hangi sanatçıya aittir?",
+    "cevaplar": ["Sezen Aksu", "Sertab Erener", "Ajda Pekkan", "Nilüfer"],
+    "dogruCevap": "Sezen Aksu",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Hangi sanatçı 'Sanat Güneşi' olarak anılır?",
+    "cevaplar": ["Müzeyyen Senar", "Zeki Müren", "Bülent Ersoy", "Orhan Gencebay"],
+    "dogruCevap": "Zeki Müren",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Hangi sanatçı 'Süperstar' olarak anılır?",
+    "cevaplar": ["Sibel Can", "Nükhet Duru", "Ajda Pekkan", "Sezen Aksu"],
+    "dogruCevap": "Ajda Pekkan",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Mütevazı' sözcüğü ne anlama gelir?",
+    "cevaplar": ["Hızlı", "Cömert", "Alçakgönüllü", "Dikkatli"],
+    "dogruCevap": "Alçakgönüllü",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Tebessüm' sözcüğü ne anlama gelir?",
+    "cevaplar": ["Gülümseme", "Üzüntü", "Hayret", "Öfke"],
+    "dogruCevap": "Gülümseme",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Sükût' sözcüğü ne anlama gelir?",
+    "cevaplar": ["Yalnızlık", "Sessizlik", "Telaş", "Hareket"],
+    "dogruCevap": "Sessizlik",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Hasret' sözcüğü ne anlama gelir?",
+    "cevaplar": ["Kıskançlık", "Korku", "Merak", "Özlem"],
+    "dogruCevap": "Özlem",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Kâinat' sözcüğü ne anlama gelir?",
+    "cevaplar": ["Dünya", "Evren", "Gökyüzü", "Deniz"],
+    "dogruCevap": "Evren",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Nihayet' sözcüğü ne anlama gelir?",
+    "cevaplar": ["Başlangıç", "Arasıra", "Son, sonunda", "Birden"],
+    "dogruCevap": "Son, sonunda",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Gam' sözcüğü ne anlama gelir?",
+    "cevaplar": ["Sevinç", "Güç", "Hız", "Keder, üzüntü"],
+    "dogruCevap": "Keder, üzüntü",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Cesur' sözcüğünün zıt anlamlısı hangisidir?",
+    "cevaplar": ["Korkak", "Yiğit", "Atılgan", "Gözü pek"],
+    "dogruCevap": "Korkak",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Hangi deyim 'çok yorulmak' anlamında kullanılır?",
+    "cevaplar": ["Dili tutulmak", "Gözü pek olmak", "Kan ter içinde kalmak", "Burnu havada olmak"],
+    "dogruCevap": "Kan ter içinde kalmak",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Göz yummak' deyimi ne anlama gelir?",
+    "cevaplar": ["Çok sevinmek", "Uyumak", "Hızlı koşmak", "Bir yanlışı görmezden gelmek"],
+    "dogruCevap": "Bir yanlışı görmezden gelmek",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Taşıma suyla değirmen dönmez' atasözü neyi anlatır?",
+    "cevaplar": ["İşçilerin yardımı önemlidir", "Kalıcı işler geçici desteklerle yürümez", "Su çok değerlidir", "Değirmen taşla yapılır"],
+    "dogruCevap": "Kalıcı işler geçici desteklerle yürümez",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Ağaç yaşken eğilir' atasözü neyi anlatır?",
+    "cevaplar": ["Eğitime erken yaşta başlamanın önemini", "Yaşlıların saygınlığını", "Ağaçların bakımını", "Doğanın korunmasını"],
+    "dogruCevap": "Eğitime erken yaşta başlamanın önemini",
+    "zorluk": 2,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?",
+    "cevaplar": ["29 Ekim 1923", "19 Mayıs 1919", "30 Ağustos 1922", "23 Nisan 1920"],
+    "dogruCevap": "23 Nisan 1920",
+    "zorluk": 2,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Lozan Barış Antlaşması hangi yılda imzalanmıştır?",
+    "cevaplar": ["1920", "1922", "1923", "1925"],
+    "dogruCevap": "1923",
+    "zorluk": 2,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "I. Dünya Savaşı hangi yıl başlamıştır?",
+    "cevaplar": ["1912", "1914", "1916", "1918"],
+    "dogruCevap": "1914",
+    "zorluk": 2,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Kristof Kolomb Amerika kıtasına hangi yıl ulaşmıştır?",
+    "cevaplar": ["1453", "1492", "1517", "1588"],
+    "dogruCevap": "1492",
+    "zorluk": 2,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Ay'a ilk insan hangi yıl ayak basmıştır?",
+    "cevaplar": ["1961", "1965", "1969", "1972"],
+    "dogruCevap": "1969",
+    "zorluk": 2,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Hiroşima'ya atom bombası hangi yıl atılmıştır?",
+    "cevaplar": ["1939", "1942", "1945", "1950"],
+    "dogruCevap": "1945",
+    "zorluk": 2,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Osmanlı Devleti'nin Edirne'den önceki başkenti hangisidir?",
+    "cevaplar": ["Bursa", "Konya", "İstanbul", "Ankara"],
+    "dogruCevap": "Bursa",
+    "zorluk": 2,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Türkiye'nin yüzölçümü bakımından en büyük ili hangisidir?",
+    "cevaplar": ["Ankara", "Konya", "Sivas", "Erzurum"],
+    "dogruCevap": "Konya",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Erciyes Dağı hangi ilimizdedir?",
+    "cevaplar": ["Niğde", "Sivas", "Kayseri", "Nevşehir"],
+    "dogruCevap": "Kayseri",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Uludağ hangi ilimizdedir?",
+    "cevaplar": ["Sakarya", "Bilecik", "Balıkesir", "Bursa"],
+    "dogruCevap": "Bursa",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Kanada'nın başkenti neresidir?",
+    "cevaplar": ["Toronto", "Ottawa", "Montreal", "Vancouver"],
+    "dogruCevap": "Ottawa",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Azerbaycan'ın başkenti neresidir?",
+    "cevaplar": ["Tiflis", "Taşkent", "Bakü", "Erivan"],
+    "dogruCevap": "Bakü",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Bulgaristan'ın başkenti neresidir?",
+    "cevaplar": ["Sofya", "Üsküp", "Bükreş", "Belgrad"],
+    "dogruCevap": "Sofya",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "İran'ın başkenti neresidir?",
+    "cevaplar": ["Tahran", "Şam", "Kabil", "Bağdat"],
+    "dogruCevap": "Tahran",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Suriye'nin başkenti neresidir?",
+    "cevaplar": ["Amman", "Bağdat", "Şam", "Beyrut"],
+    "dogruCevap": "Şam",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Avusturya'nın başkenti neresidir?",
+    "cevaplar": ["Berlin", "Viyana", "Bern", "Prag"],
+    "dogruCevap": "Viyana",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Macaristan'ın başkenti neresidir?",
+    "cevaplar": ["Varşova", "Bükreş", "Prag", "Budapeşte"],
+    "dogruCevap": "Budapeşte",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Portekiz'in başkenti neresidir?",
+    "cevaplar": ["Porto", "Madrid", "Lizbon", "Barselona"],
+    "dogruCevap": "Lizbon",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Çin'in başkenti neresidir?",
+    "cevaplar": ["Pekin", "Hong Kong", "Tokyo", "Şanghay"],
+    "dogruCevap": "Pekin",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Arjantin'in başkenti neresidir?",
+    "cevaplar": ["Montevideo", "Buenos Aires", "Santiago", "Lima"],
+    "dogruCevap": "Buenos Aires",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Meksika'nın başkenti neresidir?",
+    "cevaplar": ["Guadalajara", "Havana", "Bogota", "Meksiko"],
+    "dogruCevap": "Meksiko",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "İsveç'in başkenti neresidir?",
+    "cevaplar": ["Oslo", "Stockholm", "Helsinki", "Kopenhag"],
+    "dogruCevap": "Stockholm",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Norveç'in başkenti neresidir?",
+    "cevaplar": ["Helsinki", "Kopenhag", "Stockholm", "Oslo"],
+    "dogruCevap": "Oslo",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Güney Kore'nin başkenti neresidir?",
+    "cevaplar": ["Seul", "Pekin", "Tokyo", "Bangkok"],
+    "dogruCevap": "Seul",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Polonya'nın başkenti neresidir?",
+    "cevaplar": ["Krakow", "Budapeşte", "Varşova", "Prag"],
+    "dogruCevap": "Varşova",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Naim Süleymanoğlu hangi lakapla anılır?",
+    "cevaplar": ["Demir Adam", "Boğa", "Altın Çocuk", "Cep Herkülü"],
+    "dogruCevap": "Cep Herkülü",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Halil Mutlu hangi spor dalında olimpiyat şampiyonu olmuştur?",
+    "cevaplar": ["Halter", "Güreş", "Boks", "Atletizm"],
+    "dogruCevap": "Halter",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Hakan Şükür hangi lakapla anılır?",
+    "cevaplar": ["Kanarya", "Boğa", "Kartal", "Aslan"],
+    "dogruCevap": "Boğa",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Türkiye 2002 Dünya Kupası'nı kaçıncı sırada bitirmiştir?",
+    "cevaplar": ["Birinci", "İkinci", "Üçüncü", "Dördüncü"],
+    "dogruCevap": "Üçüncü",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Satrançta en güçlü taş hangisidir?",
+    "cevaplar": ["Şah", "Fil", "Vezir", "Kale"],
+    "dogruCevap": "Vezir",
+    "zorluk": 2,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Malazgirt Savaşı hangi yılda yapılmıştır?",
+    "cevaplar": ["1071", "1176", "1243", "1389"],
+    "dogruCevap": "1071",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Atatürk hangi yılda vefat etmiştir?",
+    "cevaplar": ["1934", "1936", "1938", "1940"],
+    "dogruCevap": "1938",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Nutuk hangi yılda okunmuştur?",
+    "cevaplar": ["1923", "1925", "1927", "1930"],
+    "dogruCevap": "1927",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Sivas Kongresi hangi yılda toplanmıştır?",
+    "cevaplar": ["1919", "1920", "1921", "1922"],
+    "dogruCevap": "1919",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Büyük Taarruz hangi yılda başlamıştır?",
+    "cevaplar": ["1919", "1920", "1921", "1922"],
+    "dogruCevap": "1922",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Saltanat hangi yılda kaldırılmıştır?",
+    "cevaplar": ["1920", "1922", "1923", "1924"],
+    "dogruCevap": "1922",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Türkiye'de Medeni Kanun hangi yılda kabul edilmiştir?",
+    "cevaplar": ["1923", "1926", "1928", "1934"],
+    "dogruCevap": "1926",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Şapka Kanunu hangi yılda çıkarılmıştır?",
+    "cevaplar": ["1923", "1925", "1928", "1934"],
+    "dogruCevap": "1925",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Tanzimat Fermanı hangi yılda ilan edilmiştir?",
+    "cevaplar": ["1826", "1839", "1856", "1876"],
+    "dogruCevap": "1839",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "II. Meşrutiyet hangi yılda ilan edilmiştir?",
+    "cevaplar": ["1876", "1908", "1914", "1923"],
+    "dogruCevap": "1908",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Çanakkale Deniz Zaferi hangi tarihte kazanılmıştır?",
+    "cevaplar": ["10 Ağustos 1915", "25 Nisan 1915", "30 Ağustos 1915", "18 Mart 1915"],
+    "dogruCevap": "18 Mart 1915",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Fatih Sultan Mehmed İstanbul kuşatmasında donanmasını hangi körfeze karadan indirmiştir?",
+    "cevaplar": ["Haliç", "İzmit Körfezi", "Saros Körfezi", "Gemlik Körfezi"],
+    "dogruCevap": "Haliç",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Topkapı Sarayı'nı hangi padişah yaptırmıştır?",
+    "cevaplar": ["I. Ahmed", "Fatih Sultan Mehmed", "Kanuni Sultan Süleyman", "II. Bayezid"],
+    "dogruCevap": "Fatih Sultan Mehmed",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Türkiye'nin ikinci cumhurbaşkanı kimdir?",
+    "cevaplar": ["Fevzi Çakmak", "Celal Bayar", "İsmet İnönü", "Cemal Gürsel"],
+    "dogruCevap": "İsmet İnönü",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Türkiye'nin ilk kadın başbakanı kimdir?",
+    "cevaplar": ["Türkan Akyol", "Meral Akşener", "Güler Sabancı", "Tansu Çiller"],
+    "dogruCevap": "Tansu Çiller",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Türkiye hangi yılda NATO'ya üye olmuştur?",
+    "cevaplar": ["1945", "1949", "1952", "1960"],
+    "dogruCevap": "1952",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Kıbrıs Barış Harekâtı hangi yılda yapılmıştır?",
+    "cevaplar": ["1964", "1971", "1974", "1980"],
+    "dogruCevap": "1974",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Napolyon'un Waterloo'da yenildiği yıl hangisidir?",
+    "cevaplar": ["1789", "1799", "1815", "1848"],
+    "dogruCevap": "1815",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Rus Devrimi hangi yılda gerçekleşmiştir?",
+    "cevaplar": ["1905", "1914", "1917", "1921"],
+    "dogruCevap": "1917",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Sovyetler Birliği hangi yılda dağılmıştır?",
+    "cevaplar": ["1985", "1989", "1991", "1995"],
+    "dogruCevap": "1991",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Matbaayı Avrupa'da geliştiren kişi kimdir?",
+    "cevaplar": ["Martin Luther", "Gutenberg", "Galileo", "Kopernik"],
+    "dogruCevap": "Gutenberg",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Hindistan'ın bağımsızlık mücadelesinin önderi olarak bilinen kişi kimdir?",
+    "cevaplar": ["Mahatma Gandhi", "Buda", "Tagore", "Aşoka"],
+    "dogruCevap": "Mahatma Gandhi",
+    "zorluk": 3,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Gürcistan'ın başkenti neresidir?",
+    "cevaplar": ["Tiflis", "Batum", "Erivan", "Bakü"],
+    "dogruCevap": "Tiflis",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Ermenistan'ın başkenti neresidir?",
+    "cevaplar": ["Tiflis", "Gümrü", "Erivan", "Bakü"],
+    "dogruCevap": "Erivan",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "İsviçre'nin başkenti neresidir?",
+    "cevaplar": ["Cenevre", "Basel", "Zürih", "Bern"],
+    "dogruCevap": "Bern",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Hindistan'ın başkenti neresidir?",
+    "cevaplar": ["Kalküta", "Yeni Delhi", "Bangalor", "Mumbai"],
+    "dogruCevap": "Yeni Delhi",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Pakistan'ın başkenti neresidir?",
+    "cevaplar": ["Karaçi", "Lahor", "İslamabad", "Kabil"],
+    "dogruCevap": "İslamabad",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Özbekistan'ın başkenti neresidir?",
+    "cevaplar": ["Almatı", "Taşkent", "Semerkant", "Buhara"],
+    "dogruCevap": "Taşkent",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Şili'nin başkenti neresidir?",
+    "cevaplar": ["Bogota", "Lima", "Montevideo", "Santiago"],
+    "dogruCevap": "Santiago",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Peru'nun başkenti neresidir?",
+    "cevaplar": ["Lima", "La Paz", "Santiago", "Quito"],
+    "dogruCevap": "Lima",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Küba'nın başkenti neresidir?",
+    "cevaplar": ["Havana", "Santo Domingo", "Panama", "Kingston"],
+    "dogruCevap": "Havana",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Finlandiya'nın başkenti neresidir?",
+    "cevaplar": ["Oslo", "Helsinki", "Stockholm", "Tallinn"],
+    "dogruCevap": "Helsinki",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Danimarka'nın başkenti neresidir?",
+    "cevaplar": ["Oslo", "Stockholm", "Amsterdam", "Kopenhag"],
+    "dogruCevap": "Kopenhag",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "İrlanda'nın başkenti neresidir?",
+    "cevaplar": ["Belfast", "Edinburg", "Dublin", "Londra"],
+    "dogruCevap": "Dublin",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Belçika'nın başkenti neresidir?",
+    "cevaplar": ["Lüksemburg", "Anvers", "Amsterdam", "Brüksel"],
+    "dogruCevap": "Brüksel",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Romanya'nın başkenti neresidir?",
+    "cevaplar": ["Sofya", "Budapeşte", "Bükreş", "Belgrad"],
+    "dogruCevap": "Bükreş",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Sırbistan'ın başkenti neresidir?",
+    "cevaplar": ["Saraybosna", "Belgrad", "Üsküp", "Zagreb"],
+    "dogruCevap": "Belgrad",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Bosna Hersek'in başkenti neresidir?",
+    "cevaplar": ["Saraybosna", "Zagreb", "Belgrad", "Mostar"],
+    "dogruCevap": "Saraybosna",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Kuzey Makedonya'nın başkenti neresidir?",
+    "cevaplar": ["Sofya", "Üsküp", "Manastır", "Tiran"],
+    "dogruCevap": "Üsküp",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Çekya'nın başkenti neresidir?",
+    "cevaplar": ["Bratislava", "Brno", "Viyana", "Prag"],
+    "dogruCevap": "Prag",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Lübnan'ın başkenti neresidir?",
+    "cevaplar": ["Şam", "Kudüs", "Beyrut", "Amman"],
+    "dogruCevap": "Beyrut",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Ürdün'ün başkenti neresidir?",
+    "cevaplar": ["Amman", "Şam", "Bağdat", "Beyrut"],
+    "dogruCevap": "Amman",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Suudi Arabistan'ın başkenti neresidir?",
+    "cevaplar": ["Medine", "Riyad", "Mekke", "Cidde"],
+    "dogruCevap": "Riyad",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Afganistan'ın başkenti neresidir?",
+    "cevaplar": ["Kandehar", "İslamabad", "Kabil", "Tahran"],
+    "dogruCevap": "Kabil",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Tayland'ın başkenti neresidir?",
+    "cevaplar": ["Bangkok", "Kuala Lumpur", "Manila", "Hanoi"],
+    "dogruCevap": "Bangkok",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Fas'ın başkenti neresidir?",
+    "cevaplar": ["Tunus", "Marakeş", "Kazablanka", "Rabat"],
+    "dogruCevap": "Rabat",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Brezilya'nın başkenti neresidir?",
+    "cevaplar": ["Buenos Aires", "Rio de Janeiro", "Brasília", "São Paulo"],
+    "dogruCevap": "Brasília",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Kıbrıs adasının başkenti olan şehir hangisidir?",
+    "cevaplar": ["Lefkoşa", "Limasol", "Girne", "Gazimağusa"],
+    "dogruCevap": "Lefkoşa",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Türkiye'nin en güneyindeki ili hangisidir?",
+    "cevaplar": ["Mersin", "Hatay", "Mardin", "Osmaniye"],
+    "dogruCevap": "Hatay",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Türkiye'nin en kuzeyindeki ili hangisidir?",
+    "cevaplar": ["Kastamonu", "Samsun", "Zonguldak", "Sinop"],
+    "dogruCevap": "Sinop",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Yüzölçümü bakımından Türkiye'nin en küçük ili hangisidir?",
+    "cevaplar": ["Bartın", "Karabük", "Yalova", "Kilis"],
+    "dogruCevap": "Yalova",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Sapanca Gölü hangi ilimizde yer alır?",
+    "cevaplar": ["Bolu", "Düzce", "Kocaeli", "Sakarya"],
+    "dogruCevap": "Sakarya",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "İznik Gölü hangi ilimizde yer alır?",
+    "cevaplar": ["Bursa", "Yalova", "Bilecik", "Sakarya"],
+    "dogruCevap": "Bursa",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Eğirdir Gölü hangi ilimizde yer alır?",
+    "cevaplar": ["Antalya", "Isparta", "Burdur", "Afyonkarahisar"],
+    "dogruCevap": "Isparta",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Atatürk Barajı hangi nehir üzerindedir?",
+    "cevaplar": ["Fırat", "Sakarya", "Dicle", "Kızılırmak"],
+    "dogruCevap": "Fırat",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Kaçkar Dağları hangi bölgemizde yer alır?",
+    "cevaplar": ["Doğu Anadolu Bölgesi", "Akdeniz Bölgesi", "Ege Bölgesi", "Karadeniz Bölgesi"],
+    "dogruCevap": "Karadeniz Bölgesi",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Süveyş Kanalı hangi iki denizi birbirine bağlar?",
+    "cevaplar": ["Akdeniz ile Atlas Okyanusu", "Akdeniz ile Kızıldeniz", "Karadeniz ile Akdeniz", "Kızıldeniz ile Hint Okyanusu"],
+    "dogruCevap": "Akdeniz ile Kızıldeniz",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Dicle ve Fırat nehirleri arasında kalan bölgeye ne ad verilir?",
+    "cevaplar": ["Kafkasya", "Trakya", "Mezopotamya", "Anadolu"],
+    "dogruCevap": "Mezopotamya",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Antik Olimpiyat Oyunları hangi ülkede başlamıştır?",
+    "cevaplar": ["Türkiye", "Mısır", "Yunanistan", "İtalya"],
+    "dogruCevap": "Yunanistan",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "İlk Dünya Kupası hangi yılda ve hangi ülkede düzenlenmiştir?",
+    "cevaplar": ["1930 - Uruguay", "1934 - İtalya", "1930 - Brezilya", "1950 - Brezilya"],
+    "dogruCevap": "1930 - Uruguay",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "2022 Dünya Kupası'nı hangi ülke kazanmıştır?",
+    "cevaplar": ["Hırvatistan", "Arjantin", "Brezilya", "Fransa"],
+    "dogruCevap": "Arjantin",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Fenerbahçe hangi yılda kurulmuştur?",
+    "cevaplar": ["1903", "1905", "1907", "1923"],
+    "dogruCevap": "1907",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Galatasaray hangi yılda kurulmuştur?",
+    "cevaplar": ["1903", "1905", "1907", "1912"],
+    "dogruCevap": "1905",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Beşiktaş hangi yılda kurulmuştur?",
+    "cevaplar": ["1903", "1905", "1907", "1911"],
+    "dogruCevap": "1903",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Michael Jordan hangi basketbol takımıyla altı şampiyonluk kazanmıştır?",
+    "cevaplar": ["Detroit Pistons", "Los Angeles Lakers", "Boston Celtics", "Chicago Bulls"],
+    "dogruCevap": "Chicago Bulls",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Muhammed Ali hangi spor dalıyla ünlenmiştir?",
+    "cevaplar": ["Tenis", "Karate", "Boks", "Güreş"],
+    "dogruCevap": "Boks",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Avrupa'nın en büyük kulüp turnuvası olan Şampiyonlar Ligi'ni en çok kazanan takım hangisidir?",
+    "cevaplar": ["Real Madrid", "Barcelona", "Bayern Münih", "Milan"],
+    "dogruCevap": "Real Madrid",
+    "zorluk": 3,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Aylak Adam romanının yazarı kimdir?",
+    "cevaplar": ["Sait Faik Abasıyanık", "Yusuf Atılgan", "Bilge Karasu", "Oğuz Atay"],
+    "dogruCevap": "Yusuf Atılgan",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Saatleri Ayarlama Enstitüsü romanının yazarı kimdir?",
+    "cevaplar": ["Yakup Kadri Karaosmanoğlu", "Oğuz Atay", "Peyami Safa", "Ahmet Hamdi Tanpınar"],
+    "dogruCevap": "Ahmet Hamdi Tanpınar",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Huzur romanının yazarı kimdir?",
+    "cevaplar": ["Ahmet Hamdi Tanpınar", "Orhan Pamuk", "Reşat Nuri Güntekin", "Halit Ziya Uşaklıgil"],
+    "dogruCevap": "Ahmet Hamdi Tanpınar",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Yaban romanının yazarı kimdir?",
+    "cevaplar": ["Refik Halit Karay", "Halide Edib Adıvar", "Reşat Nuri Güntekin", "Yakup Kadri Karaosmanoğlu"],
+    "dogruCevap": "Yakup Kadri Karaosmanoğlu",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Bülbülü Öldürmek romanının yazarı kimdir?",
+    "cevaplar": ["Emily Brontë", "Harper Lee", "Jane Austen", "Agatha Christie"],
+    "dogruCevap": "Harper Lee",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Hayvan Çiftliği romanının yazarı kimdir?",
+    "cevaplar": ["Albert Camus", "Aldous Huxley", "George Orwell", "Franz Kafka"],
+    "dogruCevap": "George Orwell",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Dönüşüm adlı eserin yazarı kimdir?",
+    "cevaplar": ["Albert Camus", "Thomas Mann", "Franz Kafka", "Hermann Hesse"],
+    "dogruCevap": "Franz Kafka",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Yüzyıllık Yalnızlık romanının yazarı kimdir?",
+    "cevaplar": ["Pablo Neruda", "Gabriel García Márquez", "Jorge Luis Borges", "Mario Vargas Llosa"],
+    "dogruCevap": "Gabriel García Márquez",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Kuğu Gölü balesinin bestecisi kimdir?",
+    "cevaplar": ["Stravinski", "Rahmaninov", "Prokofyev", "Çaykovski"],
+    "dogruCevap": "Çaykovski",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Bolero adlı eserin bestecisi kimdir?",
+    "cevaplar": ["Maurice Ravel", "Georges Bizet", "Erik Satie", "Claude Debussy"],
+    "dogruCevap": "Maurice Ravel",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Çığlık tablosunun ressamı kimdir?",
+    "cevaplar": ["Paul Gauguin", "Egon Schiele", "Edvard Munch", "Gustav Klimt"],
+    "dogruCevap": "Edvard Munch",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Kaplumbağa Terbiyecisi tablosunun ressamı kimdir?",
+    "cevaplar": ["Şeker Ahmed Paşa", "Osman Hamdi Bey", "Abidin Dino", "Fikret Mualla"],
+    "dogruCevap": "Osman Hamdi Bey",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Belleğin Azmi adlı tablosuyla bilinen ressam kimdir?",
+    "cevaplar": ["Marc Chagall", "René Magritte", "Joan Miró", "Salvador Dalí"],
+    "dogruCevap": "Salvador Dalí",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Baba (The Godfather) filminin yönetmeni kimdir?",
+    "cevaplar": ["Francis Ford Coppola", "Martin Scorsese", "Steven Spielberg", "Stanley Kubrick"],
+    "dogruCevap": "Francis Ford Coppola",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Yüzüklerin Efendisi film serisinin yönetmeni kimdir?",
+    "cevaplar": ["Tim Burton", "George Lucas", "Christopher Nolan", "Peter Jackson"],
+    "dogruCevap": "Peter Jackson",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Uzun İnce Bir Yoldayım türküsünün sahibi hangi halk ozanıdır?",
+    "cevaplar": ["Âşık Veysel", "Neşet Ertaş", "Âşık Mahzuni Şerif", "Ruhi Su"],
+    "dogruCevap": "Âşık Veysel",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Neşet Ertaş hangi çalgıyla özdeşleşmiştir?",
+    "cevaplar": ["Keman", "Bağlama", "Kanun", "Ud"],
+    "dogruCevap": "Bağlama",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Orhan Gencebay hangi müzik türüyle özdeşleşmiştir?",
+    "cevaplar": ["Caz", "Türk sanat müziği", "Arabesk", "Rock"],
+    "dogruCevap": "Arabesk",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Tahammül' sözcüğü ne anlama gelir?",
+    "cevaplar": ["Kıskançlık", "Katlanma, dayanma", "Hız", "Cömertlik"],
+    "dogruCevap": "Katlanma, dayanma",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Gutenberg Bibli hangi teknikle basılmıştır?",
+    "cevaplar": ["Hareketli metal harflerle", "Elle yazılarak", "Oyma tahta kalıpla", "Taş baskıyla"],
+    "dogruCevap": "Hareketli metal harflerle",
+    "zorluk": 3,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Güneş Sistemi'nin en büyük gezegeni hangisidir?",
+    "cevaplar": ["Uranüs", "Satürn", "Neptün", "Jüpiter"],
+    "dogruCevap": "Jüpiter",
+    "zorluk": 3,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Halkalarıyla ünlü gezegen hangisidir?",
+    "cevaplar": ["Venüs", "Mars", "Satürn", "Merkür"],
+    "dogruCevap": "Satürn",
+    "zorluk": 3,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "'Kızıl Gezegen' olarak bilinen gezegen hangisidir?",
+    "cevaplar": ["Jüpiter", "Venüs", "Mars", "Merkür"],
+    "dogruCevap": "Mars",
+    "zorluk": 3,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Güneş Sistemi'nin Güneş'e en yakın gezegeni hangisidir?",
+    "cevaplar": ["Merkür", "Dünya", "Mars", "Venüs"],
+    "dogruCevap": "Merkür",
+    "zorluk": 3,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Suyun kimyasal formülü nedir?",
+    "cevaplar": ["NaCl", "H2O", "O2", "CO2"],
+    "dogruCevap": "H2O",
+    "zorluk": 3,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "İnsan vücudunun en büyük organı hangisidir?",
+    "cevaplar": ["Akciğer", "Bağırsak", "Karaciğer", "Deri"],
+    "dogruCevap": "Deri",
+    "zorluk": 3,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "İnsan kalbi kaç odacıktan oluşur?",
+    "cevaplar": ["3", "2", "5", "4"],
+    "dogruCevap": "4",
+    "zorluk": 3,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Bitkilerin güneş ışığıyla besin üretmesine ne ad verilir?",
+    "cevaplar": ["Solunum", "Fotosentez", "Sindirim", "Buharlaşma"],
+    "dogruCevap": "Fotosentez",
+    "zorluk": 3,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Dünyanın en hızlı kara hayvanı hangisidir?",
+    "cevaplar": ["Aslan", "Antilop", "Çita", "At"],
+    "dogruCevap": "Çita",
+    "zorluk": 3,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Dünyanın en büyük memelisi hangisidir?",
+    "cevaplar": ["Mavi balina", "Orka", "Zürafa", "Fil"],
+    "dogruCevap": "Mavi balina",
+    "zorluk": 3,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Hangisi balık değildir?",
+    "cevaplar": ["Hamsi", "Yunus", "Levrek", "Ton balığı"],
+    "dogruCevap": "Yunus",
+    "zorluk": 3,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Görelilik kuramını geliştiren bilim insanı kimdir?",
+    "cevaplar": ["Nikola Tesla", "Isaac Newton", "Albert Einstein", "Galileo"],
+    "dogruCevap": "Albert Einstein",
+    "zorluk": 3,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Evrim kuramıyla tanınan bilim insanı kimdir?",
+    "cevaplar": ["Charles Darwin", "Louis Pasteur", "Gregor Mendel", "Isaac Newton"],
+    "dogruCevap": "Charles Darwin",
+    "zorluk": 3,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "En hafif element hangisidir?",
+    "cevaplar": ["Helyum", "Karbon", "Oksijen", "Hidrojen"],
+    "dogruCevap": "Hidrojen",
+    "zorluk": 3,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Hangisi soy gazdır?",
+    "cevaplar": ["Hidrojen", "Azot", "Oksijen", "Helyum"],
+    "dogruCevap": "Helyum",
+    "zorluk": 3,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "I. Kosova Savaşı hangi yılda yapılmıştır?",
+    "cevaplar": ["1071", "1389", "1402", "1444"],
+    "dogruCevap": "1389",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Ankara Savaşı'nda Yıldırım Bayezid hangi hükümdara yenilmiştir?",
+    "cevaplar": ["Timur", "Cengiz Han", "Şah İsmail", "Uzun Hasan"],
+    "dogruCevap": "Timur",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "İstanbul'un fethi sırasında Bizans'ın son imparatoru kimdir?",
+    "cevaplar": ["Herakleios", "XI. Konstantinos", "Iustinianos", "II. Basileios"],
+    "dogruCevap": "XI. Konstantinos",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Fatih Sultan Mehmed'in manevi hocası olarak bilinen kişi kimdir?",
+    "cevaplar": ["Mevlânâ", "Hacı Bayram Veli", "Akşemseddin", "Yunus Emre"],
+    "dogruCevap": "Akşemseddin",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Sultanahmet Camii'ni hangi padişah yaptırmıştır?",
+    "cevaplar": ["Kanuni Sultan Süleyman", "II. Selim", "I. Ahmed", "IV. Murad"],
+    "dogruCevap": "I. Ahmed",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Dolmabahçe Sarayı'nı hangi padişah yaptırmıştır?",
+    "cevaplar": ["V. Mehmed Reşad", "Abdülmecid", "II. Mahmud", "Abdülhamid"],
+    "dogruCevap": "Abdülmecid",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Yeniçeri Ocağı hangi yılda kaldırılmıştır?",
+    "cevaplar": ["1789", "1826", "1839", "1856"],
+    "dogruCevap": "1826",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Islahat Fermanı hangi yılda ilan edilmiştir?",
+    "cevaplar": ["1839", "1856", "1876", "1908"],
+    "dogruCevap": "1856",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Tevhid-i Tedrisat Kanunu hangi yılda kabul edilmiştir?",
+    "cevaplar": ["1923", "1924", "1926", "1928"],
+    "dogruCevap": "1924",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "27 Mayıs askerî müdahalesi hangi yılda gerçekleşmiştir?",
+    "cevaplar": ["1950", "1960", "1971", "1980"],
+    "dogruCevap": "1960",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Nelson Mandela hangi yılda Güney Afrika Cumhurbaşkanı olmuştur?",
+    "cevaplar": ["1989", "1990", "1994", "2000"],
+    "dogruCevap": "1994",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Magna Carta hangi yılda imzalanmıştır?",
+    "cevaplar": ["1066", "1215", "1348", "1492"],
+    "dogruCevap": "1215",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Alpleri fillerle aşmasıyla ünlü Kartacalı komutan kimdir?",
+    "cevaplar": ["Hannibal", "Leonidas", "Spartaküs", "Jül Sezar"],
+    "dogruCevap": "Hannibal",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Hangi Fransız kralı 'Güneş Kral' lakabıyla anılır?",
+    "cevaplar": ["XVI. Louis", "IV. Henri", "I. Napolyon", "XIV. Louis"],
+    "dogruCevap": "XIV. Louis",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Büyük İskender'in hocası olan Yunan filozof kimdir?",
+    "cevaplar": ["Platon", "Sokrates", "Pisagor", "Aristoteles"],
+    "dogruCevap": "Aristoteles",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Abraham Lincoln hangi yılda suikast sonucu hayatını kaybetmiştir?",
+    "cevaplar": ["1861", "1865", "1877", "1901"],
+    "dogruCevap": "1865",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Amerikan İç Savaşı hangi yıllar arasında yaşanmıştır?",
+    "cevaplar": ["1776-1783", "1812-1815", "1861-1865", "1898-1901"],
+    "dogruCevap": "1861-1865",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Berlin Duvarı'nın inşasına hangi yıl başlanmıştır?",
+    "cevaplar": ["1949", "1953", "1961", "1971"],
+    "dogruCevap": "1961",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Dünyada ilk büyük ekonomik buhran (Büyük Buhran) hangi yıl başlamıştır?",
+    "cevaplar": ["1914", "1929", "1939", "1945"],
+    "dogruCevap": "1929",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Lale Devri hangi padişah döneminde yaşanmıştır?",
+    "cevaplar": ["III. Ahmed", "I. Mahmud", "IV. Murad", "III. Selim"],
+    "dogruCevap": "III. Ahmed",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Seyahatname adlı eserin yazarı kimdir?",
+    "cevaplar": ["Naima", "Kâtip Çelebi", "Evliya Çelebi", "Piri Reis"],
+    "dogruCevap": "Evliya Çelebi",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Galata Kulesi'nden Üsküdar'a uçtuğu rivayet edilen kişi kimdir?",
+    "cevaplar": ["Evliya Çelebi", "Hezarfen Ahmed Çelebi", "Piri Reis", "Lagari Hasan Çelebi"],
+    "dogruCevap": "Hezarfen Ahmed Çelebi",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Tıbbın Kanunu (el-Kanun fi't-Tıb) adlı eserin yazarı kimdir?",
+    "cevaplar": ["Biruni", "Harezmî", "Farabi", "İbn-i Sina"],
+    "dogruCevap": "İbn-i Sina",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Hacı Bayram Veli'nin türbesi hangi şehirdedir?",
+    "cevaplar": ["Bursa", "Ankara", "Konya", "Kayseri"],
+    "dogruCevap": "Ankara",
+    "zorluk": 4,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Fatih Sultan Mehmet Köprüsü hangi yılda açılmıştır?",
+    "cevaplar": ["1973", "1988", "1992", "2016"],
+    "dogruCevap": "1988",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Marmaray projesi hangi yılda hizmete açılmıştır?",
+    "cevaplar": ["2005", "2010", "2013", "2016"],
+    "dogruCevap": "2013",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Dünyanın en büyük gölü (yüzölçümü bakımından) hangisidir?",
+    "cevaplar": ["Hazar Denizi", "Süperior Gölü", "Baykal Gölü", "Victoria Gölü"],
+    "dogruCevap": "Hazar Denizi",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Kilimanjaro Dağı hangi ülkededir?",
+    "cevaplar": ["Kenya", "Uganda", "Tanzanya", "Etiyopya"],
+    "dogruCevap": "Tanzanya",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Avrupa'nın en uzun nehri hangisidir?",
+    "cevaplar": ["Volga", "Tuna", "Ren", "Seine"],
+    "dogruCevap": "Volga",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Tuna Nehri hangi denize dökülür?",
+    "cevaplar": ["Adriyatik Denizi", "Baltık Denizi", "Akdeniz", "Karadeniz"],
+    "dogruCevap": "Karadeniz",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Hangi tenis turnuvası kil kortta oynanır?",
+    "cevaplar": ["Avustralya Açık", "Roland Garros", "ABD Açık", "Wimbledon"],
+    "dogruCevap": "Roland Garros",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Formula 1 Türkiye Grand Prix'i hangi pistte yapılmıştır?",
+    "cevaplar": ["Monza", "Silverstone", "İstanbul Park", "Spa-Francorchamps"],
+    "dogruCevap": "İstanbul Park",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Yedi Harika'dan günümüze ulaşan tek yapı hangisidir?",
+    "cevaplar": ["Gize Büyük Piramidi", "İskenderiye Feneri", "Babil Asma Bahçeleri", "Rodos Heykeli"],
+    "dogruCevap": "Gize Büyük Piramidi",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Efes Artemis Tapınağı hangi antik kentte yer almaktaydı?",
+    "cevaplar": ["Milet", "Efes", "Truva", "Bergama"],
+    "dogruCevap": "Efes",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Dünyanın en yüksek binası hangisidir?",
+    "cevaplar": ["Eyfel Kulesi", "Petronas Kuleleri", "Burj Khalifa", "Empire State Binası"],
+    "dogruCevap": "Burj Khalifa",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Wellington hangi ülkenin başkentidir?",
+    "cevaplar": ["Güney Afrika", "Kanada", "Avustralya", "Yeni Zelanda"],
+    "dogruCevap": "Yeni Zelanda",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Kolombiya'nın başkenti neresidir?",
+    "cevaplar": ["Bogota", "Quito", "Karakas", "Lima"],
+    "dogruCevap": "Bogota",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Kenya'nın başkenti neresidir?",
+    "cevaplar": ["Addis Ababa", "Nairobi", "Kampala", "Dar es Salaam"],
+    "dogruCevap": "Nairobi",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Etiyopya'nın başkenti neresidir?",
+    "cevaplar": ["Nairobi", "Kahire", "Hartum", "Addis Ababa"],
+    "dogruCevap": "Addis Ababa",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Hırvatistan'ın başkenti neresidir?",
+    "cevaplar": ["Belgrad", "Split", "Zagreb", "Ljubljana"],
+    "dogruCevap": "Zagreb",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Katar'ın başkenti neresidir?",
+    "cevaplar": ["Doha", "Muskat", "Manama", "Dubai"],
+    "dogruCevap": "Doha",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Birleşik Arap Emirlikleri'nin başkenti neresidir?",
+    "cevaplar": ["Doha", "Abu Dabi", "Dubai", "Şarika"],
+    "dogruCevap": "Abu Dabi",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Vietnam'ın başkenti neresidir?",
+    "cevaplar": ["Pnom Pen", "Manila", "Bangkok", "Hanoi"],
+    "dogruCevap": "Hanoi",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Filipinler'in başkenti neresidir?",
+    "cevaplar": ["Bangkok", "Cakarta", "Manila", "Hanoi"],
+    "dogruCevap": "Manila",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Malezya'nın başkenti neresidir?",
+    "cevaplar": ["Singapur", "Cakarta", "Bangkok", "Kuala Lumpur"],
+    "dogruCevap": "Kuala Lumpur",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Nepal'in başkenti neresidir?",
+    "cevaplar": ["Delhi", "Katmandu", "Thimphu", "Dakka"],
+    "dogruCevap": "Katmandu",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Libya'nın başkenti neresidir?",
+    "cevaplar": ["Trablus", "Tunus", "Bingazi", "Kahire"],
+    "dogruCevap": "Trablus",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "İtalya'nın başkenti hangi nehrin kıyısında yer alır?",
+    "cevaplar": ["Po", "Arno", "Tiber", "Rhône"],
+    "dogruCevap": "Tiber",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Sümela Manastırı hangi ilimizdedir?",
+    "cevaplar": ["Rize", "Giresun", "Trabzon", "Artvin"],
+    "dogruCevap": "Trabzon",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Göbeklitepe hangi ilimizdedir?",
+    "cevaplar": ["Diyarbakır", "Şanlıurfa", "Mardin", "Gaziantep"],
+    "dogruCevap": "Şanlıurfa",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Hasankeyf hangi ilimizdedir?",
+    "cevaplar": ["Siirt", "Şırnak", "Mardin", "Batman"],
+    "dogruCevap": "Batman",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Ani Harabeleri hangi ilimizdedir?",
+    "cevaplar": ["Kars", "Erzurum", "Iğdır", "Ağrı"],
+    "dogruCevap": "Kars",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Çatalhöyük hangi ilimizdedir?",
+    "cevaplar": ["Konya", "Nevşehir", "Aksaray", "Karaman"],
+    "dogruCevap": "Konya",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Aspendos Antik Tiyatrosu hangi ilimizdedir?",
+    "cevaplar": ["Aydın", "Mersin", "Muğla", "Antalya"],
+    "dogruCevap": "Antalya",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Safranbolu hangi ilimizdedir?",
+    "cevaplar": ["Bartın", "Zonguldak", "Karabük", "Kastamonu"],
+    "dogruCevap": "Karabük",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Nemrut Dağı'ndaki dev heykellerle ünlü Nemrut hangi ilimizdedir?",
+    "cevaplar": ["Malatya", "Adıyaman", "Bitlis", "Kahramanmaraş"],
+    "dogruCevap": "Adıyaman",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Hamlet oyununun geçtiği ülke hangisidir?",
+    "cevaplar": ["İspanya", "İngiltere", "Danimarka", "İtalya"],
+    "dogruCevap": "Danimarka",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Faust adlı eserin yazarı kimdir?",
+    "cevaplar": ["Goethe", "Schiller", "Heine", "Thomas Mann"],
+    "dogruCevap": "Goethe",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "İlahi Komedya adlı eserin yazarı kimdir?",
+    "cevaplar": ["Boccaccio", "Petrarca", "Machiavelli", "Dante"],
+    "dogruCevap": "Dante",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "İlyada ve Odysseia destanlarının yazarı olarak kabul edilen kişi kimdir?",
+    "cevaplar": ["Aiskhylos", "Homeros", "Vergilius", "Sofokles"],
+    "dogruCevap": "Homeros",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Madam Bovary romanının yazarı kimdir?",
+    "cevaplar": ["Zola", "Stendhal", "Flaubert", "Balzac"],
+    "dogruCevap": "Flaubert",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Anna Karenina romanının yazarı kimdir?",
+    "cevaplar": ["Tolstoy", "Çehov", "Turgenyev", "Dostoyevski"],
+    "dogruCevap": "Tolstoy",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Leyla ile Mecnun mesnevisinin yazarı kimdir?",
+    "cevaplar": ["Nef'î", "Fuzuli", "Baki", "Nedim"],
+    "dogruCevap": "Fuzuli",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Vatan yahut Silistre oyununun yazarı kimdir?",
+    "cevaplar": ["Ziya Paşa", "Ahmet Mithat", "Şinasi", "Namık Kemal"],
+    "dogruCevap": "Namık Kemal",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Aşk-ı Memnu romanının yazarı kimdir?",
+    "cevaplar": ["Halit Ziya Uşaklıgil", "Mehmet Rauf", "Ahmet Mithat Efendi", "Recaizade Mahmut Ekrem"],
+    "dogruCevap": "Halit Ziya Uşaklıgil",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Dokuzuncu Hariciye Koğuşu romanının yazarı kimdir?",
+    "cevaplar": ["Sabahattin Ali", "Peyami Safa", "Yusuf Atılgan", "Reşat Nuri Güntekin"],
+    "dogruCevap": "Peyami Safa",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Çile adlı şiir kitabının şairi kimdir?",
+    "cevaplar": ["Ahmet Haşim", "Cahit Sıtkı Tarancı", "Yahya Kemal Beyatlı", "Necip Fazıl Kısakürek"],
+    "dogruCevap": "Necip Fazıl Kısakürek",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "İstanbul'u Dinliyorum şiirinin şairi kimdir?",
+    "cevaplar": ["Ahmed Arif", "Cemal Süreya", "Orhan Veli Kanık", "Nazım Hikmet"],
+    "dogruCevap": "Orhan Veli Kanık",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Zübük romanının yazarı kimdir?",
+    "cevaplar": ["Rıfat Ilgaz", "Orhan Kemal", "Aziz Nesin", "Haldun Taner"],
+    "dogruCevap": "Aziz Nesin",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Beethoven'ın 9. Senfonisi'nin son bölümünde hangi şiir seslendirilir?",
+    "cevaplar": ["Neşeye Övgü", "Özgürlüğe Övgü", "Aşka Övgü", "Doğaya Övgü"],
+    "dogruCevap": "Neşeye Övgü",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Fındıkkıran balesinin bestecisi kimdir?",
+    "cevaplar": ["Şostakoviç", "Çaykovski", "Prokofyev", "Stravinski"],
+    "dogruCevap": "Çaykovski",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Aida operasının bestecisi kimdir?",
+    "cevaplar": ["Donizetti", "Rossini", "Puccini", "Verdi"],
+    "dogruCevap": "Verdi",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Madam Butterfly operasının bestecisi kimdir?",
+    "cevaplar": ["Puccini", "Verdi", "Bizet", "Mozart"],
+    "dogruCevap": "Puccini",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Carmen operasının bestecisi kimdir?",
+    "cevaplar": ["Verdi", "Wagner", "Rossini", "Bizet"],
+    "dogruCevap": "Bizet",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Kış Uykusu filmiyle Cannes'da Altın Palmiye ödülü kazanan yönetmen kimdir?",
+    "cevaplar": ["Fatih Akın", "Nuri Bilge Ceylan", "Zeki Demirkubuz", "Ferzan Özpetek"],
+    "dogruCevap": "Nuri Bilge Ceylan",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Psycho filminin yönetmeni kimdir?",
+    "cevaplar": ["Orson Welles", "Stanley Kubrick", "Alfred Hitchcock", "Roman Polanski"],
+    "dogruCevap": "Alfred Hitchcock",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Venüs'ün Doğuşu tablosunun ressamı kimdir?",
+    "cevaplar": ["Caravaggio", "Raphael", "Botticelli", "Titian"],
+    "dogruCevap": "Botticelli",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Hangi deyim 'deneyim kazanmak' anlamında kullanılır?",
+    "cevaplar": ["Ekmek elden su gölden", "Kırk fırın ekmek yemek", "Fırın küreği olmak", "Ekmek parası kazanmak"],
+    "dogruCevap": "Kırk fırın ekmek yemek",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Köprüleri atmak' deyimi ne anlama gelir?",
+    "cevaplar": ["Yeni bir yol açmak", "Kolay bir iş yapmak", "Büyük bir yatırım yapmak", "İlişkiyi tamamen koparmak"],
+    "dogruCevap": "İlişkiyi tamamen koparmak",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Etekleri zil çalmak' deyimi ne anlama gelir?",
+    "cevaplar": ["Çok sevinmek", "Yorulmak", "Telaşlanmak", "Çok korkmak"],
+    "dogruCevap": "Çok sevinmek",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Yüreğine su serpilmek' deyimi ne anlama gelir?",
+    "cevaplar": ["Korkmak", "Rahatlamak", "Heyecanlanmak", "Üzülmek"],
+    "dogruCevap": "Rahatlamak",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Müphem' sözcüğü ne anlama gelir?",
+    "cevaplar": ["Belirsiz, anlaşılmaz", "Net, açık", "Yakın", "Kıymetli"],
+    "dogruCevap": "Belirsiz, anlaşılmaz",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Müstakbel' sözcüğü ne anlama gelir?",
+    "cevaplar": ["Geçmiş", "Şimdiki zaman", "Sürekli", "Gelecek"],
+    "dogruCevap": "Gelecek",
+    "zorluk": 4,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Penisilini bulan bilim insanı kimdir?",
+    "cevaplar": ["Edward Jenner", "Robert Koch", "Alexander Fleming", "Louis Pasteur"],
+    "dogruCevap": "Alexander Fleming",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Fizik ve Kimya alanlarında Nobel ödülü kazanan kadın bilim insanı kimdir?",
+    "cevaplar": ["Marie Curie", "Ada Lovelace", "Rosalind Franklin", "Lise Meitner"],
+    "dogruCevap": "Marie Curie",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Nobel Kimya Ödülü'nü kazanan Türk bilim insanı kimdir?",
+    "cevaplar": ["Feza Gürsey", "Cahit Arf", "Oktay Sinanoğlu", "Aziz Sancar"],
+    "dogruCevap": "Aziz Sancar",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Türkiye'nin uzaya giden ilk astronotu kimdir?",
+    "cevaplar": ["Atilla Cengiz", "Alper Gezeravcı", "Cengiz Çandar", "Tuva Atasever"],
+    "dogruCevap": "Alper Gezeravcı",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Güneş ışığı yardımıyla vücutta sentezlenen vitamin hangisidir?",
+    "cevaplar": ["A vitamini", "B12 vitamini", "D vitamini", "C vitamini"],
+    "dogruCevap": "D vitamini",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Kanda oksijen taşıyan protein hangisidir?",
+    "cevaplar": ["Kolajen", "Hemoglobin", "Albümin", "İnsülin"],
+    "dogruCevap": "Hemoglobin",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Sesin havadaki hızı yaklaşık saniyede kaç metredir?",
+    "cevaplar": ["340", "34.000", "34", "3.400"],
+    "dogruCevap": "340",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Mutlak sıfır noktası kaç santigrat derecedir?",
+    "cevaplar": ["-373", "-100", "0", "-273"],
+    "dogruCevap": "-273",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Karbonun atom numarası kaçtır?",
+    "cevaplar": ["12", "8", "6", "14"],
+    "dogruCevap": "6",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Elmas hangi elementten oluşur?",
+    "cevaplar": ["Kalsiyum", "Kükürt", "Karbon", "Silisyum"],
+    "dogruCevap": "Karbon",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "İnsan hücrelerinde kaç kromozom bulunur?",
+    "cevaplar": ["44", "46", "23", "48"],
+    "dogruCevap": "46",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Hangisi asal sayı değildir?",
+    "cevaplar": ["51", "47", "53", "59"],
+    "dogruCevap": "51",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "2'nin 10. kuvveti kaçtır?",
+    "cevaplar": ["100", "512", "1024", "2048"],
+    "dogruCevap": "1024",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Roma rakamlarında XL kaç eder?",
+    "cevaplar": ["14", "60", "90", "40"],
+    "dogruCevap": "40",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Pisagor teoremi hangi üçgenler için geçerlidir?",
+    "cevaplar": ["İkizkenar üçgen", "Eşkenar üçgen", "Dik üçgen", "Geniş açılı üçgen"],
+    "dogruCevap": "Dik üçgen",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Fotosentez hücrenin hangi bölümünde gerçekleşir?",
+    "cevaplar": ["Çekirdek", "Kloroplast", "Ribozom", "Mitokondri"],
+    "dogruCevap": "Kloroplast",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Hücrenin 'enerji santrali' olarak bilinen organeli hangisidir?",
+    "cevaplar": ["Ribozom", "Golgi aygıtı", "Lizozom", "Mitokondri"],
+    "dogruCevap": "Mitokondri",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "İnsan vücudundaki en uzun kemik hangisidir?",
+    "cevaplar": ["Uyluk kemiği", "Omurga", "Pazu kemiği", "Kaval kemiği"],
+    "dogruCevap": "Uyluk kemiği",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Yeryüzünde ilk insanlı uzay uçuşunu gerçekleştiren kişi kimdir?",
+    "cevaplar": ["Alan Shepard", "Yuri Gagarin", "Neil Armstrong", "John Glenn"],
+    "dogruCevap": "Yuri Gagarin",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "İlk yapay uydu Sputnik hangi yıl fırlatılmıştır?",
+    "cevaplar": ["1949", "1957", "1961", "1969"],
+    "dogruCevap": "1957",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Mevsimlerin oluşmasının temel nedeni nedir?",
+    "cevaplar": ["Dünya'nın eksen eğikliği", "Ay'ın çekimi", "Dünya'nın Güneş'e uzaklığı", "Güneş'in parlaklığı"],
+    "dogruCevap": "Dünya'nın eksen eğikliği",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Gelgit olayına temel olarak hangi gök cismi neden olur?",
+    "cevaplar": ["Güneş", "Mars", "Ay", "Jüpiter"],
+    "dogruCevap": "Ay",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Güneş Sistemi'nin en küçük gezegeni hangisidir?",
+    "cevaplar": ["Mars", "Plüton", "Venüs", "Merkür"],
+    "dogruCevap": "Merkür",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Havanın en çok bulunan gazı hangisidir?",
+    "cevaplar": ["Oksijen", "Argon", "Azot", "Karbondioksit"],
+    "dogruCevap": "Azot",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Elektrik akımının birimi nedir?",
+    "cevaplar": ["Ohm", "Volt", "Watt", "Amper"],
+    "dogruCevap": "Amper",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Hangi element sofra tuzunda sodyumla birlikte bulunur?",
+    "cevaplar": ["Flor", "Klor", "İyot", "Brom"],
+    "dogruCevap": "Klor",
+    "zorluk": 4,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Niğbolu Savaşı hangi yılda yapılmıştır?",
+    "cevaplar": ["1389", "1396", "1402", "1444"],
+    "dogruCevap": "1396",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Varna Savaşı hangi yılda yapılmıştır?",
+    "cevaplar": ["1396", "1444", "1448", "1453"],
+    "dogruCevap": "1444",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Mercidabık Savaşı hangi yılda yapılmıştır?",
+    "cevaplar": ["1514", "1516", "1517", "1526"],
+    "dogruCevap": "1516",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Çaldıran Savaşı hangi iki devlet arasında yapılmıştır?",
+    "cevaplar": ["Osmanlı - Safevi", "Osmanlı - Macaristan", "Osmanlı - Memlük", "Osmanlı - Bizans"],
+    "dogruCevap": "Osmanlı - Safevi",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Mohaç Meydan Muharebesi hangi yılda yapılmıştır?",
+    "cevaplar": ["1521", "1526", "1529", "1566"],
+    "dogruCevap": "1526",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "İnebahtı Deniz Savaşı hangi yılda yapılmıştır?",
+    "cevaplar": ["1538", "1565", "1571", "1683"],
+    "dogruCevap": "1571",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Preveze Deniz Savaşı'nda Osmanlı donanmasının komutanı kimdir?",
+    "cevaplar": ["Turgut Reis", "Kılıç Ali Paşa", "Barbaros Hayreddin Paşa", "Piri Reis"],
+    "dogruCevap": "Barbaros Hayreddin Paşa",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "II. Viyana Kuşatması hangi yılda yapılmıştır?",
+    "cevaplar": ["1529", "1571", "1683", "1699"],
+    "dogruCevap": "1683",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Karlofça Antlaşması hangi yılda imzalanmıştır?",
+    "cevaplar": ["1683", "1699", "1718", "1774"],
+    "dogruCevap": "1699",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Küçük Kaynarca Antlaşması hangi yılda imzalanmıştır?",
+    "cevaplar": ["1699", "1774", "1792", "1829"],
+    "dogruCevap": "1774",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Edirne Antlaşması'yla bağımsızlığın yolu açılan devlet hangisidir?",
+    "cevaplar": ["Yunanistan", "Sırbistan", "Romanya", "Bulgaristan"],
+    "dogruCevap": "Yunanistan",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Trablusgarp Savaşı hangi yılda başlamıştır?",
+    "cevaplar": ["1908", "1911", "1912", "1914"],
+    "dogruCevap": "1911",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Balkan Savaşları hangi yıllar arasında yapılmıştır?",
+    "cevaplar": ["1908-1909", "1911-1912", "1912-1913", "1914-1915"],
+    "dogruCevap": "1912-1913",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Mondros Ateşkes Antlaşması hangi yılda imzalanmıştır?",
+    "cevaplar": ["1916", "1918", "1919", "1920"],
+    "dogruCevap": "1918",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Sevr Antlaşması hangi yılda imzalanmıştır?",
+    "cevaplar": ["1918", "1919", "1920", "1923"],
+    "dogruCevap": "1920",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Mudanya Ateşkes Antlaşması hangi yılda imzalanmıştır?",
+    "cevaplar": ["1920", "1921", "1922", "1923"],
+    "dogruCevap": "1922",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Birinci İnönü Muharebesi hangi yılda yapılmıştır?",
+    "cevaplar": ["1919", "1920", "1921", "1922"],
+    "dogruCevap": "1921",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Kurtuluş Savaşı'nda Batı Cephesi'nin komutanlığını yapan ilk isim kimdir?",
+    "cevaplar": ["İsmet İnönü", "Ali Fuat Cebesoy", "Kâzım Karabekir", "Fevzi Çakmak"],
+    "dogruCevap": "Ali Fuat Cebesoy",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Atatürk'ün Samsun'a çıktığı gemi hangisidir?",
+    "cevaplar": ["Reşadiye Zırhlısı", "Yavuz Zırhlısı", "Gülcemal Vapuru", "Bandırma Vapuru"],
+    "dogruCevap": "Bandırma Vapuru",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Soyadı Kanunu hangi yılda kabul edilmiştir?",
+    "cevaplar": ["1928", "1930", "1934", "1938"],
+    "dogruCevap": "1934",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Harf Devrimi (yeni Türk harflerinin kabulü) hangi yılda gerçekleşmiştir?",
+    "cevaplar": ["1925", "1926", "1928", "1934"],
+    "dogruCevap": "1928",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Türkiye hangi yılda Milletler Cemiyeti'ne üye olmuştur?",
+    "cevaplar": ["1923", "1926", "1932", "1939"],
+    "dogruCevap": "1932",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Hatay hangi yılda Türkiye'ye katılmıştır?",
+    "cevaplar": ["1923", "1936", "1939", "1945"],
+    "dogruCevap": "1939",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Montrö Boğazlar Sözleşmesi hangi yılda imzalanmıştır?",
+    "cevaplar": ["1923", "1930", "1936", "1945"],
+    "dogruCevap": "1936",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Alparslan'ın Malazgirt'te yendiği Bizans imparatoru kimdir?",
+    "cevaplar": ["Romanos Diogenes", "Iustinianos", "Herakleios", "II. Basileios"],
+    "dogruCevap": "Romanos Diogenes",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Dandanakan Savaşı hangi iki devlet arasında yapılmıştır?",
+    "cevaplar": ["Selçuklular - Bizans", "Selçuklular - Gazneliler", "Abbasiler - Selçuklular", "Gazneliler - Karahanlılar"],
+    "dogruCevap": "Selçuklular - Gazneliler",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Miryokefalon Savaşı'nda Bizans'ı yenen Türk devleti hangisidir?",
+    "cevaplar": ["Danişmendliler", "Osmanlı Devleti", "Anadolu Selçuklu Devleti", "Büyük Selçuklu Devleti"],
+    "dogruCevap": "Anadolu Selçuklu Devleti",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Kösedağ Savaşı hangi yılda yapılmıştır?",
+    "cevaplar": ["1071", "1176", "1243", "1402"],
+    "dogruCevap": "1243",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Osmanlı Devleti'nin başkenti olarak Edirne'ye hangi padişah döneminde geçilmiştir?",
+    "cevaplar": ["Mehmed Çelebi", "Orhan Bey", "I. Bayezid", "I. Murad"],
+    "dogruCevap": "I. Murad",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Osmanlı'da Fatih'in hazırlattığı ve devlet teşkilatını düzenleyen kanunnamenin adı nedir?",
+    "cevaplar": ["Mecelle", "Kanunname-i Âl-i Osman", "Kanun-i Esasi", "Risale-i Nur"],
+    "dogruCevap": "Kanunname-i Âl-i Osman",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Osmanlı'da Mecelle hangi alanda hazırlanmış bir kanun derlemesidir?",
+    "cevaplar": ["Vergi hukuku", "Deniz hukuku", "Ceza hukuku", "Medeni hukuk"],
+    "dogruCevap": "Medeni hukuk",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Piri Reis'in ünlü dünya haritası hangi yılda çizilmiştir?",
+    "cevaplar": ["1453", "1492", "1513", "1569"],
+    "dogruCevap": "1513",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "İstanbul'un fethi hangi gün gerçekleşmiştir?",
+    "cevaplar": ["29 Mayıs 1453", "19 Mayıs 1453", "29 Mayıs 1451", "6 Nisan 1453"],
+    "dogruCevap": "29 Mayıs 1453",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Roma İmparatorluğu hangi yılda doğu ve batı olarak ikiye ayrılmıştır?",
+    "cevaplar": ["330", "395", "476", "1054"],
+    "dogruCevap": "395",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Batı Roma İmparatorluğu hangi yılda yıkılmıştır?",
+    "cevaplar": ["330", "395", "476", "1453"],
+    "dogruCevap": "476",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Hz. Muhammed'in Medine'ye hicreti hangi yıla denk gelir?",
+    "cevaplar": ["570", "610", "622", "632"],
+    "dogruCevap": "622",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Amerika Birleşik Devletleri hangi yılda bağımsızlığını ilan etmiştir?",
+    "cevaplar": ["1776", "1789", "1812", "1865"],
+    "dogruCevap": "1776",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Dünyanın ilk modern olimpiyat oyunları hangi yılda ve nerede yapılmıştır?",
+    "cevaplar": ["1900 - Paris", "1892 - Londra", "1896 - Atina", "1904 - Saint Louis"],
+    "dogruCevap": "1896 - Atina",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Birleşmiş Milletler hangi yılda kurulmuştur?",
+    "cevaplar": ["1919", "1939", "1945", "1950"],
+    "dogruCevap": "1945",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Almanya hangi yılda yeniden birleşmiştir?",
+    "cevaplar": ["1961", "1989", "1990", "1991"],
+    "dogruCevap": "1990",
+    "zorluk": 5,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Cezayir'in başkenti neresidir?",
+    "cevaplar": ["Vahran", "Kazablanka", "Tunus", "Cezayir"],
+    "dogruCevap": "Cezayir",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Kazakistan'ın başkenti neresidir?",
+    "cevaplar": ["Almatı", "Astana", "Bişkek", "Taşkent"],
+    "dogruCevap": "Astana",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Moğolistan'ın başkenti neresidir?",
+    "cevaplar": ["Pekin", "Taşkent", "Ulan Batur", "Astana"],
+    "dogruCevap": "Ulan Batur",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Gana'nın başkenti neresidir?",
+    "cevaplar": ["Akra", "Abuja", "Lagos", "Dakar"],
+    "dogruCevap": "Akra",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Nijerya'nın başkenti neresidir?",
+    "cevaplar": ["Kano", "Abuja", "Lagos", "Akra"],
+    "dogruCevap": "Abuja",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Estonya'nın başkenti neresidir?",
+    "cevaplar": ["Vilnius", "Helsinki", "Tallinn", "Riga"],
+    "dogruCevap": "Tallinn",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Litvanya'nın başkenti neresidir?",
+    "cevaplar": ["Riga", "Tallinn", "Minsk", "Vilnius"],
+    "dogruCevap": "Vilnius",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Slovakya'nın başkenti neresidir?",
+    "cevaplar": ["Bratislava", "Ljubljana", "Budapeşte", "Prag"],
+    "dogruCevap": "Bratislava",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Slovenya'nın başkenti neresidir?",
+    "cevaplar": ["Zagreb", "Belgrad", "Ljubljana", "Bratislava"],
+    "dogruCevap": "Ljubljana",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Malta'nın başkenti neresidir?",
+    "cevaplar": ["Valletta", "Tunus", "Lefkoşa", "Atina"],
+    "dogruCevap": "Valletta",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Venezuela'nın başkenti neresidir?",
+    "cevaplar": ["Havana", "Karakas", "Lima", "Bogota"],
+    "dogruCevap": "Karakas",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Uruguay'ın başkenti neresidir?",
+    "cevaplar": ["Asunción", "Santiago", "Buenos Aires", "Montevideo"],
+    "dogruCevap": "Montevideo",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Paraguay'ın başkenti neresidir?",
+    "cevaplar": ["Montevideo", "La Paz", "Lima", "Asunción"],
+    "dogruCevap": "Asunción",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Türkmenistan'ın başkenti neresidir?",
+    "cevaplar": ["Bişkek", "Duşanbe", "Aşkabat", "Taşkent"],
+    "dogruCevap": "Aşkabat",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Kırgızistan'ın başkenti neresidir?",
+    "cevaplar": ["Bişkek", "Duşanbe", "Aşkabat", "Taşkent"],
+    "dogruCevap": "Bişkek",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Tacikistan'ın başkenti neresidir?",
+    "cevaplar": ["Bişkek", "Duşanbe", "Taşkent", "Kabil"],
+    "dogruCevap": "Duşanbe",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Aral Gölü hangi iki ülkenin sınırında yer alır?",
+    "cevaplar": ["Kazakistan - Özbekistan", "Rusya - Çin", "Türkmenistan - İran", "Pakistan - Afganistan"],
+    "dogruCevap": "Kazakistan - Özbekistan",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Hangi Türk sporcu 2008 Pekin Olimpiyatları'nda altın madalya kazanmıştır?",
+    "cevaplar": ["Servet Tazegül", "Nazmiye Muslu", "Sibel Özkan", "Nur Tatar"],
+    "dogruCevap": "Nazmiye Muslu",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Naim Süleymanoğlu hangi spor dalında dünyaca ünlenmiştir?",
+    "cevaplar": ["Güreş", "Judo", "Boks", "Halter"],
+    "dogruCevap": "Halter",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Türkiye Milli Futbol Takımı Dünya Kupası'nda hangi yılda üçüncü olmuştur?",
+    "cevaplar": ["1954", "1998", "2002", "2008"],
+    "dogruCevap": "2002",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Avrupa Futbol Şampiyonası'nda Türkiye'nin yarı final oynadığı yıl hangisidir?",
+    "cevaplar": ["2000", "2008", "2016", "2024"],
+    "dogruCevap": "2008",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Galatasaray UEFA Kupası'nı hangi yılda kazanmıştır?",
+    "cevaplar": ["1996", "2000", "2002", "2008"],
+    "dogruCevap": "2000",
+    "zorluk": 5,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Kürk Mantolu Madonna romanının yazarı kimdir?",
+    "cevaplar": ["Yusuf Atılgan", "Sait Faik Abasıyanık", "Sabahattin Ali", "Oğuz Atay"],
+    "dogruCevap": "Sabahattin Ali",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Tutunamayanlar romanının yazarı kimdir?",
+    "cevaplar": ["Orhan Pamuk", "Oğuz Atay", "Adalet Ağaoğlu", "Yusuf Atılgan"],
+    "dogruCevap": "Oğuz Atay",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Mai ve Siyah romanının yazarı kimdir?",
+    "cevaplar": ["Namık Kemal", "Şemsettin Sami", "Ahmet Mithat Efendi", "Halit Ziya Uşaklıgil"],
+    "dogruCevap": "Halit Ziya Uşaklıgil",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Araba Sevdası romanının yazarı kimdir?",
+    "cevaplar": ["Recaizade Mahmut Ekrem", "Şinasi", "Ahmet Mithat Efendi", "Namık Kemal"],
+    "dogruCevap": "Recaizade Mahmut Ekrem",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Şair Evlenmesi adlı eserin yazarı kimdir?",
+    "cevaplar": ["Namık Kemal", "Ziya Paşa", "Şinasi", "Ahmet Vefik Paşa"],
+    "dogruCevap": "Şinasi",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Ben Bir Ceviz Ağacıyım şiirinin şairi kimdir?",
+    "cevaplar": ["Attila İlhan", "Nazım Hikmet", "Fazıl Hüsnü Dağlarca", "Orhan Veli"],
+    "dogruCevap": "Nazım Hikmet",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Han Duvarları şiirinin şairi kimdir?",
+    "cevaplar": ["Faruk Nafiz Çamlıbel", "Ahmet Haşim", "Yahya Kemal", "Mehmet Akif Ersoy"],
+    "dogruCevap": "Faruk Nafiz Çamlıbel",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Safahat adlı eserin şairi kimdir?",
+    "cevaplar": ["Tevfik Fikret", "Ziya Gökalp", "Yahya Kemal Beyatlı", "Mehmet Akif Ersoy"],
+    "dogruCevap": "Mehmet Akif Ersoy",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Rubailer adlı eseriyle ünlü şair kimdir?",
+    "cevaplar": ["Sadi", "Firdevsi", "Ömer Hayyam", "Hafız"],
+    "dogruCevap": "Ömer Hayyam",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Şehnâme'nin yazarı olan şair kimdir?",
+    "cevaplar": ["Hafız", "Nizami", "Firdevsi", "Sadi"],
+    "dogruCevap": "Firdevsi",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Gülistan ve Bostan adlı eserlerin yazarı kimdir?",
+    "cevaplar": ["Hafız", "Firdevsi", "Ömer Hayyam", "Sadi"],
+    "dogruCevap": "Sadi",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Dede Korkut Hikâyeleri hangi edebiyat dönemine aittir?",
+    "cevaplar": ["Divan edebiyatı", "Eski Türk edebiyatı (Oğuz)", "Cumhuriyet edebiyatı", "Tanzimat edebiyatı"],
+    "dogruCevap": "Eski Türk edebiyatı (Oğuz)",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Kutadgu Bilig'in yazarı kimdir?",
+    "cevaplar": ["Yusuf Has Hacib", "Ahmet Yesevi", "Edip Ahmet Yükneki", "Kaşgarlı Mahmud"],
+    "dogruCevap": "Yusuf Has Hacib",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Divanü Lügati't-Türk adlı eserin yazarı kimdir?",
+    "cevaplar": ["Yusuf Has Hacib", "Yunus Emre", "Kaşgarlı Mahmud", "Ahmet Yesevi"],
+    "dogruCevap": "Kaşgarlı Mahmud",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Mesnevi adlı eserin yazarı kimdir?",
+    "cevaplar": ["Mevlânâ", "Hacı Bektaş Veli", "Ahmet Yesevi", "Yunus Emre"],
+    "dogruCevap": "Mevlânâ",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Don Kişot romanının yazarı kimdir?",
+    "cevaplar": ["Lope de Vega", "Dante", "Victor Hugo", "Cervantes"],
+    "dogruCevap": "Cervantes",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Kırmızı ve Siyah romanının yazarı kimdir?",
+    "cevaplar": ["Flaubert", "Stendhal", "Balzac", "Victor Hugo"],
+    "dogruCevap": "Stendhal",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Gurur ve Önyargı romanının yazarı kimdir?",
+    "cevaplar": ["Emily Brontë", "Jane Austen", "George Eliot", "Charlotte Brontë"],
+    "dogruCevap": "Jane Austen",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Dorian Gray'in Portresi romanının yazarı kimdir?",
+    "cevaplar": ["Bram Stoker", "Thomas Hardy", "Charles Dickens", "Oscar Wilde"],
+    "dogruCevap": "Oscar Wilde",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Oliver Twist romanının yazarı kimdir?",
+    "cevaplar": ["Charles Dickens", "Thomas Hardy", "William Thackeray", "Oscar Wilde"],
+    "dogruCevap": "Charles Dickens",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Mona Lisa tablosu hangi müzede sergilenmektedir?",
+    "cevaplar": ["Uffizi Galerisi", "Prado Müzesi", "Louvre Müzesi", "British Museum"],
+    "dogruCevap": "Louvre Müzesi",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Guernica tablosunun ressamı kimdir?",
+    "cevaplar": ["Picasso", "Miró", "Goya", "Dalí"],
+    "dogruCevap": "Picasso",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Ay Işığı Sonatı'nın bestecisi kimdir?",
+    "cevaplar": ["Mozart", "Beethoven", "Chopin", "Liszt"],
+    "dogruCevap": "Beethoven",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Don Giovanni operasının bestecisi kimdir?",
+    "cevaplar": ["Verdi", "Wagner", "Mozart", "Rossini"],
+    "dogruCevap": "Mozart",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Türk Beşleri arasında yer alan besteci kimdir?",
+    "cevaplar": ["Itrî", "Münir Nurettin Selçuk", "Zeki Müren", "Ahmed Adnan Saygun"],
+    "dogruCevap": "Ahmed Adnan Saygun",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Itrî hangi dalda ünlüdür?",
+    "cevaplar": ["Klasik Türk müziği bestekârlığı", "Minyatür", "Mimarlık", "Hat sanatı"],
+    "dogruCevap": "Klasik Türk müziği bestekârlığı",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Mimar Sinan'ın 'kalfalık eserim' dediği cami hangisidir?",
+    "cevaplar": ["Selimiye Camii", "Rüstem Paşa Camii", "Şehzade Camii", "Süleymaniye Camii"],
+    "dogruCevap": "Şehzade Camii",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Ayasofya'nın mimarlarından biri kimdir?",
+    "cevaplar": ["Mimar Kemaleddin", "Vedat Tek", "Mimar Sinan", "Miletli İsidoros"],
+    "dogruCevap": "Miletli İsidoros",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Anıtkabir'in mimarı kimdir?",
+    "cevaplar": ["Sedad Hakkı Eldem", "Mimar Kemaleddin", "Emin Onat", "Vedat Tek"],
+    "dogruCevap": "Emin Onat",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Hangisi bir atasözüdür?",
+    "cevaplar": ["Ağzı kulaklarına varmak", "Damlaya damlaya göl olur", "Ateş pahası", "Gözünün yağını yemek"],
+    "dogruCevap": "Damlaya damlaya göl olur",
+    "zorluk": 5,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "DNA'nın çift sarmal yapısını açıklayan bilim insanları kimlerdir?",
+    "cevaplar": ["Watson ve Crick", "Mendel ve Darwin", "Pasteur ve Koch", "Curie ve Fleming"],
+    "dogruCevap": "Watson ve Crick",
+    "zorluk": 5,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Periyodik tabloyu geliştiren bilim insanı kimdir?",
+    "cevaplar": ["Lavoisier", "Bohr", "Dalton", "Mendeleyev"],
+    "dogruCevap": "Mendeleyev",
+    "zorluk": 5,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Atom numarası 79 olan element hangisidir?",
+    "cevaplar": ["Altın", "Bakır", "Platin", "Gümüş"],
+    "dogruCevap": "Altın",
+    "zorluk": 5,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Demirin simgesi nedir?",
+    "cevaplar": ["Au", "Fe", "Pb", "Ag"],
+    "dogruCevap": "Fe",
+    "zorluk": 5,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Altının simgesi nedir?",
+    "cevaplar": ["Ag", "Al", "Ar", "Au"],
+    "dogruCevap": "Au",
+    "zorluk": 5,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Sodyumun simgesi nedir?",
+    "cevaplar": ["S", "So", "Na", "Sn"],
+    "dogruCevap": "Na",
+    "zorluk": 5,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Işığın boşluktaki hızı yaklaşık saniyede kaç kilometredir?",
+    "cevaplar": ["30.000", "150.000", "300.000", "3.000.000"],
+    "dogruCevap": "300.000",
+    "zorluk": 5,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Dünya'nın Güneş çevresindeki bir turu yaklaşık ne kadar sürer?",
+    "cevaplar": ["24 saat", "180 gün", "30 gün", "365 gün"],
+    "dogruCevap": "365 gün",
+    "zorluk": 5,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Halley Kuyruklu Yıldızı yaklaşık kaç yılda bir Dünya'dan görülür?",
+    "cevaplar": ["76", "150", "30", "12"],
+    "dogruCevap": "76",
+    "zorluk": 5,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Hangi yıl Neil Armstrong Ay'a ayak basmıştır?",
+    "cevaplar": ["1957", "1961", "1969", "1972"],
+    "dogruCevap": "1969",
+    "zorluk": 5,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Elektriği ilk kez ticari ölçekte yaygınlaştırmada öne çıkan 'akım savaşları'nın taraflarından Tesla hangi akımı savunmuştur?",
+    "cevaplar": ["Statik elektrik", "Alternatif akım", "Manyetik akım", "Doğru akım"],
+    "dogruCevap": "Alternatif akım",
+    "zorluk": 5,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Telefonun mucidi olarak bilinen kişi kimdir?",
+    "cevaplar": ["Marconi", "Samuel Morse", "Graham Bell", "Thomas Edison"],
+    "dogruCevap": "Graham Bell",
+    "zorluk": 5,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Ampulü ticari olarak geliştiren mucit kimdir?",
+    "cevaplar": ["Graham Bell", "Nikola Tesla", "Alessandro Volta", "Thomas Edison"],
+    "dogruCevap": "Thomas Edison",
+    "zorluk": 5,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Pi sayısının ilk üç basamağı (virgülden sonra iki hane) nedir?",
+    "cevaplar": ["3,41", "3,14", "3,16", "3,12"],
+    "dogruCevap": "3,14",
+    "zorluk": 5,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Fibonacci dizisinde 1, 1, 2, 3, 5, 8 sayılarından sonra gelen sayı kaçtır?",
+    "cevaplar": ["12", "15", "13", "11"],
+    "dogruCevap": "13",
+    "zorluk": 5,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Osmanlı'nın Kanuni döneminde 1538'de Haçlı donanmasını yendiği savaş hangisidir?",
+    "cevaplar": ["İnebahtı", "Preveze", "Cerbe", "Malta"],
+    "dogruCevap": "Preveze",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Evliya Çelebi'nin Seyahatname'si kaç ciltten oluşur?",
+    "cevaplar": ["10", "12", "7", "5"],
+    "dogruCevap": "10",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Kaldırılan halifeliğin Osmanlı'daki son halifesi kimdir?",
+    "cevaplar": ["VI. Mehmed Vahdeddin", "II. Abdülhamid", "V. Mehmed Reşad", "II. Abdülmecid"],
+    "dogruCevap": "II. Abdülmecid",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Türkiye Büyük Millet Meclisi'nin ilk başkanı kimdir?",
+    "cevaplar": ["İsmet İnönü", "Fevzi Çakmak", "Kâzım Özalp", "Mustafa Kemal Atatürk"],
+    "dogruCevap": "Mustafa Kemal Atatürk",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "İzmir İktisat Kongresi hangi yılda toplanmıştır?",
+    "cevaplar": ["1920", "1923", "1925", "1927"],
+    "dogruCevap": "1923",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Amasya Genelgesi hangi yılda yayımlanmıştır?",
+    "cevaplar": ["1918", "1919", "1920", "1921"],
+    "dogruCevap": "1919",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Misak-ı Millî'nin kabul edildiği meclis hangisidir?",
+    "cevaplar": ["Son Osmanlı Mebusan Meclisi", "Heyet-i Temsiliye", "TBMM", "Meclis-i Vükela"],
+    "dogruCevap": "Son Osmanlı Mebusan Meclisi",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Ankara Antlaşması (Türkiye-AET ortaklık) hangi yılda imzalanmıştır?",
+    "cevaplar": ["1952", "1963", "1970", "1987"],
+    "dogruCevap": "1963",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Roma'nın kuruluşu efsaneye göre hangi kardeşlere dayandırılır?",
+    "cevaplar": ["Kain ve Habil", "Romulus ve Remus", "Hannibal ve Hasdrubal", "Castor ve Pollux"],
+    "dogruCevap": "Romulus ve Remus",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Jül Sezar hangi yılda öldürülmüştür?",
+    "cevaplar": ["M.S. 14", "M.Ö. 27", "M.Ö. 44", "M.Ö. 100"],
+    "dogruCevap": "M.Ö. 44",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Truva Savaşı'nı konu alan destan hangisidir?",
+    "cevaplar": ["İlyada", "Odysseia", "Gılgamış", "Aeneis"],
+    "dogruCevap": "İlyada",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Hititlerin başkenti neresidir?",
+    "cevaplar": ["Gordion", "Truva", "Kültepe", "Hattuşa"],
+    "dogruCevap": "Hattuşa",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Frigyalıların başkenti neresidir?",
+    "cevaplar": ["Efes", "Gordion", "Hattuşa", "Sardes"],
+    "dogruCevap": "Gordion",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Lidyalılar paranın ilk kez kullanıldığı uygarlık olarak anılır. Başkentleri neresidir?",
+    "cevaplar": ["Efes", "Milet", "Sardes", "Gordion"],
+    "dogruCevap": "Sardes",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Bergama Zeus Sunağı hangi ülkede sergilenmektedir?",
+    "cevaplar": ["Fransa", "Almanya", "İtalya", "İngiltere"],
+    "dogruCevap": "Almanya",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Kadeş Antlaşması hangi iki devlet arasında yapılmıştır?",
+    "cevaplar": ["Hitit - Babil", "Lidya - Pers", "Mısır - Hitit", "Mısır - Asur"],
+    "dogruCevap": "Mısır - Hitit",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Osmanlı'da Kanuni Sultan Süleyman hangi yıllar arasında tahtta kalmıştır?",
+    "cevaplar": ["1481-1512", "1512-1520", "1520-1566", "1566-1574"],
+    "dogruCevap": "1520-1566",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Osmanlı padişahlarından hangisi en uzun süre tahtta kalmıştır?",
+    "cevaplar": ["Fatih Sultan Mehmed", "II. Abdülhamid", "II. Mahmud", "Kanuni Sultan Süleyman"],
+    "dogruCevap": "Kanuni Sultan Süleyman",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Lesotho'nun başkenti neresidir?",
+    "cevaplar": ["Maseru", "Windhoek", "Mbabane", "Gaborone"],
+    "dogruCevap": "Maseru",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Botsvana'nın başkenti neresidir?",
+    "cevaplar": ["Gaborone", "Harare", "Maseru", "Lusaka"],
+    "dogruCevap": "Gaborone",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Madagaskar'ın başkenti neresidir?",
+    "cevaplar": ["Dakar", "Maputo", "Antananarivo", "Luanda"],
+    "dogruCevap": "Antananarivo",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Butan'ın başkenti neresidir?",
+    "cevaplar": ["Kolombo", "Dakka", "Katmandu", "Thimphu"],
+    "dogruCevap": "Thimphu",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Brunei'nin başkenti neresidir?",
+    "cevaplar": ["Kuala Lumpur", "Bandar Seri Begawan", "Vientiane", "Cakarta"],
+    "dogruCevap": "Bandar Seri Begawan",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Laos'un başkenti neresidir?",
+    "cevaplar": ["Vientiane", "Bangkok", "Hanoi", "Pnom Pen"],
+    "dogruCevap": "Vientiane",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Kamboçya'nın başkenti neresidir?",
+    "cevaplar": ["Vientiane", "Hanoi", "Rangun", "Pnom Pen"],
+    "dogruCevap": "Pnom Pen",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Kosova'nın başkenti neresidir?",
+    "cevaplar": ["Üsküp", "Priştine", "Podgorica", "Tiran"],
+    "dogruCevap": "Priştine",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Karadağ'ın başkenti neresidir?",
+    "cevaplar": ["Priştine", "Saraybosna", "Podgorica", "Zagreb"],
+    "dogruCevap": "Podgorica",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Moldova'nın başkenti neresidir?",
+    "cevaplar": ["Kişinev", "Minsk", "Kiev", "Bükreş"],
+    "dogruCevap": "Kişinev",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Belarus'un başkenti neresidir?",
+    "cevaplar": ["Kiev", "Moskova", "Minsk", "Vilnius"],
+    "dogruCevap": "Minsk",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Lüksemburg'un başkenti neresidir?",
+    "cevaplar": ["Vaduz", "Lüksemburg", "Brüksel", "Bern"],
+    "dogruCevap": "Lüksemburg",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Dünyanın en yüksek şelalesi olarak bilinen Angel Şelalesi hangi ülkededir?",
+    "cevaplar": ["Kolombiya", "Brezilya", "Arjantin", "Venezuela"],
+    "dogruCevap": "Venezuela",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Türkiye'nin en uzun nehri hangisidir?",
+    "cevaplar": ["Kızılırmak", "Fırat", "Dicle", "Sakarya"],
+    "dogruCevap": "Kızılırmak",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Hangi Türk sporcu 1936 Berlin Olimpiyatları'nda altın madalya kazanmıştır?",
+    "cevaplar": ["Naim Süleymanoğlu", "Yaşar Erkan", "Mersin Hatipoğlu", "Hamit Kaplan"],
+    "dogruCevap": "Yaşar Erkan",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Türkiye'nin ilk Olimpiyat altın madalyası hangi spor dalında kazanılmıştır?",
+    "cevaplar": ["Halter", "Atletizm", "Boks", "Güreş"],
+    "dogruCevap": "Güreş",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Fuzuli'nin 'Su Kasidesi' hangi şairin su redifli kasidesine nazire olarak anılır?",
+    "cevaplar": ["Şeyhülislam Yahya", "Baki", "Su kasidesi Fuzuli'nin kendi eseridir", "Nedim"],
+    "dogruCevap": "Su kasidesi Fuzuli'nin kendi eseridir",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Hüsn ü Aşk mesnevisinin yazarı kimdir?",
+    "cevaplar": ["Şeyh Galip", "Nedim", "Fuzuli", "Nabi"],
+    "dogruCevap": "Şeyh Galip",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Lale Devri'nin ünlü şairi kimdir?",
+    "cevaplar": ["Baki", "Fuzuli", "Nedim", "Nef'î"],
+    "dogruCevap": "Nedim",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "'Sultanü'ş-şuara' (şairlerin sultanı) unvanıyla anılan divan şairi kimdir?",
+    "cevaplar": ["Nedim", "Baki", "Fuzuli", "Nabi"],
+    "dogruCevap": "Baki",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Kar romanının yazarı kimdir?",
+    "cevaplar": ["Ahmet Altan", "Latife Tekin", "Elif Şafak", "Orhan Pamuk"],
+    "dogruCevap": "Orhan Pamuk",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Nobel Edebiyat Ödülü'nü kazanan ilk Türk yazar kimdir?",
+    "cevaplar": ["Nazım Hikmet", "Orhan Pamuk", "Yaşar Kemal", "Aziz Nesin"],
+    "dogruCevap": "Orhan Pamuk",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Cervantes'in Don Kişot'u hangi ülkenin edebiyatına aittir?",
+    "cevaplar": ["İspanya", "Portekiz", "İtalya", "Fransa"],
+    "dogruCevap": "İspanya",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Romeo ve Juliet'in geçtiği şehir neresidir?",
+    "cevaplar": ["Venedik", "Roma", "Floransa", "Verona"],
+    "dogruCevap": "Verona",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Vivaldi hangi şehirlidir?",
+    "cevaplar": ["Napoli", "Floransa", "Venedik", "Milano"],
+    "dogruCevap": "Venedik",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Mozart hangi ülkede doğmuştur?",
+    "cevaplar": ["Çek Cumhuriyeti", "Avusturya", "Macaristan", "Almanya"],
+    "dogruCevap": "Avusturya",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Chopin hangi ülkede doğmuştur?",
+    "cevaplar": ["Fransa", "Macaristan", "Rusya", "Polonya"],
+    "dogruCevap": "Polonya",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Rönesans'ın üç büyük ustasından biri olmayan sanatçı hangisidir?",
+    "cevaplar": ["Michelangelo", "Leonardo da Vinci", "Botticelli", "Raphael"],
+    "dogruCevap": "Botticelli",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Sistina Şapeli'nin tavan resimlerini kim yapmıştır?",
+    "cevaplar": ["Michelangelo", "Raphael", "Leonardo da Vinci", "Botticelli"],
+    "dogruCevap": "Michelangelo",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Yıldızlı Gece tablosunun ressamı kimdir?",
+    "cevaplar": ["Van Gogh", "Monet", "Renoir", "Cézanne"],
+    "dogruCevap": "Van Gogh",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Empresyonizm akımının adı hangi tablodan gelir?",
+    "cevaplar": ["Çığlık", "İzlenim: Gün Doğumu", "Su Zambakları", "Yıldızlı Gece"],
+    "dogruCevap": "İzlenim: Gün Doğumu",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Atom numarası 26 olan element hangisidir?",
+    "cevaplar": ["Nikel", "Bakır", "Çinko", "Demir"],
+    "dogruCevap": "Demir",
+    "zorluk": 6,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Sodyum klorürün yaygın adı nedir?",
+    "cevaplar": ["Kezzap", "Çamaşır suyu", "Sofra tuzu", "Kireç"],
+    "dogruCevap": "Sofra tuzu",
+    "zorluk": 6,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Mendel hangi bitkiyle deneyler yapmıştır?",
+    "cevaplar": ["Domates", "Mısır", "Buğday", "Bezelye"],
+    "dogruCevap": "Bezelye",
+    "zorluk": 6,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Kuantum kuramının öncülerinden olan ve adı Planck sabitiyle anılan bilim insanı kimdir?",
+    "cevaplar": ["Schrödinger", "Max Planck", "Heisenberg", "Niels Bohr"],
+    "dogruCevap": "Max Planck",
+    "zorluk": 6,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Güneş'e en uzak gezegen hangisidir?",
+    "cevaplar": ["Satürn", "Jüpiter", "Neptün", "Uranüs"],
+    "dogruCevap": "Neptün",
+    "zorluk": 6,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Dünya'nın tek doğal uydusu hangisidir?",
+    "cevaplar": ["Ay", "Phobos", "Europa", "Titan"],
+    "dogruCevap": "Ay",
+    "zorluk": 6,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Mars'ın iki uydusundan biri hangisidir?",
+    "cevaplar": ["Titan", "Europa", "Io", "Phobos"],
+    "dogruCevap": "Phobos",
+    "zorluk": 6,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Isaac Newton'ın kütle çekim yasasını bulmasına ilham verdiği söylenen olay nedir?",
+    "cevaplar": ["Elmanın düşmesi", "Güneş tutulması", "Yıldırım düşmesi", "Gelgit olayı"],
+    "dogruCevap": "Elmanın düşmesi",
+    "zorluk": 6,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Penisilin hangi canlı grubundan elde edilir?",
+    "cevaplar": ["Virüs", "Küf mantarı", "Alg", "Bakteri"],
+    "dogruCevap": "Küf mantarı",
+    "zorluk": 6,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Karbondioksitin kimyasal formülü nedir?",
+    "cevaplar": ["O2C", "C2O", "CO2", "CO"],
+    "dogruCevap": "CO2",
+    "zorluk": 6,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Hangi organ insülin hormonunu üretir?",
+    "cevaplar": ["Karaciğer", "Mide", "Böbrek", "Pankreas"],
+    "dogruCevap": "Pankreas",
+    "zorluk": 6,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "İnsan vücudunda kanı süzen organ hangisidir?",
+    "cevaplar": ["Karaciğer", "Böbrek", "Dalak", "Mide"],
+    "dogruCevap": "Böbrek",
+    "zorluk": 6,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Türkiye hangi yılda Avrupa Konseyi'ne üye olmuştur?",
+    "cevaplar": ["1945", "1949", "1952", "1963"],
+    "dogruCevap": "1949",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Yaprak Dökümü romanının yazarı kimdir?",
+    "cevaplar": ["Orhan Kemal", "Halide Edib Adıvar", "Reşat Nuri Güntekin", "Peyami Safa"],
+    "dogruCevap": "Reşat Nuri Güntekin",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "İzlanda'nın başkenti neresidir?",
+    "cevaplar": ["Dublin", "Oslo", "Helsinki", "Reykjavik"],
+    "dogruCevap": "Reykjavik",
+    "zorluk": 4,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Letonya'nın başkenti neresidir?",
+    "cevaplar": ["Riga", "Vilnius", "Tallinn", "Varşova"],
+    "dogruCevap": "Riga",
+    "zorluk": 5,
     "kategori": "genel"
   }
 ]

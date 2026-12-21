@@ -129,6 +129,8 @@ export default function OyunEkrani() {
     {},
   );
 
+  const ILK_BARAJ_INDEX = GUVENLI_BASAMAKLAR[0];
+
   const sorulariKarıstır = (): Soru[] => {
     const havuz = sorular as Soru[];
     // Her zorluk için havuzu karıştır, plandaki sıraya göre tek tek çek
@@ -138,7 +140,15 @@ export default function OyunEkrani() {
         .filter((s) => s.zorluk === z)
         .sort(() => Math.random() - 0.5);
     }
-    return ZORLUK_PLANI.map((z) => kalan[z].pop() as Soru);
+    return ZORLUK_PLANI.map((z, i) => {
+      const havuzZ = kalan[z];
+      // İlk baraja kadar (ilk 5 soru) bilim/matematik sorusu çıkmasın
+      let idx = havuzZ.length - 1;
+      if (i <= ILK_BARAJ_INDEX) {
+        while (idx > 0 && havuzZ[idx].kategori === "bilim") idx--;
+      }
+      return havuzZ.splice(idx, 1)[0];
+    });
   };
 
   const [oyunSorulari, setOyunSorulari] = useState<Soru[]>(() =>
