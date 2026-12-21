@@ -2332,7 +2332,7 @@
   },
   {
     "soru": "Satrançta en güçlü taş hangisidir?",
-    "cevaplar": ["Şah", "Fil", "Vezir", "Kale"],
+    "cevaplar": ["At", "Fil", "Vezir", "Kale"],
     "dogruCevap": "Vezir",
     "zorluk": 2,
     "kategori": "genel"
