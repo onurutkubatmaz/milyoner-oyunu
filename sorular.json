@@ -31,18 +31,13 @@
   },
   {
     "soru": "Osmanlı İmparatorluğu hangi yıl kurulmuştur?",
-    "cevaplar": ["1071", "1299", "1302", "1453"],
+    "cevaplar": ["1071", "1299", "1326", "1453"],
     "dogruCevap": "1299",
     "zorluk": 1
   },
   {
     "soru": "Hangisi bıkmak anlamına gelen deyimdir?",
-    "cevaplar": [
-      "Hizaya gelmek",
-      "Kıvamına gelmek",
-      "Gına gelmek",
-      "Yola gelmek"
-    ],
+    "cevaplar": ["Hizaya gelmek", "Kıvamına gelmek", "Gına gelmek", "Yola gelmek"],
     "dogruCevap": "Gına gelmek",
     "zorluk": 1
   },
@@ -60,12 +55,7 @@
   },
   {
     "soru": "Hangi Türk yazarın eseri Tutunamayanlar'dır?",
-    "cevaplar": [
-      "Orhan Pamuk",
-      "Oğuz Atay",
-      "Ahmet Hamdi Tanpınar",
-      "Kemal Tahir"
-    ],
+    "cevaplar": ["Orhan Pamuk", "Oğuz Atay", "Ahmet Hamdi Tanpınar", "Kemal Tahir"],
     "dogruCevap": "Oğuz Atay",
     "zorluk": 1
   },
@@ -149,12 +139,7 @@
   },
   {
     "soru": "Türkiye'de ilk demir yolu hattı hangi şehirler arasında açılmıştır?",
-    "cevaplar": [
-      "İstanbul - Edirne",
-      "İzmir - Aydın",
-      "Ankara - Eskişehir",
-      "Konya - Adana"
-    ],
+    "cevaplar": ["İstanbul - Edirne", "İzmir - Aydın", "Ankara - Eskişehir", "Konya - Adana"],
     "dogruCevap": "İzmir - Aydın",
     "zorluk": 2
   },
@@ -178,12 +163,7 @@
   },
   {
     "soru": "Hangi deyim boş yere uğraşmak anlamına gelir?",
-    "cevaplar": [
-      "Taşı gediğine koymak",
-      "Kuru sıkı atmak",
-      "Havanda su dövmek",
-      "Ateşe körükle gitmek"
-    ],
+    "cevaplar": ["Taşı gediğine koymak", "Kuru sıkı atmak", "Havanda su dövmek", "Ateşe körükle gitmek"],
     "dogruCevap": "Havanda su dövmek",
     "zorluk": 2
   },
@@ -194,9 +174,9 @@
     "zorluk": 2
   },
   {
-    "soru": "Dünya'da en fazla konuşulan dil hangisidir?",
+    "soru": "Ana dili olarak en çok konuşulan dil hangisidir?",
     "cevaplar": ["İngilizce", "İspanyolca", "Mandarin Çincesi", "Hintçe"],
-    "dogruCevap": "İngilizce",
+    "dogruCevap": "Mandarin Çincesi",
     "zorluk": 2
   },
   {
@@ -213,52 +193,32 @@
   },
   {
     "soru": "Hangi atasözü aceleyle yapılan işin hatalı olacağını anlatır?",
-    "cevaplar": [
-      "Acele giden ecele gider",
-      "Tez elden iş bitmez",
-      "Acele işe şeytan karışır",
-      "Erken kalkan yol alır"
-    ],
+    "cevaplar": ["Aç ayı oynamaz", "Tez elden iş bitmez", "Acele işe şeytan karışır", "Erken kalkan yol alır"],
     "dogruCevap": "Acele işe şeytan karışır",
     "zorluk": 2
   },
   {
     "soru": "Mavi lacivert mor ve bu renklerin tonları hangisinin sözlük tanımıdır?",
-    "cevaplar": [
-      "Sıcak renkler",
-      "Soğuk renkler",
-      "Ilık renkler",
-      "Serin renkler"
-    ],
+    "cevaplar": ["Sıcak renkler", "Soğuk renkler", "Ilık renkler", "Serin renkler"],
     "dogruCevap": "Soğuk renkler",
     "zorluk": 3
   },
   {
     "soru": "Hangi klasik eserin yazarı Yakup Kadri Karaosmanoğlu'dur?",
-    "cevaplar": [
-      "Dokuzuncu Hariciye Koğuşu",
-      "Vatan yahut Silistre",
-      "Sodom ve Gomore",
-      "Ateşten Gömlek"
-    ],
+    "cevaplar": ["Dokuzuncu Hariciye Koğuşu", "Vatan yahut Silistre", "Sodom ve Gomore", "Ateşten Gömlek"],
     "dogruCevap": "Sodom ve Gomore",
     "zorluk": 3
   },
   {
     "soru": "Hangi klasik eserin yazarı Stendhal'dır?",
-    "cevaplar": [
-      "Kızıl ve Kara",
-      "İki Şehrin Hikayesi",
-      "Goriot Baba",
-      "Germinal"
-    ],
+    "cevaplar": ["Kızıl ve Kara", "İki Şehrin Hikayesi", "Goriot Baba", "Germinal"],
     "dogruCevap": "Kızıl ve Kara",
     "zorluk": 3
   },
   {
-    "soru": "Türkçede gece yarısı anlamına gelen yabancı kökenli sözcük hangisidir?",
-    "cevaplar": ["Pusula", "Nihayet", "Nısf", "Seher"],
-    "dogruCevap": "Nısf",
+    "soru": "Arapça kökenli 'nısıf' sözcüğü ne anlama gelir?",
+    "cevaplar": ["Yarım", "Çeyrek", "Tam", "Üçte bir"],
+    "dogruCevap": "Yarım",
     "zorluk": 3
   },
   {
@@ -310,19 +270,14 @@
     "zorluk": 3
   },
   {
-    "soru": "Orhan Pamuk hangi romanıyla Nobel ödülü kazandı?",
-    "cevaplar": ["Kar", "Benim Adım Kırmızı", "Masumiyet Müzesi", "İstanbul"],
-    "dogruCevap": "Benim Adım Kırmızı",
+    "soru": "Orhan Pamuk Nobel Edebiyat Ödülü'nü hangi yıl kazanmıştır?",
+    "cevaplar": ["2002", "2004", "2006", "2008"],
+    "dogruCevap": "2006",
     "zorluk": 3
   },
   {
     "soru": "Hangi sanatçı Guernica tablosunu yapmıştır?",
-    "cevaplar": [
-      "Salvador Dali",
-      "Pablo Picasso",
-      "Henri Matisse",
-      "Georges Braque"
-    ],
+    "cevaplar": ["Salvador Dali", "Pablo Picasso", "Henri Matisse", "Georges Braque"],
     "dogruCevap": "Pablo Picasso",
     "zorluk": 4
   },
@@ -333,19 +288,14 @@
     "zorluk": 3
   },
   {
-    "soru": "Van Gogh hayatı boyunca kaç tane tablo satabilmiştir?",
-    "cevaplar": ["1", "3", "7", "12"],
-    "dogruCevap": "1",
+    "soru": "Yıldızlı Gece tablosunun ressamı kimdir?",
+    "cevaplar": ["Claude Monet", "Vincent van Gogh", "Paul Cézanne", "Auguste Renoir"],
+    "dogruCevap": "Vincent van Gogh",
     "zorluk": 3
   },
   {
     "soru": "Hangi film serisi en fazla hasılat yapmıştır?",
-    "cevaplar": [
-      "Harry Potter",
-      "Star Wars",
-      "Marvel Sinematik Evreni",
-      "James Bond"
-    ],
+    "cevaplar": ["Harry Potter", "Star Wars", "Marvel Sinematik Evreni", "James Bond"],
     "dogruCevap": "Marvel Sinematik Evreni",
     "zorluk": 3
   },
@@ -357,24 +307,14 @@
   },
   {
     "soru": "Türkiye'nin en eski üniversitesi hangisidir?",
-    "cevaplar": [
-      "Ankara Üniversitesi",
-      "İstanbul Üniversitesi",
-      "Ege Üniversitesi",
-      "Hacettepe Üniversitesi"
-    ],
+    "cevaplar": ["Ankara Üniversitesi", "İstanbul Üniversitesi", "Ege Üniversitesi", "Hacettepe Üniversitesi"],
     "dogruCevap": "İstanbul Üniversitesi",
     "zorluk": 3
   },
   {
-    "soru": "Dünyanın en çok okunan romanı hangisidir?",
-    "cevaplar": [
-      "Don Kişot",
-      "İki Şehrin Hikayesi",
-      "Sefiller",
-      "Harry Potter"
-    ],
-    "dogruCevap": "Don Kişot",
+    "soru": "Don Kişot romanının yazarı kimdir?",
+    "cevaplar": ["Cervantes", "Shakespeare", "Dante", "Tolstoy"],
+    "dogruCevap": "Cervantes",
     "zorluk": 3
   },
   {
@@ -391,40 +331,25 @@
   },
   {
     "soru": "Ryan Gosling ve Michelle Williams'ın başrolde yer aldığı 2010 yapımı romantik filmin adı hangisidir?",
-    "cevaplar": [
-      "Silver Linings Playbook",
-      "La La Land",
-      "Shutter Island",
-      "Blue Valentine"
-    ],
+    "cevaplar": ["Silver Linings Playbook", "La La Land", "Shutter Island", "Blue Valentine"],
     "dogruCevap": "Blue Valentine",
     "zorluk": 4
   },
   {
-    "soru": "Hangi film 2000 yılında En İyi Film Oscar'ı kazandı?",
-    "cevaplar": [
-      "Gladyatör",
-      "Amerikan Güzelliği",
-      "Schindler'in Listesi",
-      "Titanik"
-    ],
+    "soru": "2001 yılında En İyi Film Oscar'ı hangi film kazandı?",
+    "cevaplar": ["Gladyatör", "Amerikan Güzelliği", "Schindler'in Listesi", "Titanik"],
     "dogruCevap": "Gladyatör",
     "zorluk": 4
   },
   {
     "soru": "Freddie Mercury hangi ülkede doğmuştur?",
-    "cevaplar": ["İngiltere", "Tanzanya", "Amerika", "Zanzibar"],
+    "cevaplar": ["İngiltere", "Hindistan", "Amerika", "Zanzibar"],
     "dogruCevap": "Zanzibar",
     "zorluk": 4
   },
   {
     "soru": "Dünyanın en derin gölü hangisidir?",
-    "cevaplar": [
-      "Hazar Gölü",
-      "Süperior Gölü",
-      "Baykal Gölü",
-      "Tanganika Gölü"
-    ],
+    "cevaplar": ["Hazar Gölü", "Süperior Gölü", "Baykal Gölü", "Tanganika Gölü"],
     "dogruCevap": "Baykal Gölü",
     "zorluk": 4
   },
@@ -465,30 +390,20 @@
     "zorluk": 4
   },
   {
-    "soru": "Dünya rekoru olan en uzun maratonu kim koşmuştur?",
-    "cevaplar": [
-      "Eliud Kipchoge",
-      "Haile Gebrselassie",
-      "Kenenisa Bekele",
-      "Mo Farah"
-    ],
+    "soru": "İki saatin altında maraton koşan (özel koşuda) ilk insan kimdir?",
+    "cevaplar": ["Eliud Kipchoge", "Haile Gebrselassie", "Kenenisa Bekele", "Mo Farah"],
     "dogruCevap": "Eliud Kipchoge",
     "zorluk": 5
   },
   {
-    "soru": "Picasso'nun tam adı kaç kelimeden oluşur?",
-    "cevaplar": ["5", "9", "12", "23"],
-    "dogruCevap": "23",
+    "soru": "Mona Lisa tablosu Louvre'dan hangi yıl çalınmıştır?",
+    "cevaplar": ["1907", "1911", "1915", "1921"],
+    "dogruCevap": "1911",
     "zorluk": 5
   },
   {
     "soru": "Türkiye'de ilk kadın bakan kim olmuştur?",
-    "cevaplar": [
-      "Türkan Akyol",
-      "Nermin Neftçi",
-      "Tansu Çiller",
-      "Işılay Saygın"
-    ],
+    "cevaplar": ["Türkan Akyol", "Nermin Neftçi", "Tansu Çiller", "Işılay Saygın"],
     "dogruCevap": "Türkan Akyol",
     "zorluk": 5
   },
@@ -518,12 +433,7 @@
   },
   {
     "soru": "NASA'nın ilk Aya inen astronotu kimdir?",
-    "cevaplar": [
-      "Buzz Aldrin",
-      "Neil Armstrong",
-      "Michael Collins",
-      "John Glenn"
-    ],
+    "cevaplar": ["Buzz Aldrin", "Neil Armstrong", "Michael Collins", "John Glenn"],
     "dogruCevap": "Neil Armstrong",
     "zorluk": 2
   },
@@ -535,12 +445,7 @@
   },
   {
     "soru": "DNA'nın açılımı nedir?",
-    "cevaplar": [
-      "Deoksiribonükleik Asit",
-      "Difüzyon Nükleik Asit",
-      "Dinamik Nükleotit Asit",
-      "Derin Nükleik Asit"
-    ],
+    "cevaplar": ["Deoksiribonükleik Asit", "Difüzyon Nükleik Asit", "Dinamik Nükleotit Asit", "Derin Nükleik Asit"],
     "dogruCevap": "Deoksiribonükleik Asit",
     "zorluk": 3
   },
@@ -558,12 +463,7 @@
   },
   {
     "soru": "Dünyanın en derin noktası neresidir?",
-    "cevaplar": [
-      "Porto Riko Çukuru",
-      "Mariana Çukuru",
-      "Tonga Çukuru",
-      "Java Çukuru"
-    ],
+    "cevaplar": ["Porto Riko Çukuru", "Mariana Çukuru", "Tonga Çukuru", "Java Çukuru"],
     "dogruCevap": "Mariana Çukuru",
     "zorluk": 3
   },
@@ -580,7 +480,7 @@
     "zorluk": 3
   },
   {
-    "soru": "Nil Nehri hangi ülkeden doğar?",
+    "soru": "Mavi Nil hangi ülkeden doğar?",
     "cevaplar": ["Mısır", "Sudan", "Etiyopya", "Uganda"],
     "dogruCevap": "Etiyopya",
     "zorluk": 4
@@ -628,7 +528,7 @@
     "zorluk": 3
   },
   {
-    "soru": "Shakespeare kaç tane oyun yazmıştır?",
+    "soru": "Shakespeare yaklaşık kaç tane oyun yazmıştır?",
     "cevaplar": ["27", "30", "37", "42"],
     "dogruCevap": "37",
     "zorluk": 4
@@ -676,12 +576,6 @@
     "zorluk": 3
   },
   {
-    "soru": "Türkiye'nin 1927 nüfus sayımında nüfusu yaklaşık kaç kişiydi?",
-    "cevaplar": ["10 milyon", "13 milyon", "16 milyon", "20 milyon"],
-    "dogruCevap": "13 milyon",
-    "zorluk": 4
-  },
-  {
     "soru": "Türkiye'nin en büyük gölü hangisidir?",
     "cevaplar": ["Beyşehir", "Tuz Gölü", "Eğirdir", "Van Gölü"],
     "dogruCevap": "Van Gölü",
@@ -713,23 +607,12 @@
   },
   {
     "soru": "Türk Milli Marşının bestecisi kimdir?",
-    "cevaplar": [
-      "Nazım Hikmet",
-      "Osman Zeki Üngör",
-      "Mehmet Akif Ersoy",
-      "Ali Rıfat Çağatay"
-    ],
+    "cevaplar": ["Nazım Hikmet", "Osman Zeki Üngör", "Mehmet Akif Ersoy", "Ali Rıfat Çağatay"],
     "dogruCevap": "Osman Zeki Üngör",
     "zorluk": 3
   },
   {
-    "soru": "Hakan Şükür 2002 Dünya Kupasında Güney Koreye kaçıncı saniyede gol attı?",
-    "cevaplar": ["8", "10", "11", "17"],
-    "dogruCevap": "11",
-    "zorluk": 4
-  },
-  {
-    "soru": "Kurtuluş Savaşı'nda Türkiye'ye en son katılan şehir hangisidir?",
+    "soru": "Cumhuriyet döneminde Türkiye'ye en son katılan il hangisidir?",
     "cevaplar": ["İzmir", "İstanbul", "Edirne", "Hatay"],
     "dogruCevap": "Hatay",
     "zorluk": 3
@@ -748,12 +631,7 @@
   },
   {
     "soru": "NBA'de en fazla şampiyonluk kazanan takım hangisidir?",
-    "cevaplar": [
-      "Los Angeles Lakers",
-      "Boston Celtics",
-      "Chicago Bulls",
-      "Golden State Warriors"
-    ],
+    "cevaplar": ["Los Angeles Lakers", "Boston Celtics", "Chicago Bulls", "Golden State Warriors"],
     "dogruCevap": "Boston Celtics",
     "zorluk": 3
   },
@@ -764,14 +642,9 @@
     "zorluk": 4
   },
   {
-    "soru": "Formula 1'de en fazla şampiyonluk kazanan pilot kimdir?",
-    "cevaplar": [
-      "Max Verstappen",
-      "Lewis Hamilton",
-      "Ayrton Senna",
-      "Sebastian Vettel"
-    ],
-    "dogruCevap": "Lewis Hamilton",
+    "soru": "Formula 1'de 7 şampiyonluğa ulaşan ilk pilot kimdir?",
+    "cevaplar": ["Max Verstappen", "Lewis Hamilton", "Ayrton Senna", "Michael Schumacher"],
+    "dogruCevap": "Michael Schumacher",
     "zorluk": 3
   },
   {
@@ -782,12 +655,7 @@
   },
   {
     "soru": "Avatar filminin yönetmeni kimdir?",
-    "cevaplar": [
-      "Steven Spielberg",
-      "Christopher Nolan",
-      "James Cameron",
-      "Ridley Scott"
-    ],
+    "cevaplar": ["Steven Spielberg", "Christopher Nolan", "James Cameron", "Ridley Scott"],
     "dogruCevap": "James Cameron",
     "zorluk": 3
   },
@@ -817,12 +685,7 @@
   },
   {
     "soru": "Dünyanın en pahalı tablosu hangisidir?",
-    "cevaplar": [
-      "Mona Lisa",
-      "Yıldızlı Gece",
-      "Salvator Mundi",
-      "Su Zambakları"
-    ],
+    "cevaplar": ["Mona Lisa", "Yıldızlı Gece", "Salvator Mundi", "Su Zambakları"],
     "dogruCevap": "Salvator Mundi",
     "zorluk": 4
   },
@@ -840,23 +703,13 @@
   },
   {
     "soru": "Dünyanın en çok dinlenen Spotify şarkısı hangisidir?",
-    "cevaplar": [
-      "Shape of You",
-      "Blinding Lights",
-      "Dance Monkey",
-      "Bohemian Rhapsody"
-    ],
+    "cevaplar": ["Shape of You", "Blinding Lights", "Dance Monkey", "Bohemian Rhapsody"],
     "dogruCevap": "Blinding Lights",
     "zorluk": 4
   },
   {
     "soru": "Sezen Aksu'nun gerçek adı nedir?",
-    "cevaplar": [
-      "Fatma Sezen",
-      "Aysel Gürsaçer",
-      "Fatma Sezen Yıldırım",
-      "Sezen Aksu"
-    ],
+    "cevaplar": ["Fatma Sezen", "Aysel Gürsaçer", "Fatma Sezen Yıldırım", "Sezen Aksu"],
     "dogruCevap": "Fatma Sezen Yıldırım",
     "zorluk": 4
   },
@@ -879,16 +732,16 @@
     "zorluk": 3
   },
   {
-    "soru": "WhatsApp'ı kuran kişi kimdir?",
+    "soru": "WhatsApp'ın kurucularından biri kimdir?",
     "cevaplar": ["Mark Zuckerberg", "Jan Koum", "Jack Dorsey", "Evan Spiegel"],
     "dogruCevap": "Jan Koum",
     "zorluk": 3
   },
   {
-    "soru": "Tesla'nın kurucusu kimdir?",
-    "cevaplar": ["Elon Musk", "Martin Eberhard", "Jeff Bezos", "Bill Gates"],
-    "dogruCevap": "Martin Eberhard",
-    "zorluk": 4
+    "soru": "Apple'ı Steve Jobs ile birlikte 1976'da kuran kişi kimdir?",
+    "cevaplar": ["Bill Gates", "Steve Wozniak", "Tim Cook", "Larry Ellison"],
+    "dogruCevap": "Steve Wozniak",
+    "zorluk": 3
   },
   {
     "soru": "Hangi ülke yapay zeka alanında en fazla patent almaktadır?",
@@ -903,7 +756,7 @@
     "zorluk": 4
   },
   {
-    "soru": "Bir insanın ortalama kaç trilyonu hücre vardır?",
+    "soru": "Bir insanın vücudunda yaklaşık kaç trilyon hücre vardır?",
     "cevaplar": ["10", "20", "37", "50"],
     "dogruCevap": "37",
     "zorluk": 3
@@ -963,41 +816,26 @@
     "zorluk": 5
   },
   {
-    "soru": "Günümüzde popüler bir söz olan şehir efsanesi eski kuşaklar tarafından nasıl söylenir?",
-    "cevaplar": ["Teamül", "Tahayyül", "Tevatür", "Tezahür"],
-    "dogruCevap": "Tevatür",
+    "soru": "Tevatür sözcüğü ne anlama gelir?",
+    "cevaplar": ["Sürekli tekrarlanıp yayılan haber", "Büyük bir kalabalık", "Ani bir korku", "Eski bir gelenek"],
+    "dogruCevap": "Sürekli tekrarlanıp yayılan haber",
     "zorluk": 4
   },
   {
-    "soru": "Hangi filmin ilk 10 dakika 38 saniyelik süresinde hiç konuşma yoktur?",
-    "cevaplar": [
-      "İyi Kötü ve Çirkin",
-      "Er Ryanı Kurtarmak",
-      "Bir Konuşabilse",
-      "Kış Uykusu"
-    ],
-    "dogruCevap": "İyi Kötü ve Çirkin",
+    "soru": "Charlie Chaplin'in 'The Kid' filmi hangi yıl vizyona girmiştir?",
+    "cevaplar": ["1914", "1921", "1928", "1936"],
+    "dogruCevap": "1921",
     "zorluk": 5
   },
   {
     "soru": "Hangi ünlü çift 2017de doğan kızlarının ismini Mevlana Celaleddin Rumiden esinlenerek Rumi koymuştur?",
-    "cevaplar": [
-      "Beyonce ve Jay Z",
-      "Victoria ve David Beckham",
-      "Meghan Markle ve Prens Harry",
-      "Kim Kardashian ve Kanye West"
-    ],
+    "cevaplar": ["Beyonce ve Jay Z", "Victoria ve David Beckham", "Meghan Markle ve Prens Harry", "Kim Kardashian ve Kanye West"],
     "dogruCevap": "Beyonce ve Jay Z",
     "zorluk": 4
   },
   {
     "soru": "İstanbul Sinop ve Hatay sırasıyla hangi yarı küredeki illerdir?",
-    "cevaplar": [
-      "Kuzey-Kuzey-Güney",
-      "Kuzey-Güney-Güney",
-      "Güney-Güney-Kuzey",
-      "Kuzey-Kuzey-Kuzey"
-    ],
+    "cevaplar": ["Kuzey-Kuzey-Güney", "Kuzey-Güney-Güney", "Güney-Güney-Kuzey", "Kuzey-Kuzey-Kuzey"],
     "dogruCevap": "Kuzey-Kuzey-Kuzey",
     "zorluk": 3
   },
@@ -1010,29 +848,19 @@
   {
     "soru": "Türkiye'nin en uzun kara sınırı hangi ülkeyle?",
     "cevaplar": ["İran", "Irak", "Suriye", "Gürcistan"],
-    "dogruCevap": "İran",
+    "dogruCevap": "Suriye",
     "zorluk": 3
   },
   {
     "soru": "Osmanlı'da en uzun süre padişahlık yapan kim?",
-    "cevaplar": [
-      "Kanuni Sultan Süleyman",
-      "II. Abdülhamid",
-      "Fatih Sultan Mehmed",
-      "II. Mahmud"
-    ],
+    "cevaplar": ["Kanuni Sultan Süleyman", "II. Abdülhamid", "Fatih Sultan Mehmed", "II. Mahmud"],
     "dogruCevap": "Kanuni Sultan Süleyman",
     "zorluk": 3
   },
   {
     "soru": "Türkiye'nin ilk altın madalyasını Olimpiyatlarda hangi sporcu kazandı?",
-    "cevaplar": [
-      "Hüseyin Akbaş",
-      "Yaşar Doğu",
-      "Mahmut Atalay",
-      "Naim Süleymanoğlu"
-    ],
-    "dogruCevap": "Hüseyin Akbaş",
+    "cevaplar": ["Yaşar Erkan", "Yaşar Doğu", "Mahmut Atalay", "Naim Süleymanoğlu"],
+    "dogruCevap": "Yaşar Erkan",
     "zorluk": 4
   },
   {
@@ -1054,14 +882,9 @@
     "zorluk": 4
   },
   {
-    "soru": "Kaç dakikada bir dünyada bir deprem olur?",
-    "cevaplar": [
-      "Her 1 dakikada",
-      "Her 2 dakikada",
-      "Her 5 dakikada",
-      "Her 10 dakikada"
-    ],
-    "dogruCevap": "Her 2 dakikada",
+    "soru": "Mars'ın kaç doğal uydusu vardır?",
+    "cevaplar": ["0", "1", "2", "3"],
+    "dogruCevap": "2",
     "zorluk": 4
   },
   {
@@ -1096,12 +919,7 @@
   },
   {
     "soru": "Kuzey Kutbunun altında ne vardır?",
-    "cevaplar": [
-      "Hazine",
-      "Buz tabakası altında kara",
-      "Sadece okyanus",
-      "Volkanik ada"
-    ],
+    "cevaplar": ["Hazine", "Buz tabakası altında kara", "Sadece okyanus", "Volkanik ada"],
     "dogruCevap": "Sadece okyanus",
     "zorluk": 4
   },
@@ -1112,19 +930,14 @@
     "zorluk": 3
   },
   {
-    "soru": "Hangi müzik aleti çalmayı en zor öğrenen enstrüman olarak kabul edilir?",
-    "cevaplar": ["Keman", "Piyano", "Oboe", "Org"],
-    "dogruCevap": "Oboe",
+    "soru": "Oboe hangi çalgı ailesine aittir?",
+    "cevaplar": ["Yaylı çalgılar", "Tahta nefesli çalgılar", "Vurmalı çalgılar", "Pirinç nefesli çalgılar"],
+    "dogruCevap": "Tahta nefesli çalgılar",
     "zorluk": 4
   },
   {
     "soru": "Hangi Türk romancı Türkiye Büyük Millet Meclisinde milletvekili olarak görev yapmıştır?",
-    "cevaplar": [
-      "Halide Edib Adıvar",
-      "Reşat Nuri Güntekin",
-      "Yahya Kemal Beyatlı",
-      "Refik Halit Karay"
-    ],
+    "cevaplar": ["Halide Edib Adıvar", "Orhan Kemal", "Sait Faik Abasıyanık", "Sabahattin Ali"],
     "dogruCevap": "Halide Edib Adıvar",
     "zorluk": 3
   },
@@ -1141,15 +954,15 @@
     "zorluk": 2
   },
   {
-    "soru": "ABD başkanlarının resmi olarak besledikleri hayvanlar arasında hangisi yoktur?",
-    "cevaplar": ["Muhabbet Kuşu", "Zürafa", "Sırtlan", "Su Aygırı"],
-    "dogruCevap": "Sırtlan",
-    "zorluk": 4
+    "soru": "ABD Bağımsızlık Bildirgesi hangi yılda ilan edilmiştir?",
+    "cevaplar": ["1775", "1776", "1783", "1789"],
+    "dogruCevap": "1776",
+    "zorluk": 3
   },
   {
-    "soru": "On kıtadan oluşan İstiklal Marşının tamamında hangisi diğerlerinden daha az geçer?",
-    "cevaplar": ["Vatan", "Hak", "Hilal", "Bayrak"],
-    "dogruCevap": "Hilal",
+    "soru": "Mehmet Akif Ersoy'un şiirlerini topladığı eserin adı nedir?",
+    "cevaplar": ["Safahat", "Çile", "Kürsüden", "Han Duvarları"],
+    "dogruCevap": "Safahat",
     "zorluk": 5
   },
   {
@@ -1177,37 +990,32 @@
     "zorluk": 4
   },
   {
-    "soru": "Türkiye'de ilk defa 1 milyon TL kazanan yarışmacı kimdir?",
-    "cevaplar": [
-      "Şeyma Özin",
-      "Rabia Birsen Göğercin",
-      "Çağdaş İrfan Yıldırım",
-      "Eyüp İşler"
-    ],
-    "dogruCevap": "Rabia Birsen Göğercin",
+    "soru": "Kim Milyoner Olmak İster'de 1 milyon TL'lik büyük ödülü ilk kazanan yarışmacı kimdir?",
+    "cevaplar": ["Şeyma Özin", "Rabia Birsen Göğercin", "Çağdaş İrfan Yıldırım", "Arda Ayten"],
+    "dogruCevap": "Arda Ayten",
     "zorluk": 4
   },
   {
-    "soru": "Hangi Türk şehrinin adı Farsçada kale anlamına gelir?",
-    "cevaplar": ["Ankara", "Bursa", "Diyarbakır", "Erzurum"],
-    "dogruCevap": "Diyarbakır",
+    "soru": "Ankara hangi yıl Türkiye'nin başkenti ilan edilmiştir?",
+    "cevaplar": ["1920", "1921", "1923", "1924"],
+    "dogruCevap": "1923",
     "zorluk": 4
   },
   {
-    "soru": "Dünyada en fazla dil konuşulan kıta hangisidir?",
-    "cevaplar": ["Asya", "Afrika", "Avrupa", "Amerika"],
-    "dogruCevap": "Afrika",
+    "soru": "Panama Kanalı hangi iki okyanusu birbirine bağlar?",
+    "cevaplar": ["Atlas ve Pasifik", "Hint ve Pasifik", "Atlas ve Hint", "Arktik ve Atlas"],
+    "dogruCevap": "Atlas ve Pasifik",
     "zorluk": 3
   },
   {
-    "soru": "Türkiye'de hangi yılda dayak cezası kaldırılmıştır?",
-    "cevaplar": ["1938", "1946", "1953", "1961"],
-    "dogruCevap": "1946",
-    "zorluk": 4
+    "soru": "Türkiye'de hilafet hangi yılda kaldırılmıştır?",
+    "cevaplar": ["1922", "1923", "1924", "1925"],
+    "dogruCevap": "1924",
+    "zorluk": 3
   },
   {
     "soru": "Hangi gezegenin bir günü bir yılından uzundur?",
-    "cevaplar": ["Mars", "Merkür", "Venüs", "Uranüs"],
+    "cevaplar": ["Mars", "Jüpiter", "Venüs", "Uranüs"],
     "dogruCevap": "Venüs",
     "zorluk": 4
   },
@@ -1237,19 +1045,19 @@
   },
   {
     "soru": "Hangi element simgesi W olan metaldir?",
-    "cevaplar": ["Tungsten", "Titanyum", "Vanadyum", "Wolfram"],
+    "cevaplar": ["Tungsten", "Titanyum", "Vanadyum", "Platin"],
     "dogruCevap": "Tungsten",
     "zorluk": 4
   },
   {
-    "soru": "Türkiye'nin hangi ilinde en fazla göl bulunur?",
+    "soru": "Salda Gölü hangi ilimizdedir?",
     "cevaplar": ["Van", "Konya", "Burdur", "İzmir"],
     "dogruCevap": "Burdur",
     "zorluk": 4
   },
   {
-    "soru": "Hangi Türk devlet adamı hem şair hem de matematikçidir?",
-    "cevaplar": ["Ziya Gökalp", "Namık Kemal", "Ömer Hayyam", "Ali Suavi"],
+    "soru": "Hangi şair aynı zamanda ünlü bir matematikçi ve astronomdur?",
+    "cevaplar": ["Ömer Hayyam", "Mevlana", "Fuzuli", "Nedim"],
     "dogruCevap": "Ömer Hayyam",
     "zorluk": 3
   },
@@ -1260,9 +1068,9 @@
     "zorluk": 3
   },
   {
-    "soru": "Hangi hayvan hiç uyumaz?",
-    "cevaplar": ["Yunus", "Timsah", "Balık", "Denizanası"],
-    "dogruCevap": "Balık",
+    "soru": "Hangi memeli hayvan yumurtlar?",
+    "cevaplar": ["Yarasa", "Ornitorenk", "Yunus", "Kanguru"],
+    "dogruCevap": "Ornitorenk",
     "zorluk": 3
   },
   {
@@ -1279,12 +1087,7 @@
   },
   {
     "soru": "Atatürk soyadını hangi kanunla aldı?",
-    "cevaplar": [
-      "Soyadı Kanunu",
-      "TBMM Kararı",
-      "Bakanlar Kurulu Kararı",
-      "Anayasa Değişikliği"
-    ],
+    "cevaplar": ["Soyadı Kanunu", "TBMM Kararı", "Bakanlar Kurulu Kararı", "Anayasa Değişikliği"],
     "dogruCevap": "TBMM Kararı",
     "zorluk": 4
   },
@@ -1297,7 +1100,7 @@
   {
     "soru": "Türkiyenin kaç denize kıyısı vardır?",
     "cevaplar": ["2", "3", "4", "5"],
-    "dogruCevap": "3",
+    "dogruCevap": "4",
     "zorluk": 1
   },
   {
@@ -1313,9 +1116,9 @@
     "zorluk": 4
   },
   {
-    "soru": "Türkiyede kaç tane UNESCO Dünya Mirası alanı var?",
-    "cevaplar": ["14", "18", "21", "24"],
-    "dogruCevap": "21",
+    "soru": "Türkiye'de 2025 itibarıyla kaç tane UNESCO Dünya Mirası alanı var?",
+    "cevaplar": ["18", "20", "22", "24"],
+    "dogruCevap": "22",
     "zorluk": 4
   },
   {
@@ -1326,12 +1129,7 @@
   },
   {
     "soru": "Issız Adam filmi hangi yönetmene aittir?",
-    "cevaplar": [
-      "Yılmaz Erdoğan",
-      "Çağan Irmak",
-      "Ferzan Özpetek",
-      "Sinan Çetin"
-    ],
+    "cevaplar": ["Yılmaz Erdoğan", "Çağan Irmak", "Ferzan Özpetek", "Sinan Çetin"],
     "dogruCevap": "Çağan Irmak",
     "zorluk": 3
   },
@@ -1379,12 +1177,7 @@
   },
   {
     "soru": "Türkiye hangi kıtada yer alır?",
-    "cevaplar": [
-      "Sadece Asya",
-      "Sadece Avrupa",
-      "Hem Asya hem Avrupa",
-      "Afrika"
-    ],
+    "cevaplar": ["Sadece Asya", "Sadece Avrupa", "Hem Asya hem Avrupa", "Afrika"],
     "dogruCevap": "Hem Asya hem Avrupa",
     "zorluk": 1
   },
@@ -1426,12 +1219,7 @@
   },
   {
     "soru": "Türkiye Cumhuriyetinin ilk cumhurbaşkanı kimdir?",
-    "cevaplar": [
-      "İsmet İnönü",
-      "Mustafa Kemal Atatürk",
-      "Celal Bayar",
-      "Adnan Menderes"
-    ],
+    "cevaplar": ["İsmet İnönü", "Mustafa Kemal Atatürk", "Celal Bayar", "Adnan Menderes"],
     "dogruCevap": "Mustafa Kemal Atatürk",
     "zorluk": 1
   },
@@ -1442,19 +1230,14 @@
     "zorluk": 1
   },
   {
-    "soru": "Dünyanın en kalabalık şehri hangisidir?",
-    "cevaplar": ["Pekin", "Mumbai", "Tokyo", "New York"],
-    "dogruCevap": "Tokyo",
+    "soru": "Dünyanın en kalabalık ülkesi hangisidir?",
+    "cevaplar": ["Çin", "Hindistan", "ABD", "Endonezya"],
+    "dogruCevap": "Hindistan",
     "zorluk": 2
   },
   {
     "soru": "Türkiye'de asker kökenli olmayan ilk cumhurbaşkanı kimdir?",
-    "cevaplar": [
-      "Cevdet Sunay",
-      "Celal Bayar",
-      "Adnan Menderes",
-      "Turgut Özal"
-    ],
+    "cevaplar": ["Cevdet Sunay", "Celal Bayar", "Adnan Menderes", "Turgut Özal"],
     "dogruCevap": "Celal Bayar",
     "zorluk": 3
   },
@@ -1465,7 +1248,7 @@
     "zorluk": 3
   },
   {
-    "soru": "Hangisi Osmanlı döneminde kullanılan bir para birimidir?",
+    "soru": "Hangisi Osmanlı'nın bastığı ilk gümüş para birimidir?",
     "cevaplar": ["Lira", "Kuruş", "Akçe", "Dirhem"],
     "dogruCevap": "Akçe",
     "zorluk": 2
@@ -1507,21 +1290,15 @@
     "zorluk": 2
   },
   {
-    "soru": "Türk kahvesi Unesconun listesine hangi yıl girdi?",
-    "cevaplar": ["2011", "2013", "2015", "2017"],
-    "dogruCevap": "2013",
-    "zorluk": 3
-  },
-  {
     "soru": "Dünyanın en yüksek şelalesi hangisidir?",
     "cevaplar": ["Niagara", "Victoria", "Angel", "İguazu"],
     "dogruCevap": "Angel",
     "zorluk": 4
   },
   {
-    "soru": "Fatih Sultan Mehmet İstanbul'u fethederken kaç top kullandı?",
-    "cevaplar": ["42", "58", "69", "78"],
-    "dogruCevap": "69",
+    "soru": "Fatih'in İstanbul kuşatmasında kullandığı büyük topları döken usta kimdir?",
+    "cevaplar": ["Urban", "Orhan", "Mimar Sinan", "Ali Kuşçu"],
+    "dogruCevap": "Urban",
     "zorluk": 4
   },
   {
@@ -1556,12 +1333,7 @@
   },
   {
     "soru": "Osmanlı Devletinin son padişahı kimdir?",
-    "cevaplar": [
-      "VI. Mehmed Vahidettin",
-      "II. Abdülhamid",
-      "V. Mehmed Reşad",
-      "VI. Murad"
-    ],
+    "cevaplar": ["VI. Mehmed Vahidettin", "II. Abdülhamid", "V. Mehmed Reşad", "VI. Murad"],
     "dogruCevap": "VI. Mehmed Vahidettin",
     "zorluk": 2
   },
@@ -1578,26 +1350,21 @@
     "zorluk": 4
   },
   {
-    "soru": "Balıkesir iline bağlı olan tek ada hangisidir?",
-    "cevaplar": ["Bozcaada", "Gökçeada", "Marmara Adası", "Avşa Adası"],
-    "dogruCevap": "Marmara Adası",
+    "soru": "Bozcaada hangi ilimize bağlıdır?",
+    "cevaplar": ["Balıkesir", "Çanakkale", "İzmir", "Muğla"],
+    "dogruCevap": "Çanakkale",
     "zorluk": 4
   },
   {
     "soru": "Türkiye'nin ilk devlet havayolu şirketi hangisidir?",
-    "cevaplar": [
-      "Türk Hava Yolları",
-      "Türk Kuşu",
-      "Devlet Hava Yolları",
-      "Anadolu Jet"
-    ],
+    "cevaplar": ["Türk Hava Yolları", "Türk Kuşu", "Devlet Hava Yolları", "Anadolu Jet"],
     "dogruCevap": "Devlet Hava Yolları",
     "zorluk": 4
   },
   {
     "soru": "Dünyanın ilk üniversitesi olarak kabul edilen kurum hangisidir?",
     "cevaplar": ["Oxford", "Bologna", "Karaviyyin", "El-Ezher"],
-    "dogruCevap": "Bologna",
+    "dogruCevap": "Karaviyyin",
     "zorluk": 4
   },
   {
