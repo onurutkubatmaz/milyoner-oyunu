@@ -10,6 +10,7 @@ import {
   View,
 } from "react-native";
 
+import { useSesler } from "@/hooks/use-sesler";
 import { useSoruSuresi, SURESIZ_BASLANGIC } from "@/hooks/use-soru-suresi";
 import sorular from "../../sorular.json";
 
@@ -18,6 +19,7 @@ type Soru = {
   cevaplar: string[];
   dogruCevap: string;
   zorluk: number;
+  kategori: Kategori;
 };
 
 const PARA_MERDIVENI = [
@@ -38,26 +40,52 @@ const PARA_MERDIVENI = [
 
 const GUVENLI_BASAMAKLAR = [1, 6];
 
-// Telefon jokerinin doğru cevabı söyleme olasılığı (soru index'ine göre)
-function telefonDogruOlasilik(soruIndex: number) {
-  if (soruIndex < 7) return 1;
-  const tablo = [0.9, 0.8, 0.7, 0.6, 0.5];
-  return tablo[soruIndex - 7] ?? 0.4;
-}
+type Kategori = "tarih" | "sanat" | "bilim" | "genel";
 
-type TelefonKisi = "babam" | "cem" | "terim";
-type TelefonAsamasi =
-  | "kisiSecimi"
-  | "aranıyor"
-  | "bağlandı"
-  | "konuşuyor"
-  | "sohbet";
+type TelefonKisi = "tarihci" | "sanatci" | "bilimci";
+type TelefonAsamasi = "kisiSecimi" | "aranıyor" | "konuşuyor";
 
-const KISI_BILGI: Record<TelefonKisi, { isim: string; emoji: string }> = {
-  babam: { isim: "Babam", emoji: "" },
-  cem: { isim: "Cem Yılmaz", emoji: "" },
-  terim: { isim: "Fatih Terim", emoji: "" },
+const KISI_BILGI: Record<
+  TelefonKisi,
+  { isim: string; unvan: string; uzmanlik: Kategori; emoji: string }
+> = {
+  tarihci: {
+    isim: "Prof. Dr. Selim Aksoy",
+    unvan: "Tarihçi",
+    uzmanlik: "tarih",
+    emoji: "",
+  },
+  sanatci: {
+    isim: "Deniz Hanım",
+    unvan: "Sanatçı",
+    uzmanlik: "sanat",
+    emoji: "",
+  },
+  bilimci: {
+    isim: "Dr. Kerem Bey",
+    unvan: "Bilim İnsanı",
+    uzmanlik: "bilim",
+    emoji: "",
+  },
 };
+
+const KISILER: TelefonKisi[] = ["tarihci", "sanatci", "bilimci"];
+
+// Telefon jokerinin doğru cevabı söyleme olasılığı:
+// kendi alanındaki soruda yüksek, genel kültürde orta, başka alanda düşük.
+function telefonDogruOlasilik(
+  soruIndex: number,
+  kisi: TelefonKisi,
+  kategori: Kategori,
+) {
+  const temel =
+    soruIndex < 7 ? 1 : ([0.9, 0.8, 0.7, 0.6, 0.5][soruIndex - 7] ?? 0.4);
+  if (kategori === KISI_BILGI[kisi].uzmanlik) {
+    return soruIndex < 7 ? 1 : Math.min(0.98, temel + 0.1);
+  }
+  if (kategori === "genel") return soruIndex < 7 ? 0.85 : temel * 0.85;
+  return soruIndex < 7 ? 0.6 : Math.max(0.25, temel * 0.55);
+}
 
 export default function OyunEkrani() {
   const [oyunBasladi, setOyunBasladi] = useState(false);
@@ -67,6 +95,7 @@ export default function OyunEkrani() {
   const [oyunBitti, setOyunBitti] = useState(false);
   const [kazanilan, setKazanilan] = useState("0 TL");
   const sureAnim = useRef(new Animated.Value(1)).current;
+  const { sesAcik, cal, muzikBaslat, muzikDurdur, sesiDegistir } = useSesler();
 
   // Joker state'leri
   const [elenenSiklar, setElenenSiklar] = useState<string[]>([]);
@@ -83,10 +112,6 @@ export default function OyunEkrani() {
     useState<TelefonAsamasi>("kisiSecimi");
   const [secilenKisi, setSecilenKisi] = useState<TelefonKisi | null>(null);
   const [telefonMesaj, setTelefonMesaj] = useState("");
-  const [telefonSohbet, setTelefonSohbet] = useState<{
-    soru: string;
-    cevap: string;
-  }>({ soru: "", cevap: "" });
   const [seyirciModal, setSeyirciModal] = useState(false);
   const [seyirciSonuc, setSeyirciSonuc] = useState<{ [key: string]: number }>(
     {},
@@ -143,6 +168,36 @@ export default function OyunEkrani() {
     }).start();
   }, [sure, toplamSure, sureAnim]);
 
+  // Ses efektleri: oyun durumuna göre otomatik çalar
+  useEffect(() => {
+    if (oyunBasladi && !oyunBitti) muzikBaslat();
+    else muzikDurdur();
+  }, [oyunBasladi, oyunBitti, muzikBaslat, muzikDurdur]);
+
+  useEffect(() => {
+    if (secilenCevap === "__sure_doldu__")
+      cal("yanlis", { digerleriniDurdur: true });
+    else if (secilenCevap) cal("bekleme", { digerleriniDurdur: true });
+  }, [secilenCevap, cal]);
+
+  useEffect(() => {
+    if (!cevapAciklandi || !secilenCevap) return;
+    cal(secilenCevap === mevcutSoru.dogruCevap ? "dogru" : "yanlis", {
+      digerleriniDurdur: true,
+    });
+  }, [cevapAciklandi, secilenCevap, mevcutSoru, cal]);
+
+  useEffect(() => {
+    if (!oyunBitti) return;
+    cal(secilenCevap === mevcutSoru.dogruCevap ? "zafer" : "kaybet", {
+      digerleriniDurdur: true,
+    });
+  }, [oyunBitti, secilenCevap, mevcutSoru, cal]);
+
+  useEffect(() => {
+    if (sure !== null && sure > 0 && sure <= 5) cal("tik");
+  }, [sure, cal]);
+
   function sureDoldu() {
     const guvenli = GUVENLI_BASAMAKLAR.filter((b) => b < soruIndex).pop();
     setKazanilan(guvenli !== undefined ? PARA_MERDIVENI[guvenli] : "0 TL");
@@ -153,6 +208,7 @@ export default function OyunEkrani() {
   // %50 Jokeri
   function jokerYuzdeKullan() {
     if (jokerYuzdeKullanildi || secilenCevap) return;
+    cal("joker");
     const yanlisSiklar = mevcutSoru.cevaplar.filter(
       (c) => c !== mevcutSoru.dogruCevap && !elenenSiklar.includes(c),
     );
@@ -167,110 +223,54 @@ export default function OyunEkrani() {
     setTelefonAsamasi("kisiSecimi");
     setSecilenKisi(null);
     setTelefonMesaj("");
-    setTelefonSohbet({ soru: "", cevap: "" });
+    cal("joker");
     setTelefonModal(true);
     setJokerTelefonKullanildi(true);
   }
 
-  // Kişi seçildi → aranıyor aşamasına geç
+  // Kişi seçildi → aranıyor, sonra kendi alanına göre cevap verir
   function kisiSec(kisi: TelefonKisi) {
     setSecilenKisi(kisi);
     setTelefonAsamasi("aranıyor");
+    cal("telefon");
 
     setTimeout(() => {
-      if (kisi === "babam") {
-        setTelefonAsamasi("bağlandı");
+      const olasilik = telefonDogruOlasilik(
+        soruIndex,
+        kisi,
+        mevcutSoru.kategori,
+      );
+      const dogruMu = Math.random() < olasilik;
+      const cevap = dogruMu
+        ? mevcutSoru.dogruCevap
+        : mevcutSoru.cevaplar.filter((c) => c !== mevcutSoru.dogruCevap)[
+            Math.floor(Math.random() * 3)
+          ];
+      const yuzde = Math.round(olasilik * 100);
+      const uzman = KISI_BILGI[kisi].uzmanlik;
+
+      if (mevcutSoru.kategori === uzman) {
+        setTelefonMesaj(
+          `Bu tam benim alanım. ${cevap} diyorum, %${yuzde} eminim.`,
+        );
+      } else if (mevcutSoru.kategori === "genel") {
+        setTelefonMesaj(
+          `Bu bir genel kültür sorusu. ${cevap} olduğunu düşünüyorum, %${yuzde} eminim.`,
+        );
       } else {
-        // Cem ve Terim direkt cevap versin
-        const dogruOlasilik = telefonDogruOlasilik(soruIndex);
-
-        const dogruMu = Math.random() < dogruOlasilik;
-        const cevap = dogruMu
-          ? mevcutSoru.dogruCevap
-          : mevcutSoru.cevaplar.filter((c) => c !== mevcutSoru.dogruCevap)[
-              Math.floor(Math.random() * 3)
-            ];
-        const yuzde = Math.round(dogruOlasilik * 100);
-
-        if (kisi === "cem") {
-          setTelefonMesaj(
-            `Ya bak şimdi... bence ${cevap}. Yani %${yuzde} eminim ama yanlış çıkarsa ben dememiştim, sen duymadın!`,
-          );
-        } else {
-          setTelefonMesaj(
-            `O ciyanno fatto beyne pero domanikise, ben ${cevap} diyorum, %${yuzde} eminim.`,
-          );
-        }
-        setTelefonAsamasi("konuşuyor");
+        setTelefonMesaj(
+          `Bu benim uzmanlık alanım değil. Tahminim ${cevap}, ama sadece %${yuzde} eminim.`,
+        );
       }
+      setTelefonAsamasi("konuşuyor");
     }, 2000);
-  }
-
-  // "Soruyu Sor" seçildi → ipucu ver
-  function soruyuSor() {
-    if (!secilenKisi) return;
-
-    const dogruOlasilik = telefonDogruOlasilik(soruIndex);
-
-    const dogruMu = Math.random() < dogruOlasilik;
-    let cevap: string;
-    if (dogruMu) {
-      cevap = mevcutSoru.dogruCevap;
-    } else {
-      const yanlisSiklar = mevcutSoru.cevaplar.filter(
-        (c) => c !== mevcutSoru.dogruCevap,
-      );
-      cevap = yanlisSiklar[Math.floor(Math.random() * yanlisSiklar.length)];
-    }
-    const yuzde = Math.round(dogruOlasilik * 100);
-
-    if (secilenKisi === "babam") {
-      setTelefonMesaj(
-        `Hmm... ${cevap} olması lazım oğlum. %${yuzde} eminim. Hadi kolay gelsin!`,
-      );
-    } else if (secilenKisi === "cem") {
-      setTelefonMesaj(
-        `Ya bak şimdi... bence ${cevap}. Yani %${yuzde} eminim ama yanlış çıkarsa ben dememiştim, sen duymadın!`,
-      );
-    } else {
-      setTelefonMesaj(
-        `Evladım cesaretini sevdim. ${cevap} diyorum, %${yuzde} eminim. Sahada da böyle kararlı ol!`,
-      );
-    }
-
-    setTelefonAsamasi("konuşuyor");
-  }
-
-  // "Sadece Konuş" seçildi → şaka, joker boşa gider
-  function sadeceKonus() {
-    if (!secilenKisi) return;
-
-    if (secilenKisi === "babam") {
-      setTelefonSohbet({
-        soru: "Baba! 5 milyon kazandığımı haber vermek için aradım.",
-        cevap: "...",
-      });
-    } else if (secilenKisi === "cem") {
-      setTelefonSohbet({
-        soru: "Abi yardım etmeyecek misin?!",
-        cevap:
-          "Kardeşim ben şu an sahnedeyim, 3000 kişi bekliyor. Sen bi Google'a yaz, ben sana güveniyorum!",
-      });
-    } else {
-      setTelefonSohbet({
-        soru: "Hocam bir şey soracaktım...",
-        cevap:
-          "Evladım sahada kazanırsın, ekranda değil. Mücadeleci ol, hadi kolay gelsin!",
-      });
-    }
-
-    setTelefonAsamasi("sohbet");
   }
 
   // Seyirci Jokeri
   // YENİ (düzeltilmiş):
   function jokerSeyirciKullan() {
     if (jokerSeyirciKullanildi || secilenCevap) return;
+    cal("joker");
 
     const dogruMin =
       soruIndex < 5 ? 70 : soruIndex < 9 ? 55 : soruIndex < 11 ? 35 : 30;
@@ -320,6 +320,7 @@ export default function OyunEkrani() {
   // Çift Cevap Jokeri
   function jokerCiftKullan() {
     if (jokerCiftKullanildi || secilenCevap || soruIndex < 7) return;
+    cal("joker");
     setCiftCevapModu(true);
     setJokerCiftKullanildi(true);
   }
@@ -369,6 +370,7 @@ export default function OyunEkrani() {
             // Yanlışsa sarı göster, süreyi dondur, sonra siyah yap
             setCevapAciklandi(false);
             setTimeout(() => {
+              cal("yanlis", { digerleriniDurdur: true });
               setElenenSiklar((prev) => [...prev, cevap]);
               setSecilenCevap(null);
               setCiftSecilen([cevap]);
@@ -505,7 +507,10 @@ export default function OyunEkrani() {
           </Text>
           <TouchableOpacity
             style={styles.baslaButonu}
-            onPress={() => setOyunBasladi(true)}
+            onPress={() => {
+              cal("baslangic");
+              setOyunBasladi(true);
+            }}
           >
             <Text style={styles.baslaYazi}>OYUNA BAŞLA</Text>
           </TouchableOpacity>
@@ -542,7 +547,7 @@ export default function OyunEkrani() {
         <>
           <Text style={styles.modalBaslik}>📞 Kimi aramak istersin?</Text>
           <View style={styles.kisilerContainer}>
-            {(["babam", "cem", "terim"] as TelefonKisi[]).map((kisi) => (
+            {KISILER.map((kisi) => (
               <TouchableOpacity
                 key={kisi}
                 style={styles.kisiKart}
@@ -550,10 +555,11 @@ export default function OyunEkrani() {
               >
                 <View style={styles.kisiAvatarDaire}>
                   <Text style={styles.kisiAvatarEmoji}>
-                    {KISI_BILGI[kisi].emoji}
+                    {KISI_BILGI[kisi].unvan.charAt(0)}
                   </Text>
                 </View>
                 <Text style={styles.kisiIsimAlt}>{KISI_BILGI[kisi].isim}</Text>
+                <Text style={styles.kisiUnvan}>{KISI_BILGI[kisi].unvan}</Text>
               </TouchableOpacity>
             ))}
           </View>
@@ -573,28 +579,6 @@ export default function OyunEkrani() {
       );
     }
 
-    if (telefonAsamasi === "bağlandı" && secilenKisi) {
-      return (
-        <>
-          <Text style={styles.modalBaslik}>
-            📞 {KISI_BILGI[secilenKisi].emoji} {KISI_BILGI[secilenKisi].isim}
-          </Text>
-          <Text style={styles.baglandiYazi}></Text>
-          <TouchableOpacity style={styles.secenekButon} onPress={soruyuSor}>
-            <Text style={styles.secenekYazi}>🎯 Soruyu Sor</Text>
-          </TouchableOpacity>
-          <TouchableOpacity
-            style={[styles.secenekButon, styles.sohbetButon]}
-            onPress={sadeceKonus}
-          >
-            <Text style={styles.secenekYazi}>
-              💸 Babana 5 milyon kazandığını haber ver
-            </Text>
-          </TouchableOpacity>
-        </>
-      );
-    }
-
     if (telefonAsamasi === "konuşuyor" && secilenKisi) {
       return (
         <>
@@ -602,31 +586,6 @@ export default function OyunEkrani() {
             📞 {KISI_BILGI[secilenKisi].emoji} {KISI_BILGI[secilenKisi].isim}
           </Text>
           <Text style={styles.modalMesaj}>{telefonMesaj}</Text>
-          <TouchableOpacity style={styles.modalKapat} onPress={telefonKapat}>
-            <Text style={styles.modalKapatYazi}>KAPAT</Text>
-          </TouchableOpacity>
-        </>
-      );
-    }
-
-    if (telefonAsamasi === "sohbet" && secilenKisi) {
-      return (
-        <>
-          <Text style={styles.modalBaslik}>
-            📞 {KISI_BILGI[secilenKisi].emoji} {KISI_BILGI[secilenKisi].isim}
-          </Text>
-          <View style={styles.sohbetBalon}>
-            <Text style={styles.sohbetSen}>🗣️ Sen:</Text>
-            <Text style={styles.sohbetMesaj}>{`"${telefonSohbet.soru}"`}</Text>
-          </View>
-          {secilenKisi !== "babam" && (
-            <View style={[styles.sohbetBalon, styles.sohbetKarsi]}>
-              <Text style={styles.sohbetSen}>
-                {KISI_BILGI[secilenKisi].emoji} {KISI_BILGI[secilenKisi].isim}:
-              </Text>
-              <Text style={styles.sohbetMesaj}>{`"${telefonSohbet.cevap}"`}</Text>
-            </View>
-          )}
           <TouchableOpacity style={styles.modalKapat} onPress={telefonKapat}>
             <Text style={styles.modalKapatYazi}>KAPAT</Text>
           </TouchableOpacity>
@@ -648,7 +607,14 @@ export default function OyunEkrani() {
               <Text style={styles.barajYazi}>🛡️ BARAJ</Text>
             )}
           </View>
-          <Text style={styles.soruSayisi}>{soruIndex + 1}. Soru / 13</Text>
+          <View>
+            <Text style={styles.soruSayisi}>{soruIndex + 1}. Soru / 13</Text>
+            <TouchableOpacity style={styles.sesButon} onPress={sesiDegistir}>
+              <Text style={styles.sesButonYazi}>
+                {sesAcik ? "Ses: Açık" : "Ses: Kapalı"}
+              </Text>
+            </TouchableOpacity>
+          </View>
         </View>
 
         {/* Para merdiveni şeridi */}
@@ -1085,42 +1051,20 @@ const styles = StyleSheet.create({
     fontWeight: "bold",
     textAlign: "center",
   },
-  baglandiYazi: {
-    fontSize: 16,
-    color: "#00ff99",
-    textAlign: "center",
-    marginBottom: 20,
-  },
-  secenekButon: {
-    backgroundColor: "#FFD700",
-    borderRadius: 10,
-    padding: 14,
-    alignItems: "center",
-    marginBottom: 10,
-  },
-  sohbetButon: {
-    backgroundColor: "#4444aa",
-  },
-  secenekYazi: { fontSize: 16, fontWeight: "bold", color: "#0a0a2e" },
-  sohbetBalon: {
-    backgroundColor: "#0a0a2e",
-    borderRadius: 10,
-    padding: 12,
-    marginBottom: 10,
-  },
-  sohbetKarsi: {
-    backgroundColor: "#2a2a5e",
-  },
-  sohbetSen: {
-    fontSize: 13,
+  kisiUnvan: {
+    fontSize: 12,
     color: "#FFD700",
-    fontWeight: "bold",
-    marginBottom: 4,
+    textAlign: "center",
+    marginTop: 2,
   },
-  sohbetMesaj: {
-    fontSize: 16,
-    color: "#ffffff",
-    lineHeight: 22,
-    fontStyle: "italic",
+  sesButon: {
+    marginTop: 6,
+    paddingVertical: 4,
+    paddingHorizontal: 10,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: "#4444aa",
+    alignSelf: "flex-end",
   },
+  sesButonYazi: { color: "#ffffff", fontSize: 12 },
 });
