@@ -676,22 +676,10 @@
     "zorluk": 3
   },
   {
-    "soru": "Boğaziçi Köprüsü hangi yılda açılmıştır?",
-    "cevaplar": ["1970", "1973", "1976", "1979"],
-    "dogruCevap": "1973",
-    "zorluk": 4
-  },
-  {
     "soru": "Türkiye'nin 1927 nüfus sayımında nüfusu yaklaşık kaç kişiydi?",
     "cevaplar": ["10 milyon", "13 milyon", "16 milyon", "20 milyon"],
     "dogruCevap": "13 milyon",
     "zorluk": 4
-  },
-  {
-    "soru": "Türkiye kaç komşu ülkeyle sınır paylaşır?",
-    "cevaplar": ["6", "7", "8", "9"],
-    "dogruCevap": "8",
-    "zorluk": 3
   },
   {
     "soru": "Türkiye'nin en büyük gölü hangisidir?",

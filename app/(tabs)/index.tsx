@@ -10,6 +10,9 @@ import {
   View,
 } from "react-native";
 
+import { useSoruSuresi, SURESIZ_BASLANGIC } from "@/hooks/use-soru-suresi";
+import sorular from "../../sorular.json";
+
 type Soru = {
   soru: string;
   cevaplar: string[];
@@ -35,7 +38,12 @@ const PARA_MERDIVENI = [
 
 const GUVENLI_BASAMAKLAR = [1, 6];
 
-import sorular from "../../sorular.json";
+// Telefon jokerinin doğru cevabı söyleme olasılığı (soru index'ine göre)
+function telefonDogruOlasilik(soruIndex: number) {
+  if (soruIndex < 7) return 1;
+  const tablo = [0.9, 0.8, 0.7, 0.6, 0.5];
+  return tablo[soruIndex - 7] ?? 0.4;
+}
 
 type TelefonKisi = "babam" | "cem" | "terim";
 type TelefonAsamasi =
@@ -58,7 +66,6 @@ export default function OyunEkrani() {
   const [cevapAciklandi, setCevapAciklandi] = useState(false);
   const [oyunBitti, setOyunBitti] = useState(false);
   const [kazanilan, setKazanilan] = useState("0 TL");
-  const [sure, setSure] = useState<number | null>(null);
   const sureAnim = useRef(new Animated.Value(1)).current;
 
   // Joker state'leri
@@ -116,51 +123,32 @@ export default function OyunEkrani() {
     sorulariKarıstır(),
   );
   const mevcutSoru = oyunSorulari[soruIndex];
-  const toplamSureRef = useRef(30);
-  const sureDondurulduRef = useRef(false);
+  // Süre; seçim yapılırken ya da bir joker penceresi açıkken durur
+  const { sure, toplamSure } = useSoruSuresi({
+    soruIndex,
+    oyunBasladi,
+    oyunBitti,
+    duraklat: !!secilenCevap || telefonModal || seyirciModal,
+    onSureBitti: sureDoldu,
+  });
 
+  // Süre çubuğu animasyonu
   useEffect(() => {
     if (sure === null) return;
-    sureAnim.setValue(sure / toplamSureRef.current);
+    sureAnim.setValue(sure / toplamSure);
     Animated.timing(sureAnim, {
-      toValue: (sure - 1) / toplamSureRef.current,
+      toValue: Math.max(sure - 1, 0) / toplamSure,
       duration: 1000,
       useNativeDriver: false,
     }).start();
-  }, [sure]);
+  }, [sure, toplamSure, sureAnim]);
 
-  useEffect(() => {
-    if (!oyunBasladi || oyunBitti || secilenCevap) return;
-    if (soruIndex >= 10) return;
-    if (sureDondurulduRef.current) return;
-    if (telefonModal || seyirciModal) return;
-    if (telefonModal) return;
-    // Süre zaten çalışıyorsa (çift cevap 2. seçim) yeniden başlatma
-    if (sure !== null && ciftSecilen.length === 1) return;
-    const toplamSure =
-      soruIndex < 2 ? 20 : soruIndex < 5 ? 30 : soruIndex < 8 ? 45 : 60;
-    toplamSureRef.current = toplamSure;
-    sureAnim.setValue(1);
-    setSure(toplamSure);
-    const interval = setInterval(() => {
-      if (sureDondurulduRef.current) return;
-      setSure((prev) => {
-        if (prev === null) return null;
-        if (prev <= 1) {
-          clearInterval(interval);
-          const guvenli = GUVENLI_BASAMAKLAR.filter((b) => b < soruIndex).pop();
-          setKazanilan(
-            guvenli !== undefined ? PARA_MERDIVENI[guvenli] : "0 TL",
-          );
-          setSecilenCevap("__sure_doldu__");
-          setTimeout(() => setOyunBitti(true), 1000);
-          return 0;
-        }
-        return prev - 1;
-      });
-    }, 1000);
-    return () => clearInterval(interval);
-  }, [soruIndex, oyunBasladi, oyunBitti, secilenCevap]);
+  function sureDoldu() {
+    const guvenli = GUVENLI_BASAMAKLAR.filter((b) => b < soruIndex).pop();
+    setKazanilan(guvenli !== undefined ? PARA_MERDIVENI[guvenli] : "0 TL");
+    setSecilenCevap("__sure_doldu__");
+    setTimeout(() => setOyunBitti(true), 1000);
+  }
 
   // %50 Jokeri
   function jokerYuzdeKullan() {
@@ -180,7 +168,6 @@ export default function OyunEkrani() {
     setSecilenKisi(null);
     setTelefonMesaj("");
     setTelefonSohbet({ soru: "", cevap: "" });
-    sureDondurulduRef.current = true;
     setTelefonModal(true);
     setJokerTelefonKullanildi(true);
   }
@@ -195,20 +182,7 @@ export default function OyunEkrani() {
         setTelefonAsamasi("bağlandı");
       } else {
         // Cem ve Terim direkt cevap versin
-        const dogruOlasilik =
-          soruIndex < 7
-            ? 1
-            : soruIndex === 7
-              ? 0.9
-              : soruIndex === 8
-                ? 0.8
-                : soruIndex === 9
-                  ? 0.7
-                  : soruIndex === 10
-                    ? 0.6
-                    : soruIndex === 11
-                      ? 0.5
-                      : 0.4;
+        const dogruOlasilik = telefonDogruOlasilik(soruIndex);
 
         const dogruMu = Math.random() < dogruOlasilik;
         const cevap = dogruMu
@@ -236,20 +210,7 @@ export default function OyunEkrani() {
   function soruyuSor() {
     if (!secilenKisi) return;
 
-    const dogruOlasilik =
-      soruIndex < 7
-        ? 1
-        : soruIndex === 7
-          ? 0.9
-          : soruIndex === 8
-            ? 0.8
-            : soruIndex === 9
-              ? 0.7
-              : soruIndex === 10
-                ? 0.6
-                : soruIndex === 11
-                  ? 0.5
-                  : 0.4;
+    const dogruOlasilik = telefonDogruOlasilik(soruIndex);
 
     const dogruMu = Math.random() < dogruOlasilik;
     let cevap: string;
@@ -400,20 +361,17 @@ export default function OyunEkrani() {
                 setSoruIndex(soruIndex + 1);
                 setSecilenCevap(null);
                 setCevapAciklandi(false);
-                setSure(null);
                 setCiftSecilen([]);
                 setElenenSiklar([]);
               }
             }, 1200);
           } else {
             // Yanlışsa sarı göster, süreyi dondur, sonra siyah yap
-            sureDondurulduRef.current = true;
             setCevapAciklandi(false);
             setTimeout(() => {
               setElenenSiklar((prev) => [...prev, cevap]);
               setSecilenCevap(null);
               setCiftSecilen([cevap]);
-              sureDondurulduRef.current = false;
             }, bekleme);
           }
         }, bekleme);
@@ -437,7 +395,6 @@ export default function OyunEkrani() {
                 setSoruIndex(soruIndex + 1);
                 setSecilenCevap(null);
                 setCevapAciklandi(false);
-                setSure(null);
                 setCiftSecilen([]);
                 setElenenSiklar([]);
               }
@@ -472,7 +429,6 @@ export default function OyunEkrani() {
             setSoruIndex(soruIndex + 1);
             setSecilenCevap(null);
             setCevapAciklandi(false);
-            setSure(null);
             setCiftSecilen([]);
             setElenenSiklar([]);
           }
@@ -494,7 +450,6 @@ export default function OyunEkrani() {
     setCevapAciklandi(false);
     setOyunBitti(false);
     setKazanilan("0 TL");
-    setSure(null);
     setOyunSorulari(sorulariKarıstır());
     setElenenSiklar([]);
     setJokerYuzdeKullanildi(false);
@@ -538,7 +493,6 @@ export default function OyunEkrani() {
 
   function telefonKapat() {
     setTelefonModal(false);
-    sureDondurulduRef.current = false;
   }
 
   if (!oyunBasladi) {
@@ -663,14 +617,14 @@ export default function OyunEkrani() {
           </Text>
           <View style={styles.sohbetBalon}>
             <Text style={styles.sohbetSen}>🗣️ Sen:</Text>
-            <Text style={styles.sohbetMesaj}>"{telefonSohbet.soru}"</Text>
+            <Text style={styles.sohbetMesaj}>{`"${telefonSohbet.soru}"`}</Text>
           </View>
           {secilenKisi !== "babam" && (
             <View style={[styles.sohbetBalon, styles.sohbetKarsi]}>
               <Text style={styles.sohbetSen}>
                 {KISI_BILGI[secilenKisi].emoji} {KISI_BILGI[secilenKisi].isim}:
               </Text>
-              <Text style={styles.sohbetMesaj}>"{telefonSohbet.cevap}"</Text>
+              <Text style={styles.sohbetMesaj}>{`"${telefonSohbet.cevap}"`}</Text>
             </View>
           )}
           <TouchableOpacity style={styles.modalKapat} onPress={telefonKapat}>
@@ -789,7 +743,7 @@ export default function OyunEkrani() {
             </View>
           </View>
         )}
-        {soruIndex >= 10 && (
+        {soruIndex >= SURESIZ_BASLANGIC && (
           <View style={styles.sureContainer}>
             <Text style={styles.sureYazi}>∞ Süresiz</Text>
           </View>
@@ -1099,18 +1053,6 @@ const styles = StyleSheet.create({
     textAlign: "right",
   },
   telefonAraniyor: { fontSize: 32, textAlign: "center", marginVertical: 20 },
-  kisiButon: {
-    flexDirection: "row",
-    alignItems: "center",
-    backgroundColor: "#0a0a2e",
-    borderRadius: 12,
-    padding: 16,
-    marginBottom: 10,
-    borderWidth: 1,
-    borderColor: "#4444aa",
-  },
-  kisiEmoji: { fontSize: 28, marginRight: 14 },
-  kisiIsim: { fontSize: 18, color: "#ffffff", fontWeight: "bold" },
   kisilerContainer: {
     flexDirection: "row",
     justifyContent: "space-around",
@@ -1180,12 +1122,5 @@ const styles = StyleSheet.create({
     color: "#ffffff",
     lineHeight: 22,
     fontStyle: "italic",
-  },
-  jokerYandiYazi: {
-    color: "#ff6666",
-    textAlign: "center",
-    fontSize: 14,
-    marginTop: 8,
-    marginBottom: 4,
   },
 });
