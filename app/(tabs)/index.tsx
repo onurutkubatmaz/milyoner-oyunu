@@ -42,9 +42,10 @@ const PARA_MERDIVENI = [
 
 const SON_INDEX = PARA_MERDIVENI.length - 1;
 
-// Soru sırasına göre zorluk planı. Baraj soruları (index 4, 6, 9) çevresindeki
-// sorulardan bir üst zorlukta gelir. Toplam: 1:2, 2:2, 3:3, 4:4, 5:4 soru.
-const ZORLUK_PLANI = [1, 1, 2, 2, 3, 3, 4, 3, 4, 5, 4, 4, 5, 5, 5];
+// Soru sırasına göre zorluk planı (6 zorluk seviyesi). Baraj soruları
+// (index 4, 6, 9) kendinden önceki sorudan bir üst zorlukta gelir.
+// Toplam: 1:2, 2:2, 3:2, 4:3, 5:3, 6:3 soru.
+const ZORLUK_PLANI = [1, 1, 2, 2, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 6];
 
 // Barajlar: 5. soru (20.000 TL), 7. soru (50.000 TL), 10. soru (300.000 TL)
 const GUVENLI_BASAMAKLAR = [4, 6, 9];
@@ -132,7 +133,7 @@ export default function OyunEkrani() {
     const havuz = sorular as Soru[];
     // Her zorluk için havuzu karıştır, plandaki sıraya göre tek tek çek
     const kalan: Record<number, Soru[]> = {};
-    for (let z = 1; z <= 5; z++) {
+    for (let z = 1; z <= 6; z++) {
       kalan[z] = havuz
         .filter((s) => s.zorluk === z)
         .sort(() => Math.random() - 0.5);

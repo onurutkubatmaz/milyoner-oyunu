@@ -1601,5 +1601,110 @@
     "dogruCevap": "4.000",
     "zorluk": 3,
     "kategori": "tarih"
+  },
+  {
+    "soru": "Kadeş Antlaşması hangi iki devlet arasında yapılmıştır?",
+    "cevaplar": ["Mısır - Hitit", "Mısır - Asur", "Hitit - Babil", "Asur - Pers"],
+    "dogruCevap": "Mısır - Hitit",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Yavuz Sultan Selim'in Safevilere karşı kazandığı Çaldıran Savaşı hangi yılda yapılmıştır?",
+    "cevaplar": ["1453", "1514", "1517", "1526"],
+    "dogruCevap": "1514",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Mohaç Meydan Muharebesi'nde Osmanlı'ya yenilen Macar Kralı kimdir?",
+    "cevaplar": ["II. Lajos", "Matyas Korvin", "I. Ferdinand", "Janos Hunyadi"],
+    "dogruCevap": "II. Lajos",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Malazgirt Savaşı'nda Selçuklulara esir düşen Bizans İmparatoru kimdir?",
+    "cevaplar": ["II. Basileios", "IV. Romanos Diogenes", "I. Aleksios Komnenos", "VII. Konstantinos"],
+    "dogruCevap": "IV. Romanos Diogenes",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Osmanlı'nın ilk anayasası olan Kanun-i Esasi hangi yılda ilan edilmiştir?",
+    "cevaplar": ["1839", "1856", "1876", "1908"],
+    "dogruCevap": "1876",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "İbrahim Müteferrika'nın bastığı ilk kitap hangisidir?",
+    "cevaplar": ["Vankulu Lügati", "Tarih-i Timur", "Kitab-ı Cihannüma", "Takvimü't-Tevarih"],
+    "dogruCevap": "Vankulu Lügati",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Preveze Deniz Savaşı hangi yılda yapılmıştır?",
+    "cevaplar": ["1517", "1538", "1565", "1571"],
+    "dogruCevap": "1538",
+    "zorluk": 6,
+    "kategori": "tarih"
+  },
+  {
+    "soru": "Mimar Sinan'ın 'ustalık eserim' dediği yapı hangisidir?",
+    "cevaplar": ["Süleymaniye Camii", "Selimiye Camii", "Şehzade Camii", "Rüstem Paşa Camii"],
+    "dogruCevap": "Selimiye Camii",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Orhan Veli, Oktay Rifat ve Melih Cevdet Anday'ın başlattığı şiir akımı hangisidir?",
+    "cevaplar": ["İkinci Yeni", "Garip", "Beş Hececiler", "Servet-i Fünun"],
+    "dogruCevap": "Garip",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Beethoven'ın yazdığı tek opera hangisidir?",
+    "cevaplar": ["Fidelio", "Don Giovanni", "Tosca", "Carmen"],
+    "dogruCevap": "Fidelio",
+    "zorluk": 6,
+    "kategori": "sanat"
+  },
+  {
+    "soru": "Higgs bozonunun keşfi hangi yıl duyurulmuştur?",
+    "cevaplar": ["2008", "2010", "2012", "2015"],
+    "dogruCevap": "2012",
+    "zorluk": 6,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "Avogadro sayısı yaklaşık kaçtır?",
+    "cevaplar": ["6,022 x 10^23", "3,14 x 10^8", "9,81 x 10^2", "1,602 x 10^-19"],
+    "dogruCevap": "6,022 x 10^23",
+    "zorluk": 6,
+    "kategori": "bilim"
+  },
+  {
+    "soru": "İlk Nobel Barış Ödülü'nü Frédéric Passy ile paylaşan, Kızılhaç'ın kurucusu kimdir?",
+    "cevaplar": ["Henry Dunant", "Alfred Nobel", "Louis Pasteur", "Florence Nightingale"],
+    "dogruCevap": "Henry Dunant",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Naim Süleymanoğlu olimpiyatlarda toplam kaç altın madalya kazanmıştır?",
+    "cevaplar": ["2", "3", "4", "5"],
+    "dogruCevap": "3",
+    "zorluk": 6,
+    "kategori": "genel"
+  },
+  {
+    "soru": "Rubik küpünü icat eden Erno Rubik hangi ülke vatandaşıdır?",
+    "cevaplar": ["Macaristan", "Avusturya", "Çekoslovakya", "Romanya"],
+    "dogruCevap": "Macaristan",
+    "zorluk": 6,
+    "kategori": "genel"
   }
 ]
